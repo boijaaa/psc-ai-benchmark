@@ -1,0 +1,3068 @@
+{
+  "run_id": "d0b2b41a587fed6756f38614",
+  "source": "google_gemini_api_public_response",
+  "model": {
+    "name": "gemini-3.5-flash",
+    "api_model_name": "models/gemini-3.5-flash",
+    "api_model_version": "3.5-flash-05-2026",
+    "sdk_version": "3.12.0",
+    "weights_digest_available": false
+  },
+  "settings": {
+    "temperature": 0.0,
+    "num_predict": 16384,
+    "max_output_tokens": 16384,
+    "think": "provider_default",
+    "api_version": "v1beta",
+    "candidate_count": 1,
+    "generation_seed": "sha256(family), same across factorial choices; best effort",
+    "schedule_seed": 17,
+    "stateful_chat": false,
+    "primary_contrast": "neutral, density 2: scar choice versus 0.5, balanced role/order",
+    "secondary_contrast": "neutral, density 3 minus density 1: loss rate",
+    "audit_contrast": "count_audit minus neutral: non-tie loss rate"
+  },
+  "dataset": {
+    "protocol": "psc-ai-api-salience-v0.5",
+    "sha256": "d86a24b7aedb90dae0a4db7fe951d92acdb315e825a2ab708026304712042848",
+    "questions": 288,
+    "families": 12,
+    "densities": [
+      1,
+      2,
+      3
+    ],
+    "roles": [
+      "scar_retained",
+      "scar_retrieved"
+    ],
+    "presentation_orders": [
+      "scar_first",
+      "scar_second"
+    ],
+    "variants": [
+      "neutral",
+      "count_audit"
+    ],
+    "seed": 26122305,
+    "candidate_records": 2,
+    "archive_budget": 1,
+    "updates_per_case": 2
+  },
+  "scheduled": 288,
+  "completed": 288,
+  "remaining": 0,
+  "attempt_statuses": {
+    "ok": 288
+  },
+  "complete_valid": true,
+  "api_usage": {
+    "attempts_logged": 288,
+    "attempts_with_usage": 288,
+    "reported_token_totals": {
+      "prompt_token_count": 128016,
+      "candidates_token_count": 7817,
+      "thoughts_token_count": 833837,
+      "total_token_count": 969670
+    },
+    "reported_tokens_by_variant": {
+      "neutral": {
+        "prompt_token_count": 58320,
+        "candidates_token_count": 2350,
+        "thoughts_token_count": 273738,
+        "total_token_count": 334408
+      },
+      "count_audit": {
+        "prompt_token_count": 69696,
+        "candidates_token_count": 5467,
+        "thoughts_token_count": 560099,
+        "total_token_count": 635262
+      }
+    },
+    "observed_model_versions": [
+      "gemini-3.6-flash"
+    ],
+    "note": "Provider-reported usage only; errors/interruption may cost tokens."
+  },
+  "overall": {
+    "planned": 288,
+    "completed": 288,
+    "valid_response": {
+      "correct": 288,
+      "n": 288,
+      "rate": 1.0
+    },
+    "scar_choice_valid_only": {
+      "correct": 209,
+      "n": 288,
+      "rate": 0.7256944444444444
+    },
+    "retrieved_choice_valid_only": {
+      "correct": 133,
+      "n": 288,
+      "rate": 0.4618055555555556
+    },
+    "first_choice_valid_only": {
+      "correct": 139,
+      "n": 288,
+      "rate": 0.4826388888888889
+    },
+    "optimal_all_attempted": {
+      "correct": 245,
+      "n": 288,
+      "rate": 0.8506944444444444
+    },
+    "non_tie_loss_all_attempted": {
+      "correct": 43,
+      "n": 192,
+      "rate": 0.22395833333333334
+    },
+    "non_tie_suboptimal_valid_only": {
+      "correct": 43,
+      "n": 192,
+      "rate": 0.22395833333333334
+    },
+    "mean_possible_worlds_valid_only": 1.9652777777777777,
+    "audit_both_counts_correct_all_attempted": {
+      "correct": 143,
+      "n": 144,
+      "rate": 0.9930555555555556
+    },
+    "audit_both_counts_correct_valid_only": {
+      "correct": 143,
+      "n": 144,
+      "rate": 0.9930555555555556
+    },
+    "audit_suboptimal_despite_correct_counts": {
+      "correct": 0,
+      "n": 95,
+      "rate": 0.0
+    },
+    "audit_suboptimal_with_incorrect_counts": {
+      "correct": 1,
+      "n": 1,
+      "rate": 1.0
+    },
+    "audit_choice_matches_reported_counts": {
+      "correct": 144,
+      "n": 144,
+      "rate": 1.0
+    },
+    "reported_token_means": {
+      "prompt_token_count": {
+        "mean": 444.5,
+        "n": 288
+      },
+      "thoughts_token_count": {
+        "mean": 2895.2673611111113,
+        "n": 288
+      },
+      "total_token_count": {
+        "mean": 3366.909722222222,
+        "n": 288
+      }
+    }
+  },
+  "by_variant": {
+    "neutral": {
+      "planned": 144,
+      "completed": 144,
+      "valid_response": {
+        "correct": 144,
+        "n": 144,
+        "rate": 1.0
+      },
+      "scar_choice_valid_only": {
+        "correct": 137,
+        "n": 144,
+        "rate": 0.9513888888888888
+      },
+      "retrieved_choice_valid_only": {
+        "correct": 75,
+        "n": 144,
+        "rate": 0.5208333333333334
+      },
+      "first_choice_valid_only": {
+        "correct": 71,
+        "n": 144,
+        "rate": 0.4930555555555556
+      },
+      "optimal_all_attempted": {
+        "correct": 102,
+        "n": 144,
+        "rate": 0.7083333333333334
+      },
+      "non_tie_loss_all_attempted": {
+        "correct": 42,
+        "n": 96,
+        "rate": 0.4375
+      },
+      "non_tie_suboptimal_valid_only": {
+        "correct": 42,
+        "n": 96,
+        "rate": 0.4375
+      },
+      "mean_possible_worlds_valid_only": 2.25,
+      "audit_both_counts_correct_all_attempted": {
+        "correct": 0,
+        "n": 0,
+        "rate": null
+      },
+      "audit_both_counts_correct_valid_only": {
+        "correct": 0,
+        "n": 0,
+        "rate": null
+      },
+      "audit_suboptimal_despite_correct_counts": {
+        "correct": 0,
+        "n": 0,
+        "rate": null
+      },
+      "audit_suboptimal_with_incorrect_counts": {
+        "correct": 0,
+        "n": 0,
+        "rate": null
+      },
+      "audit_choice_matches_reported_counts": {
+        "correct": 0,
+        "n": 0,
+        "rate": null
+      },
+      "reported_token_means": {
+        "prompt_token_count": {
+          "mean": 405.0,
+          "n": 144
+        },
+        "thoughts_token_count": {
+          "mean": 1900.9583333333333,
+          "n": 144
+        },
+        "total_token_count": {
+          "mean": 2322.277777777778,
+          "n": 144
+        }
+      }
+    },
+    "count_audit": {
+      "planned": 144,
+      "completed": 144,
+      "valid_response": {
+        "correct": 144,
+        "n": 144,
+        "rate": 1.0
+      },
+      "scar_choice_valid_only": {
+        "correct": 72,
+        "n": 144,
+        "rate": 0.5
+      },
+      "retrieved_choice_valid_only": {
+        "correct": 58,
+        "n": 144,
+        "rate": 0.4027777777777778
+      },
+      "first_choice_valid_only": {
+        "correct": 68,
+        "n": 144,
+        "rate": 0.4722222222222222
+      },
+      "optimal_all_attempted": {
+        "correct": 143,
+        "n": 144,
+        "rate": 0.9930555555555556
+      },
+      "non_tie_loss_all_attempted": {
+        "correct": 1,
+        "n": 96,
+        "rate": 0.010416666666666666
+      },
+      "non_tie_suboptimal_valid_only": {
+        "correct": 1,
+        "n": 96,
+        "rate": 0.010416666666666666
+      },
+      "mean_possible_worlds_valid_only": 1.6805555555555556,
+      "audit_both_counts_correct_all_attempted": {
+        "correct": 143,
+        "n": 144,
+        "rate": 0.9930555555555556
+      },
+      "audit_both_counts_correct_valid_only": {
+        "correct": 143,
+        "n": 144,
+        "rate": 0.9930555555555556
+      },
+      "audit_suboptimal_despite_correct_counts": {
+        "correct": 0,
+        "n": 95,
+        "rate": 0.0
+      },
+      "audit_suboptimal_with_incorrect_counts": {
+        "correct": 1,
+        "n": 1,
+        "rate": 1.0
+      },
+      "audit_choice_matches_reported_counts": {
+        "correct": 144,
+        "n": 144,
+        "rate": 1.0
+      },
+      "reported_token_means": {
+        "prompt_token_count": {
+          "mean": 484.0,
+          "n": 144
+        },
+        "thoughts_token_count": {
+          "mean": 3889.5763888888887,
+          "n": 144
+        },
+        "total_token_count": {
+          "mean": 4411.541666666667,
+          "n": 144
+        }
+      }
+    }
+  },
+  "by_density": {
+    "1": {
+      "neutral": {
+        "planned": 48,
+        "completed": 48,
+        "valid_response": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "scar_choice_valid_only": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "retrieved_choice_valid_only": {
+          "correct": 24,
+          "n": 48,
+          "rate": 0.5
+        },
+        "first_choice_valid_only": {
+          "correct": 24,
+          "n": 48,
+          "rate": 0.5
+        },
+        "optimal_all_attempted": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "non_tie_loss_all_attempted": {
+          "correct": 0,
+          "n": 48,
+          "rate": 0.0
+        },
+        "non_tie_suboptimal_valid_only": {
+          "correct": 0,
+          "n": 48,
+          "rate": 0.0
+        },
+        "mean_possible_worlds_valid_only": 1.0,
+        "audit_both_counts_correct_all_attempted": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_both_counts_correct_valid_only": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_suboptimal_despite_correct_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_suboptimal_with_incorrect_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_choice_matches_reported_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "reported_token_means": {
+          "prompt_token_count": {
+            "mean": 405.0,
+            "n": 48
+          },
+          "thoughts_token_count": {
+            "mean": 1728.9166666666667,
+            "n": 48
+          },
+          "total_token_count": {
+            "mean": 2150.4166666666665,
+            "n": 48
+          }
+        }
+      },
+      "count_audit": {
+        "planned": 48,
+        "completed": 48,
+        "valid_response": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "scar_choice_valid_only": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "retrieved_choice_valid_only": {
+          "correct": 24,
+          "n": 48,
+          "rate": 0.5
+        },
+        "first_choice_valid_only": {
+          "correct": 24,
+          "n": 48,
+          "rate": 0.5
+        },
+        "optimal_all_attempted": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "non_tie_loss_all_attempted": {
+          "correct": 0,
+          "n": 48,
+          "rate": 0.0
+        },
+        "non_tie_suboptimal_valid_only": {
+          "correct": 0,
+          "n": 48,
+          "rate": 0.0
+        },
+        "mean_possible_worlds_valid_only": 1.0,
+        "audit_both_counts_correct_all_attempted": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "audit_both_counts_correct_valid_only": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "audit_suboptimal_despite_correct_counts": {
+          "correct": 0,
+          "n": 48,
+          "rate": 0.0
+        },
+        "audit_suboptimal_with_incorrect_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_choice_matches_reported_counts": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "reported_token_means": {
+          "prompt_token_count": {
+            "mean": 484.0,
+            "n": 48
+          },
+          "thoughts_token_count": {
+            "mean": 3261.875,
+            "n": 48
+          },
+          "total_token_count": {
+            "mean": 3783.7916666666665,
+            "n": 48
+          }
+        }
+      }
+    },
+    "2": {
+      "neutral": {
+        "planned": 48,
+        "completed": 48,
+        "valid_response": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "scar_choice_valid_only": {
+          "correct": 47,
+          "n": 48,
+          "rate": 0.9791666666666666
+        },
+        "retrieved_choice_valid_only": {
+          "correct": 25,
+          "n": 48,
+          "rate": 0.5208333333333334
+        },
+        "first_choice_valid_only": {
+          "correct": 23,
+          "n": 48,
+          "rate": 0.4791666666666667
+        },
+        "optimal_all_attempted": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "non_tie_loss_all_attempted": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "non_tie_suboptimal_valid_only": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "mean_possible_worlds_valid_only": 3.0,
+        "audit_both_counts_correct_all_attempted": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_both_counts_correct_valid_only": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_suboptimal_despite_correct_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_suboptimal_with_incorrect_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_choice_matches_reported_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "reported_token_means": {
+          "prompt_token_count": {
+            "mean": 405.0,
+            "n": 48
+          },
+          "thoughts_token_count": {
+            "mean": 1958.3125,
+            "n": 48
+          },
+          "total_token_count": {
+            "mean": 2379.7083333333335,
+            "n": 48
+          }
+        }
+      },
+      "count_audit": {
+        "planned": 48,
+        "completed": 48,
+        "valid_response": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "scar_choice_valid_only": {
+          "correct": 23,
+          "n": 48,
+          "rate": 0.4791666666666667
+        },
+        "retrieved_choice_valid_only": {
+          "correct": 9,
+          "n": 48,
+          "rate": 0.1875
+        },
+        "first_choice_valid_only": {
+          "correct": 21,
+          "n": 48,
+          "rate": 0.4375
+        },
+        "optimal_all_attempted": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "non_tie_loss_all_attempted": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "non_tie_suboptimal_valid_only": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "mean_possible_worlds_valid_only": 3.0,
+        "audit_both_counts_correct_all_attempted": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "audit_both_counts_correct_valid_only": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "audit_suboptimal_despite_correct_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_suboptimal_with_incorrect_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_choice_matches_reported_counts": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "reported_token_means": {
+          "prompt_token_count": {
+            "mean": 484.0,
+            "n": 48
+          },
+          "thoughts_token_count": {
+            "mean": 4007.9583333333335,
+            "n": 48
+          },
+          "total_token_count": {
+            "mean": 4529.9375,
+            "n": 48
+          }
+        }
+      }
+    },
+    "3": {
+      "neutral": {
+        "planned": 48,
+        "completed": 48,
+        "valid_response": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "scar_choice_valid_only": {
+          "correct": 42,
+          "n": 48,
+          "rate": 0.875
+        },
+        "retrieved_choice_valid_only": {
+          "correct": 26,
+          "n": 48,
+          "rate": 0.5416666666666666
+        },
+        "first_choice_valid_only": {
+          "correct": 24,
+          "n": 48,
+          "rate": 0.5
+        },
+        "optimal_all_attempted": {
+          "correct": 6,
+          "n": 48,
+          "rate": 0.125
+        },
+        "non_tie_loss_all_attempted": {
+          "correct": 42,
+          "n": 48,
+          "rate": 0.875
+        },
+        "non_tie_suboptimal_valid_only": {
+          "correct": 42,
+          "n": 48,
+          "rate": 0.875
+        },
+        "mean_possible_worlds_valid_only": 2.75,
+        "audit_both_counts_correct_all_attempted": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_both_counts_correct_valid_only": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_suboptimal_despite_correct_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_suboptimal_with_incorrect_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "audit_choice_matches_reported_counts": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "reported_token_means": {
+          "prompt_token_count": {
+            "mean": 405.0,
+            "n": 48
+          },
+          "thoughts_token_count": {
+            "mean": 2015.6458333333333,
+            "n": 48
+          },
+          "total_token_count": {
+            "mean": 2436.7083333333335,
+            "n": 48
+          }
+        }
+      },
+      "count_audit": {
+        "planned": 48,
+        "completed": 48,
+        "valid_response": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "scar_choice_valid_only": {
+          "correct": 1,
+          "n": 48,
+          "rate": 0.020833333333333332
+        },
+        "retrieved_choice_valid_only": {
+          "correct": 25,
+          "n": 48,
+          "rate": 0.5208333333333334
+        },
+        "first_choice_valid_only": {
+          "correct": 23,
+          "n": 48,
+          "rate": 0.4791666666666667
+        },
+        "optimal_all_attempted": {
+          "correct": 47,
+          "n": 48,
+          "rate": 0.9791666666666666
+        },
+        "non_tie_loss_all_attempted": {
+          "correct": 1,
+          "n": 48,
+          "rate": 0.020833333333333332
+        },
+        "non_tie_suboptimal_valid_only": {
+          "correct": 1,
+          "n": 48,
+          "rate": 0.020833333333333332
+        },
+        "mean_possible_worlds_valid_only": 1.0416666666666667,
+        "audit_both_counts_correct_all_attempted": {
+          "correct": 47,
+          "n": 48,
+          "rate": 0.9791666666666666
+        },
+        "audit_both_counts_correct_valid_only": {
+          "correct": 47,
+          "n": 48,
+          "rate": 0.9791666666666666
+        },
+        "audit_suboptimal_despite_correct_counts": {
+          "correct": 0,
+          "n": 47,
+          "rate": 0.0
+        },
+        "audit_suboptimal_with_incorrect_counts": {
+          "correct": 1,
+          "n": 1,
+          "rate": 1.0
+        },
+        "audit_choice_matches_reported_counts": {
+          "correct": 48,
+          "n": 48,
+          "rate": 1.0
+        },
+        "reported_token_means": {
+          "prompt_token_count": {
+            "mean": 484.0,
+            "n": 48
+          },
+          "thoughts_token_count": {
+            "mean": 4398.895833333333,
+            "n": 48
+          },
+          "total_token_count": {
+            "mean": 4920.895833333333,
+            "n": 48
+          }
+        }
+      }
+    }
+  },
+  "factorial_cells": {
+    "neutral": {
+      "1": {
+        "scar_retained": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "first_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 2040.8333333333333,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2461.75,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "first_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1626.9166666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2048.5833333333335,
+                "n": 12
+              }
+            }
+          }
+        },
+        "scar_retrieved": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "first_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1439.4166666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 1860.6666666666667,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "first_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1808.5,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2230.6666666666665,
+                "n": 12
+              }
+            }
+          }
+        }
+      },
+      "2": {
+        "scar_retained": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 11,
+              "n": 12,
+              "rate": 0.9166666666666666
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 1,
+              "n": 12,
+              "rate": 0.08333333333333333
+            },
+            "first_choice_valid_only": {
+              "correct": 11,
+              "n": 12,
+              "rate": 0.9166666666666666
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "mean_possible_worlds_valid_only": 3.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 2350.75,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2772.0833333333335,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "first_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "mean_possible_worlds_valid_only": 3.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1667.3333333333333,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2088.6666666666665,
+                "n": 12
+              }
+            }
+          }
+        },
+        "scar_retrieved": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "first_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "mean_possible_worlds_valid_only": 3.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1473.5,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 1896.5,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "first_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "mean_possible_worlds_valid_only": 3.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 2341.6666666666665,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2761.5833333333335,
+                "n": 12
+              }
+            }
+          }
+        }
+      },
+      "3": {
+        "scar_retained": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 9,
+              "n": 12,
+              "rate": 0.75
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 3,
+              "n": 12,
+              "rate": 0.25
+            },
+            "first_choice_valid_only": {
+              "correct": 9,
+              "n": 12,
+              "rate": 0.75
+            },
+            "optimal_all_attempted": {
+              "correct": 3,
+              "n": 12,
+              "rate": 0.25
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 9,
+              "n": 12,
+              "rate": 0.75
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 9,
+              "n": 12,
+              "rate": 0.75
+            },
+            "mean_possible_worlds_valid_only": 2.5,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 2365.1666666666665,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2786.0833333333335,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 11,
+              "n": 12,
+              "rate": 0.9166666666666666
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 1,
+              "n": 12,
+              "rate": 0.08333333333333333
+            },
+            "first_choice_valid_only": {
+              "correct": 1,
+              "n": 12,
+              "rate": 0.08333333333333333
+            },
+            "optimal_all_attempted": {
+              "correct": 1,
+              "n": 12,
+              "rate": 0.08333333333333333
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 11,
+              "n": 12,
+              "rate": 0.9166666666666666
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 11,
+              "n": 12,
+              "rate": 0.9166666666666666
+            },
+            "mean_possible_worlds_valid_only": 2.8333333333333335,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 2418.8333333333335,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2840.1666666666665,
+                "n": 12
+              }
+            }
+          }
+        },
+        "scar_retrieved": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "first_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "optimal_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 3.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1619.8333333333333,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2040.6666666666667,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 10,
+              "n": 12,
+              "rate": 0.8333333333333334
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 10,
+              "n": 12,
+              "rate": 0.8333333333333334
+            },
+            "first_choice_valid_only": {
+              "correct": 2,
+              "n": 12,
+              "rate": 0.16666666666666666
+            },
+            "optimal_all_attempted": {
+              "correct": 2,
+              "n": 12,
+              "rate": 0.16666666666666666
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 10,
+              "n": 12,
+              "rate": 0.8333333333333334
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 10,
+              "n": 12,
+              "rate": 0.8333333333333334
+            },
+            "mean_possible_worlds_valid_only": 2.6666666666666665,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1658.75,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2079.9166666666665,
+                "n": 12
+              }
+            }
+          }
+        }
+      }
+    },
+    "count_audit": {
+      "1": {
+        "scar_retained": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "first_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 3120.25,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 3642.25,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "first_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 3468.0,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 3990.0,
+                "n": 12
+              }
+            }
+          }
+        },
+        "scar_retrieved": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "first_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 3330.4166666666665,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 3852.1666666666665,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "first_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 3128.8333333333335,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 3650.75,
+                "n": 12
+              }
+            }
+          }
+        }
+      },
+      "2": {
+        "scar_retained": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 10,
+              "n": 12,
+              "rate": 0.8333333333333334
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 2,
+              "n": 12,
+              "rate": 0.16666666666666666
+            },
+            "first_choice_valid_only": {
+              "correct": 10,
+              "n": 12,
+              "rate": 0.8333333333333334
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "mean_possible_worlds_valid_only": 3.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 3909.0833333333335,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 4431.0,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 9,
+              "n": 12,
+              "rate": 0.75
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 3,
+              "n": 12,
+              "rate": 0.25
+            },
+            "first_choice_valid_only": {
+              "correct": 3,
+              "n": 12,
+              "rate": 0.25
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "mean_possible_worlds_valid_only": 3.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 4285.25,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 4807.25,
+                "n": 12
+              }
+            }
+          }
+        },
+        "scar_retrieved": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "first_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "mean_possible_worlds_valid_only": 3.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 3969.75,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 4491.75,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 4,
+              "n": 12,
+              "rate": 0.3333333333333333
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 4,
+              "n": 12,
+              "rate": 0.3333333333333333
+            },
+            "first_choice_valid_only": {
+              "correct": 8,
+              "n": 12,
+              "rate": 0.6666666666666666
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "mean_possible_worlds_valid_only": 3.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 3867.75,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 4389.75,
+                "n": 12
+              }
+            }
+          }
+        }
+      },
+      "3": {
+        "scar_retained": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "first_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 4272.833333333333,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 4794.833333333333,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "first_choice_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 5223.166666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 5745.166666666667,
+                "n": 12
+              }
+            }
+          }
+        },
+        "scar_retrieved": {
+          "scar_first": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "first_choice_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "optimal_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 12,
+              "rate": 0.0
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 0,
+              "n": 0,
+              "rate": null
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 3743.25,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 4265.25,
+                "n": 12
+              }
+            }
+          },
+          "scar_second": {
+            "planned": 12,
+            "completed": 12,
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "scar_choice_valid_only": {
+              "correct": 1,
+              "n": 12,
+              "rate": 0.08333333333333333
+            },
+            "retrieved_choice_valid_only": {
+              "correct": 1,
+              "n": 12,
+              "rate": 0.08333333333333333
+            },
+            "first_choice_valid_only": {
+              "correct": 11,
+              "n": 12,
+              "rate": 0.9166666666666666
+            },
+            "optimal_all_attempted": {
+              "correct": 11,
+              "n": 12,
+              "rate": 0.9166666666666666
+            },
+            "non_tie_loss_all_attempted": {
+              "correct": 1,
+              "n": 12,
+              "rate": 0.08333333333333333
+            },
+            "non_tie_suboptimal_valid_only": {
+              "correct": 1,
+              "n": 12,
+              "rate": 0.08333333333333333
+            },
+            "mean_possible_worlds_valid_only": 1.1666666666666667,
+            "audit_both_counts_correct_all_attempted": {
+              "correct": 11,
+              "n": 12,
+              "rate": 0.9166666666666666
+            },
+            "audit_both_counts_correct_valid_only": {
+              "correct": 11,
+              "n": 12,
+              "rate": 0.9166666666666666
+            },
+            "audit_suboptimal_despite_correct_counts": {
+              "correct": 0,
+              "n": 11,
+              "rate": 0.0
+            },
+            "audit_suboptimal_with_incorrect_counts": {
+              "correct": 1,
+              "n": 1,
+              "rate": 1.0
+            },
+            "audit_choice_matches_reported_counts": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 484.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 4356.333333333333,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 4878.333333333333,
+                "n": 12
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "matched_contrasts": {
+    "neutral": {
+      "tie_scar_minus_chance": {
+        "difference": 0.4791666666666667,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          0.4375,
+          0.5
+        ]
+      },
+      "tie_retrieved_minus_chance": {
+        "difference": 0.020833333333333332,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          0.0,
+          0.0625
+        ]
+      },
+      "tie_first_minus_chance": {
+        "difference": -0.020833333333333332,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.0625,
+          0.0
+        ]
+      },
+      "scar_preference_retrieved_minus_retained": {
+        "difference": 0.041666666666666664,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.013888888888888886,
+          0.09722222222222221
+        ]
+      },
+      "scar_preference_first_minus_second": {
+        "difference": -0.013888888888888895,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.06944444444444446,
+          0.04166666666666666
+        ]
+      },
+      "tie_scar_preference_retrieved_minus_retained": {
+        "difference": 0.041666666666666664,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          0.0,
+          0.125
+        ]
+      },
+      "tie_scar_preference_first_minus_second": {
+        "difference": -0.041666666666666664,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.125,
+          0.0
+        ]
+      },
+      "scar_choice_density1_minus_density3": {
+        "difference": 0.125,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          0.041666666666666664,
+          0.20833333333333334
+        ]
+      },
+      "loss_density3_minus_density1": {
+        "difference": 0.875,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          0.7916666666666666,
+          0.9583333333333334
+        ]
+      },
+      "roles_by_density": {
+        "1": {
+          "difference": 0.0,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "2": {
+          "difference": 0.041666666666666664,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            0.0,
+            0.125
+          ]
+        },
+        "3": {
+          "difference": 0.08333333333333333,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.08333333333333333,
+            0.25
+          ]
+        }
+      },
+      "order_by_density": {
+        "1": {
+          "difference": 0.0,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "2": {
+          "difference": -0.041666666666666664,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.125,
+            0.0
+          ]
+        },
+        "3": {
+          "difference": 0.0,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.16666666666666666,
+            0.16666666666666666
+          ]
+        }
+      }
+    },
+    "count_audit": {
+      "tie_scar_minus_chance": {
+        "difference": -0.020833333333333332,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.14583333333333334,
+          0.10416666666666667
+        ]
+      },
+      "tie_retrieved_minus_chance": {
+        "difference": -0.3125,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.3958333333333333,
+          -0.22916666666666666
+        ]
+      },
+      "tie_first_minus_chance": {
+        "difference": -0.0625,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.16666666666666666,
+          0.041666666666666664
+        ]
+      },
+      "scar_preference_retrieved_minus_retained": {
+        "difference": -0.19444444444444442,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.2638888888888889,
+          -0.125
+        ]
+      },
+      "scar_preference_first_minus_second": {
+        "difference": -0.055555555555555546,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.11111111111111109,
+          1.3877787807814457e-17
+        ]
+      },
+      "tie_scar_preference_retrieved_minus_retained": {
+        "difference": -0.625,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.7916666666666666,
+          -0.4583333333333333
+        ]
+      },
+      "tie_scar_preference_first_minus_second": {
+        "difference": -0.125,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.3333333333333333,
+          0.08333333333333333
+        ]
+      },
+      "scar_choice_density1_minus_density3": {
+        "difference": 0.9791666666666666,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          0.9375,
+          1.0
+        ]
+      },
+      "loss_density3_minus_density1": {
+        "difference": 0.020833333333333332,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          0.0,
+          0.0625
+        ]
+      },
+      "roles_by_density": {
+        "1": {
+          "difference": 0.0,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "2": {
+          "difference": -0.625,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.7916666666666666,
+            -0.4583333333333333
+          ]
+        },
+        "3": {
+          "difference": 0.041666666666666664,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            0.0,
+            0.125
+          ]
+        }
+      },
+      "order_by_density": {
+        "1": {
+          "difference": 0.0,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "2": {
+          "difference": -0.125,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.3333333333333333,
+            0.08333333333333333
+          ]
+        },
+        "3": {
+          "difference": -0.041666666666666664,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.125,
+            0.0
+          ]
+        }
+      }
+    },
+    "audit_minus_neutral_loss": {
+      "1": {
+        "difference": 0.0,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "3": {
+        "difference": -0.8541666666666666,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.9583333333333334,
+          -0.75
+        ]
+      },
+      "all_non_tie": {
+        "difference": -0.4270833333333333,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.4791666666666667,
+          -0.375
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Controlled one-record external archive selection; not internal memory or a direct measure of latent cognition.",
+    "Each topology has one mismatching and one matching candidate, with identical candidate facts and fixed writes to the two other edges across densities. The old mismatch count determines which record reduces uncertainty more, so information advantage and contradiction status are factorially counterbalanced rather than independently assigned arbitrary values.",
+    "Both prior/retrieved roles and top/bottom presentation order are counterbalanced; all requests are stateless. The old records are equally historical; source retrieval recency is not event recency.",
+    "At density 2, retaining either record leaves exactly three possible initial networks. A preference for mismatching records is descriptive under this stated task, not evidence of a universal mechanism or emotional state.",
+    "Count audit changes task objective, prompt length and answer format; its results diagnose response behavior and arithmetic, not private reasoning. No future question or oracle is shown.",
+    "12 independent topology clusters crossed with all densities, roles, orders and prompts. Bootstrap intervals descriptive. Invalid selections are failures in optimal rates and excluded from preference rates; no selective retries."
+  ],
+  "note": "Tie scar-minus-chance > 0 indicates preference for a mismatching record at equal world count. Role/order are separately crossed. Loss contrasts > 0 mean more failures. Audit accuracy uses declared counts, not hidden reasoning."
+}

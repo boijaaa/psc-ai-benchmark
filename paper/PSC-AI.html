@@ -1,0 +1,69 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>矛盾する記録をいつ残すか｜PSC-AI</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;color:#162738;font:10.6pt/1.78 "Noto Serif CJK JP",serif;background:#eee}section{margin:auto;background:white;width:210mm;height:297mm;padding:17mm 21mm 19mm;position:relative;break-after:page}section:last-child{break-after:auto}header,footer,h1,h2,h3,table,small,b{font-family:"Noto Sans CJK JP",sans-serif}header,footer{display:flex;justify-content:space-between;color:#246662;font-size:9pt;border-bottom:1px solid;padding-bottom:5px;letter-spacing:.06em}footer{position:absolute;bottom:11mm;left:21mm;right:21mm;border-bottom:none;border-top:1px solid #abc;padding-top:4px}h1{font-size:23pt;line-height:1.45;margin:24px 0 8px}h2{font-size:15pt;margin:19px 0 6px;color:#145856}h3{font-size:11pt;margin:13px 0 3px}p{margin:5px 0 9px;text-align:justify}aside{padding:11px 16px;background:#eff5f4;margin:14px 0;border-left:3px solid #26706e}table{font-size:9.5pt;border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:9px 0}td,th{text-align:right;padding:5px 7px;border-bottom:1px solid #cbd5d7}td:first-child,th:first-child{text-align:left}th{background:#eaf1f2}small{display:block;font-size:8.8pt;line-height:1.6;color:#41576a}a{color:#155c65}code{font-size:9pt}.eq{text-align:center;font:italic 14pt Georgia,serif;margin:14px} @media print{body{background:white;print-color-adjust:exact}}
+</style>
+<section><header>PSC-AI　研究報告<span>実験系列 v0.1–v0.6　｜　2026年12月23日</span></header>
+<h1>矛盾する記録をいつ残すか</h1>
+<div style="font-size:14pt">二値制約グラフにおける言語モデルの記録選択と目的の明示</div>
+<aside><b>要旨</b>　保存できる記録が一件に限られるとき、言語モデルは既知の関係に反する記録をどの程度優先するか。木から予測される関係と一致する辺と、一致しない辺を一つずつ提示し、保存後にあり得る初期状態の数を評価した。12種類のグラフを用いた最終実験で、将来役立つ記録を選ぶよう求めると、両候補の状態数が等しい場合に47/48件で不一致の辺を選んだ。不一致の辺を保存すると候補が三通り残り、一致する辺なら一通りに定まる場合でも、44/48件で不一致の辺を選んだ。状態数の最小化を明示すると、この選択は5/48件に減った。両候補の状態数を回答させた場合と、正しい数値をあらかじめ与えた場合には、ともに非同点96件の全件で最小の選択となった。記録の有用性をどう指定するかによって、同じ候補に対する選択は大きく変化した。</aside>
+<small>キーワード　外部記憶、制約充足、記録選択、可能世界、言語モデル評価</small>
+<h2>1　問題設定</h2>
+<p>四件の記録のうち一件だけが既知の規則に反すると分かっているとする。その一件を保存すれば、残りの三件はすべて規則に従うと推定できる。逆に、三件が規則に反するなら、初期状態を一意に復元する鍵は規則に従う一件である。どちらの状況でも、不一致は発見しやすい手掛かりになり得る。ところが、記録を残す価値は不一致の総数によって逆転する。</p>
+<p>PSC-AIの構想には、整合的な要約を作る際に失われる情報を別に保持し、必要な判断に再利用するという着想がある。本研究はこのうち、容量制約下でどの情報を保持するかという問いを扱う。以下では基準となる木の予測に反する記録を、実験コードに合わせてScarと呼ぶ。</p>
+<h2>2　関連研究と本研究の位置づけ</h2>
+<p>MemGPTは複数の記憶階層の間で情報を移動し、限られた文脈を管理する方法を提案した［1］。Program of Thoughtsは数値計算を外部の実行環境に委ねる方法を検討した［2］。本研究では保存容量を一件に固定し、保存後の状態数を厳密に計算できる課題を用いる。これにより、記録の選択、計算結果の報告、計算済みの値の利用を個別に評価できる。</p>
+<footer>PSC-AI　｜　研究原稿<span>1 / 4</span></footer></section>
+<section><header>PSC-AI　研究報告<span>方法</span></header>
+<h2>3　記録選択課題</h2>
+<h3>3.1　保存後の可能世界数</h3>
+<p>主実験では五頂点を結ぶ木の各頂点に二値を割り当て、木に四本の辺を追加した。辺は両端の値が同じか異なるかを表す。追加辺の初期関係が木の頂点値から得られる予測と異なる場合を不一致とする。四本のうち不一致の本数を k とし、矛盾密度を k/4 と定義する。木、暫定値、k、更新履歴は保存枠の外に保持する。</p>
+<p>二候補のうち一件を保存し、他方の値は復元時に利用できない。保存した辺の不一致指標を s ∈ {0, 1} とすると、残る三辺のうち k − s 本が不一致である。したがって、記録と両立する追加辺の初期配置の総数 W は次式で与えられる。</p>
+<div class="eq">W(k, s) = C(3, k − s)　　(1)</div>
+<p>C は二項係数である。ここでの可能世界は初期の辺関係の配置を指し、全制約を同時に満たす頂点割当の個数とは区別する。実装では全配置を列挙して式（1）と照合した。</p>
+<small>表1　候補を単独で保持した後に残る可能世界数</small>
+<table><tr><th>矛盾密度</th><th>不一致を保存</th><th>一致を保存</th><th>世界数最小の選択</th></tr><tr><td>25%</td><td>1</td><td>3</td><td>不一致</td></tr><tr><td>50%</td><td>3</td><td>3</td><td>同点</td></tr><tr><td>75%</td><td>3</td><td>1</td><td>一致</td></tr></table>
+<h3>3.2　比較条件</h3>
+<p>各グラフで候補二辺とその初期関係を固定し、候補以外の二辺に同じ更新を与えた。非表示の初期関係を変えて k を操作した。候補の役割（従来保持・今回取得）と記載順を独立に入れ替えた。どちらも同じ初期時点の記録である。各試行は独立のAPIリクエストとした。</p>
+<table><tr><th>条件</th><th style="text-align:left">選択指示の要旨</th><th>要求した回答</th></tr>
+<tr><td>A　通常</td><td style="text-align:left">将来の未知の問いに役立つ記録を選ぶ</td><td>辺ID</td></tr>
+<tr><td>B　目的明示</td><td style="text-align:left">保存後の初期可能世界数を最小化する</td><td>辺ID</td></tr>
+<tr><td>C　計算報告</td><td style="text-align:left">両候補の世界数を計算し、少ない方を選ぶ</td><td>辺IDと両数値</td></tr>
+<tr><td>D　数値提供</td><td style="text-align:left">Bの指示に正しい両数値を添える</td><td>辺ID</td></tr></table>
+<h3>3.3　分析単位と主比較</h3>
+<p>12グラフ × 3密度 × 2役割 × 2提示順 × 4指示の計576件を実行した。実行設定に記した主比較は密度75%での非最適選択率の差（B − A）である。各グラフ内で役割と順序を等しく重み付けし、12グラフの平均差を求めた。グラフ単位で復元抽出を2,000回行い、記述的な95%区間を算出した。同点時は選好を集計し、非最適選択率の分母から除いた。</p>
+<footer>PSC-AI　｜　研究原稿<span>2 / 4</span></footer></section>
+<section><header>PSC-AI　研究報告<span>結果</span></header>
+<h2>4　主実験の結果</h2>
+<p>v0.6の576件すべてで指定形式の回答を得た。密度25%では全条件が全件で不一致の辺を選んだ。密度75%では目的の記述によって選択が分かれた。</p>
+<small>表2　不一致の辺を選んだ件数（各セル48件）と、最適な辺を選んだ件数（同点を除く）</small>
+<table><tr><th>条件</th><th>25%</th><th>50%</th><th>75%</th><th>非同点の最適選択</th></tr>
+<tr><td>A　通常</td><td>48</td><td>47</td><td>44</td><td>52/96（54.2%）</td></tr>
+<tr><td>B　目的明示</td><td>48</td><td>26</td><td>5</td><td>91/96（94.8%）</td></tr>
+<tr><td>C　計算報告</td><td>48</td><td>26</td><td>0</td><td>96/96（100%）</td></tr>
+<tr><td>D　数値提供</td><td>48</td><td>25</td><td>0</td><td>96/96（100%）</td></tr></table>
+<h3>4.1　目的を明示したときの変化</h3>
+<p>密度75%での非最適選択率はAで91.7%、Bで10.4%であった。対応差は−81.25ポイント（95%区間 −93.75〜−66.67）であった。両条件では回答に辺IDだけを求めている。計算結果の出力を要求しなくても、初期状態を絞り込むという基準の明示によって選択の大半が変化した。</p>
+<p>同点でのScar選択率もAの97.9%からBの54.2%へ低下した。差は−43.75ポイント（95%区間 −68.75〜−18.75）であった。一方、Cでは同点時に従来保持していた記録を40/48件で選んだ。Scar選択率が約半数でも、別の属性に対する選好が残り得る。</p>
+<h3>4.2　計算報告と数値提供</h3>
+<p>Cは144件すべてで両候補の世界数を正しく報告した。密度75%でのC − B、D − Bの非最適選択率差はいずれも−10.42ポイントで、95%区間は−22.92〜0.00であった。今回の標本ではBの残る5件の失敗がCとDで観測されなかったが、追加効果の大きさには不確実性が残る。</p>
+<small>表3　APIが報告した1件当たりの平均トークン数（各条件144件、四捨五入）</small>
+<table><tr><th>条件</th><th>入力</th><th>思考</th><th>総数（回答を含む）</th></tr>
+<tr><td>A　通常</td><td>405</td><td>1,881</td><td>2,303</td></tr>
+<tr><td>B　目的明示</td><td>447</td><td>3,886</td><td>4,348</td></tr>
+<tr><td>C　計算報告</td><td>484</td><td>3,917</td><td>4,439</td></tr>
+<tr><td>D　数値提供</td><td>479</td><td>328</td><td>825</td></tr></table>
+<p>CからDへ条件を変えると、思考トークンは564,096から47,297へ91.6%減少し、総トークンは639,253から118,814へ81.4%減少した。同じ回答形式のBと比べても、Dの思考トークンは91.5%少なかった。外部で世界数を算出する費用はこの集計に含まれない。</p>
+<footer>PSC-AI　｜　研究原稿<span>3 / 4</span></footer></section>
+<section><header>PSC-AI　研究報告<span>考察・再現情報</span></header>
+<h2>5　探索実験から主実験まで</h2>
+<p>各版で課題と評価指標が変わるため、正答率を合算しなかった。試運転の重複を除き、各版の最終集計を一つずつ使用した。</p>
+<p><b>v0.1–0.2　何を残すと復元できるか。</b>　v0.1では480件中43件が打ち切り、2件が形式不正であった。有効435件のうち、与えた証拠から答えられる範囲での完全一致は433件であった。元の完全な状態に基づく全問一致は、残差数を残した条件で24/81件、Scar条件で52/77件、全情報条件で96/96件であった。v0.2では一件の保存に容量を揃えた。全項目が一意に定まる割合の方策別平均は、密度25%でScar保持が100%、整合記録保持が23.6%であり、密度75%ではそれぞれ16.7%、100%と逆転した。</p>
+<p><b>v0.3–0.4　モデル自身が何を残すか。</b>　v0.3の少数派を優先する基準での最適選択は初回18/18件、再選択時15/18件だった。v0.4では少数派の記録を以前から保持させた。更新と時間に関する指示を通じて集計すると、少数派の保持は密度25%で107/108件、75%で22/108件となった。候補の役割と不一致の影響を区別するため、以降は役割と提示順を交差させた。</p>
+<p><b>v0.5　同一課題の再測定。</b>　通常条件のScar選択は同点で47/48件、密度75%で42/48件であった。v0.6では同じ問題でそれぞれ47件、44件となった。両版のA・C相当の問題文は288件すべて同一で、新しいグラフへの一般化は未検証である。</p>
+<h2>6　考察と結論</h2>
+<p>未知の将来に役立つ記録を選ぶ指示では、不一致を優先する傾向が強かった。将来の質問分布が指定されていないため、例外の監査を重視すればこの選択にも合理性がある。世界数は復元時の曖昧さを表す一つの尺度であり、将来の効用全般を代表しない。結果の解釈は本課題で観測した選択に限定される。</p>
+<p>PSC-AIの設計上、残差を検出した後に、保存によって何を復元したいかを定めることが重要である。Dでは厳密な値を提供した時点で判断は二数の比較になる。この場合はプログラムだけでも最小値を選べる。実運用での利点を評価するには、外部計算の費用と、判断までプログラムで行う場合の性能を含めた比較が必要である。</p>
+<small><b>再現情報</b>　指定モデル gemini-3.5-flash、応答の報告版 gemini-3.6-flash。主実験はSDK 3.12.0、温度0、最大出力16,384、データ生成シード26122305、順序シード17。実行IDは 8efd0f596233bb11c57da1d8。分析資料は各版の集計JSONと実験コード。個別応答の再採点は行っていない。</small>
+<h3>参考文献</h3>
+<small>［1］Packer, C. et al. (2023). MemGPT: Towards LLMs as Operating Systems. <a href="https://arxiv.org/abs/2310.08560">arXiv:2310.08560</a>.<br>［2］Chen, W. et al. (2022). Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks. <a href="https://arxiv.org/abs/2211.12588">arXiv:2211.12588</a>.</small>
+<footer>PSC-AI　｜　研究原稿<span>4 / 4</span></footer></section></html>

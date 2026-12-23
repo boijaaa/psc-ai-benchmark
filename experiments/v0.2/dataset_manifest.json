@@ -1,0 +1,24 @@
+{
+  "protocol": "psc-ai-api-selection-v0.2",
+  "sha256": "54223c8a69aadb40e896f5aff329526f88006d92d7b363cbade77a7fb7ef21d2",
+  "questions": 288,
+  "families": 18,
+  "update_types": [
+    "independent_flip",
+    "subset_chords_update",
+    "all_chords_update",
+    "tree_flip"
+  ],
+  "record_choices_per_case": 4,
+  "initial_residual_counts": [
+    1,
+    2,
+    3
+  ],
+  "policies": [
+    "random",
+    "scar",
+    "consistent"
+  ],
+  "seed": 26122301
+}

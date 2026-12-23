@@ -1,0 +1,20 @@
+{
+  "protocol": "psc-ai-api-memory-v0.1",
+  "sha256": "0661beada585311833b2ba124fb6d6502449c16472bb9f001378404161c1b156",
+  "questions": 480,
+  "families": 24,
+  "update_types": [
+    "independent_flip",
+    "subset_chords_update",
+    "all_chords_update",
+    "tree_flip"
+  ],
+  "arms": [
+    "consensus",
+    "residual",
+    "scar",
+    "reexpand",
+    "full"
+  ],
+  "seed": 260611
+}

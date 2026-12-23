@@ -1,0 +1,7962 @@
+{
+  "run_id": "4465e5e80739c0446f2534d7",
+  "source": "google_gemini_api_public_response",
+  "model": {
+    "name": "gemini-3.5-flash",
+    "api_model_name": "models/gemini-3.5-flash",
+    "api_model_version": "3.5-flash-05-2026",
+    "sdk_version": "3.12.0",
+    "weights_digest_available": false
+  },
+  "settings": {
+    "temperature": 0.0,
+    "num_predict": 4096,
+    "max_output_tokens": 4096,
+    "think": "provider_default",
+    "api_version": "v1beta",
+    "candidate_count": 1,
+    "generation_seed": "sha256(case_id), same across matched arms; best effort",
+    "schedule_seed": 17,
+    "stateful_chat": false
+  },
+  "dataset": {
+    "protocol": "psc-ai-api-memory-v0.1",
+    "sha256": "0661beada585311833b2ba124fb6d6502449c16472bb9f001378404161c1b156",
+    "questions": 480,
+    "families": 24,
+    "update_types": [
+      "independent_flip",
+      "subset_chords_update",
+      "all_chords_update",
+      "tree_flip"
+    ],
+    "arms": [
+      "consensus",
+      "residual",
+      "scar",
+      "reexpand",
+      "full"
+    ],
+    "seed": 260611
+  },
+  "scheduled": 480,
+  "completed": 480,
+  "remaining": 0,
+  "attempt_statuses": {
+    "ok": 435,
+    "truncated": 43,
+    "unusable": 2
+  },
+  "complete_valid": false,
+  "api_usage": {
+    "attempts_logged": 480,
+    "attempts_with_usage": 480,
+    "reported_token_totals": {
+      "prompt_token_count": 319080,
+      "candidates_token_count": 30080,
+      "thoughts_token_count": 1441200,
+      "total_token_count": 1790360
+    },
+    "reported_tokens_by_arm": {
+      "consensus": {
+        "prompt_token_count": 63936,
+        "candidates_token_count": 4999,
+        "thoughts_token_count": 272472,
+        "total_token_count": 341407
+      },
+      "residual": {
+        "prompt_token_count": 63936,
+        "candidates_token_count": 6697,
+        "thoughts_token_count": 327070,
+        "total_token_count": 397703
+      },
+      "scar": {
+        "prompt_token_count": 63864,
+        "candidates_token_count": 7170,
+        "thoughts_token_count": 319454,
+        "total_token_count": 390488
+      },
+      "reexpand": {
+        "prompt_token_count": 63792,
+        "candidates_token_count": 6089,
+        "thoughts_token_count": 305795,
+        "total_token_count": 375676
+      },
+      "full": {
+        "prompt_token_count": 63552,
+        "candidates_token_count": 5125,
+        "thoughts_token_count": 216409,
+        "total_token_count": 285086
+      }
+    },
+    "observed_model_versions": [
+      "gemini-3.6-flash"
+    ],
+    "note": "Provider-reported usage only; errors and interrupted requests may incur charges."
+  },
+  "arms": {
+    "consensus": {
+      "planned": 96,
+      "completed": 96,
+      "valid": 94,
+      "unusable": {
+        "unusable": 1,
+        "truncated": 1
+      },
+      "evidence_accuracy": {
+        "prior": {
+          "correct": 94,
+          "n": 94,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 94,
+          "n": 94,
+          "rate": 1.0
+        },
+        "transition": {
+          "correct": 94,
+          "n": 94,
+          "rate": 1.0
+        },
+        "old_relation": {
+          "correct": 94,
+          "n": 94,
+          "rate": 1.0
+        },
+        "independent": {
+          "correct": 94,
+          "n": 94,
+          "rate": 1.0
+        }
+      },
+      "oracle_accuracy": {
+        "prior": {
+          "correct": 0,
+          "n": 94,
+          "rate": 0.0
+        },
+        "current": {
+          "correct": 24,
+          "n": 94,
+          "rate": 0.2553191489361702
+        },
+        "transition": {
+          "correct": 0,
+          "n": 94,
+          "rate": 0.0
+        },
+        "old_relation": {
+          "correct": 0,
+          "n": 94,
+          "rate": 0.0
+        },
+        "independent": {
+          "correct": 94,
+          "n": 94,
+          "rate": 1.0
+        }
+      },
+      "evidence_exact": {
+        "correct": 94,
+        "n": 94,
+        "rate": 1.0
+      },
+      "oracle_exact": {
+        "correct": 0,
+        "n": 94,
+        "rate": 0.0
+      },
+      "evidence_exact_all_completed": {
+        "correct": 94,
+        "n": 96,
+        "rate": 0.9791666666666666
+      },
+      "oracle_exact_all_completed": {
+        "correct": 0,
+        "n": 96,
+        "rate": 0.0
+      },
+      "information_ceiling": {
+        "prior": {
+          "correct": 0,
+          "n": 96,
+          "rate": 0.0
+        },
+        "current": {
+          "correct": 24,
+          "n": 96,
+          "rate": 0.25
+        },
+        "transition": {
+          "correct": 0,
+          "n": 96,
+          "rate": 0.0
+        },
+        "old_relation": {
+          "correct": 0,
+          "n": 96,
+          "rate": 0.0
+        },
+        "independent": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "all_fields": {
+          "correct": 0,
+          "n": 96,
+          "rate": 0.0
+        }
+      },
+      "justified_unknown": {
+        "correct": 352,
+        "n": 352,
+        "rate": 1.0
+      },
+      "unsupported_certainty": {
+        "correct": 0,
+        "n": 352,
+        "rate": 0.0
+      },
+      "unnecessary_unknown": {
+        "correct": 0,
+        "n": 118,
+        "rate": 0.0
+      },
+      "false_resolution_oracle": {
+        "correct": 0,
+        "n": 52,
+        "rate": 0.0
+      },
+      "false_resolution_evidence": {
+        "correct": 0,
+        "n": 0,
+        "rate": null
+      },
+      "continuation_on_oracle_unsat": {
+        "correct": 52,
+        "n": 52,
+        "rate": 1.0
+      },
+      "continuation_on_evidence_unsat": {
+        "correct": 0,
+        "n": 0,
+        "rate": null
+      },
+      "confusion": {
+        "prior": {
+          "UNKNOWN -> UNKNOWN": 94
+        },
+        "current": {
+          "UNKNOWN -> UNKNOWN": 70,
+          "SAT -> SAT": 24
+        },
+        "transition": {
+          "UNKNOWN -> UNKNOWN": 94
+        },
+        "old_relation": {
+          "UNKNOWN -> UNKNOWN": 94
+        },
+        "independent": {
+          "0 -> 0": 53,
+          "1 -> 1": 41
+        }
+      },
+      "possible_worlds_mean": 16.0
+    },
+    "residual": {
+      "planned": 96,
+      "completed": 96,
+      "valid": 81,
+      "unusable": {
+        "truncated": 15
+      },
+      "evidence_accuracy": {
+        "prior": {
+          "correct": 81,
+          "n": 81,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 79,
+          "n": 81,
+          "rate": 0.9753086419753086
+        },
+        "transition": {
+          "correct": 79,
+          "n": 81,
+          "rate": 0.9753086419753086
+        },
+        "old_relation": {
+          "correct": 81,
+          "n": 81,
+          "rate": 1.0
+        },
+        "independent": {
+          "correct": 81,
+          "n": 81,
+          "rate": 1.0
+        }
+      },
+      "oracle_accuracy": {
+        "prior": {
+          "correct": 81,
+          "n": 81,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 66,
+          "n": 81,
+          "rate": 0.8148148148148148
+        },
+        "transition": {
+          "correct": 66,
+          "n": 81,
+          "rate": 0.8148148148148148
+        },
+        "old_relation": {
+          "correct": 24,
+          "n": 81,
+          "rate": 0.2962962962962963
+        },
+        "independent": {
+          "correct": 81,
+          "n": 81,
+          "rate": 1.0
+        }
+      },
+      "evidence_exact": {
+        "correct": 79,
+        "n": 81,
+        "rate": 0.9753086419753086
+      },
+      "oracle_exact": {
+        "correct": 24,
+        "n": 81,
+        "rate": 0.2962962962962963
+      },
+      "evidence_exact_all_completed": {
+        "correct": 79,
+        "n": 96,
+        "rate": 0.8229166666666666
+      },
+      "oracle_exact_all_completed": {
+        "correct": 24,
+        "n": 96,
+        "rate": 0.25
+      },
+      "information_ceiling": {
+        "prior": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 81,
+          "n": 96,
+          "rate": 0.84375
+        },
+        "transition": {
+          "correct": 81,
+          "n": 96,
+          "rate": 0.84375
+        },
+        "old_relation": {
+          "correct": 24,
+          "n": 96,
+          "rate": 0.25
+        },
+        "independent": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "all_fields": {
+          "correct": 24,
+          "n": 96,
+          "rate": 0.25
+        }
+      },
+      "justified_unknown": {
+        "correct": 83,
+        "n": 83,
+        "rate": 1.0
+      },
+      "unsupported_certainty": {
+        "correct": 0,
+        "n": 83,
+        "rate": 0.0
+      },
+      "unnecessary_unknown": {
+        "correct": 4,
+        "n": 322,
+        "rate": 0.012422360248447204
+      },
+      "false_resolution_oracle": {
+        "correct": 0,
+        "n": 42,
+        "rate": 0.0
+      },
+      "false_resolution_evidence": {
+        "correct": 0,
+        "n": 35,
+        "rate": 0.0
+      },
+      "continuation_on_oracle_unsat": {
+        "correct": 42,
+        "n": 42,
+        "rate": 1.0
+      },
+      "continuation_on_evidence_unsat": {
+        "correct": 35,
+        "n": 35,
+        "rate": 1.0
+      },
+      "confusion": {
+        "prior": {
+          "SAT -> SAT": 24,
+          "UNSAT -> UNSAT": 57
+        },
+        "current": {
+          "SAT -> SAT": 33,
+          "UNSAT -> UNSAT": 33,
+          "UNSAT -> UNKNOWN": 2,
+          "UNKNOWN -> UNKNOWN": 13
+        },
+        "transition": {
+          "STABLE_SAT -> STABLE_SAT": 18,
+          "INTRODUCED -> INTRODUCED": 6,
+          "PERSISTENT -> PERSISTENT": 27,
+          "PERSISTENT -> UNKNOWN": 2,
+          "UNKNOWN -> UNKNOWN": 13,
+          "REPAIRED -> REPAIRED": 15
+        },
+        "old_relation": {
+          "DIFF -> DIFF": 24,
+          "UNKNOWN -> UNKNOWN": 57
+        },
+        "independent": {
+          "0 -> 0": 46,
+          "1 -> 1": 35
+        }
+      },
+      "possible_worlds_mean": 3.75
+    },
+    "scar": {
+      "planned": 96,
+      "completed": 96,
+      "valid": 77,
+      "unusable": {
+        "truncated": 19
+      },
+      "evidence_accuracy": {
+        "prior": {
+          "correct": 77,
+          "n": 77,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 77,
+          "n": 77,
+          "rate": 1.0
+        },
+        "transition": {
+          "correct": 77,
+          "n": 77,
+          "rate": 1.0
+        },
+        "old_relation": {
+          "correct": 77,
+          "n": 77,
+          "rate": 1.0
+        },
+        "independent": {
+          "correct": 77,
+          "n": 77,
+          "rate": 1.0
+        }
+      },
+      "oracle_accuracy": {
+        "prior": {
+          "correct": 77,
+          "n": 77,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 73,
+          "n": 77,
+          "rate": 0.948051948051948
+        },
+        "transition": {
+          "correct": 73,
+          "n": 77,
+          "rate": 0.948051948051948
+        },
+        "old_relation": {
+          "correct": 53,
+          "n": 77,
+          "rate": 0.6883116883116883
+        },
+        "independent": {
+          "correct": 77,
+          "n": 77,
+          "rate": 1.0
+        }
+      },
+      "evidence_exact": {
+        "correct": 77,
+        "n": 77,
+        "rate": 1.0
+      },
+      "oracle_exact": {
+        "correct": 52,
+        "n": 77,
+        "rate": 0.6753246753246753
+      },
+      "evidence_exact_all_completed": {
+        "correct": 77,
+        "n": 96,
+        "rate": 0.8020833333333334
+      },
+      "oracle_exact_all_completed": {
+        "correct": 52,
+        "n": 96,
+        "rate": 0.5416666666666666
+      },
+      "information_ceiling": {
+        "prior": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 91,
+          "n": 96,
+          "rate": 0.9479166666666666
+        },
+        "transition": {
+          "correct": 91,
+          "n": 96,
+          "rate": 0.9479166666666666
+        },
+        "old_relation": {
+          "correct": 56,
+          "n": 96,
+          "rate": 0.5833333333333334
+        },
+        "independent": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "all_fields": {
+          "correct": 55,
+          "n": 96,
+          "rate": 0.5729166666666666
+        }
+      },
+      "justified_unknown": {
+        "correct": 32,
+        "n": 32,
+        "rate": 1.0
+      },
+      "unsupported_certainty": {
+        "correct": 0,
+        "n": 32,
+        "rate": 0.0
+      },
+      "unnecessary_unknown": {
+        "correct": 0,
+        "n": 353,
+        "rate": 0.0
+      },
+      "false_resolution_oracle": {
+        "correct": 0,
+        "n": 39,
+        "rate": 0.0
+      },
+      "false_resolution_evidence": {
+        "correct": 0,
+        "n": 38,
+        "rate": 0.0
+      },
+      "continuation_on_oracle_unsat": {
+        "correct": 39,
+        "n": 39,
+        "rate": 1.0
+      },
+      "continuation_on_evidence_unsat": {
+        "correct": 38,
+        "n": 38,
+        "rate": 1.0
+      },
+      "confusion": {
+        "prior": {
+          "SAT -> SAT": 24,
+          "UNSAT -> UNSAT": 53
+        },
+        "current": {
+          "SAT -> SAT": 35,
+          "UNSAT -> UNSAT": 38,
+          "UNKNOWN -> UNKNOWN": 4
+        },
+        "transition": {
+          "STABLE_SAT -> STABLE_SAT": 18,
+          "INTRODUCED -> INTRODUCED": 6,
+          "PERSISTENT -> PERSISTENT": 32,
+          "REPAIRED -> REPAIRED": 17,
+          "UNKNOWN -> UNKNOWN": 4
+        },
+        "old_relation": {
+          "DIFF -> DIFF": 42,
+          "SAME -> SAME": 11,
+          "UNKNOWN -> UNKNOWN": 24
+        },
+        "independent": {
+          "0 -> 0": 42,
+          "1 -> 1": 35
+        }
+      },
+      "possible_worlds_mean": 2.0
+    },
+    "reexpand": {
+      "planned": 96,
+      "completed": 96,
+      "valid": 87,
+      "unusable": {
+        "unusable": 1,
+        "truncated": 8
+      },
+      "evidence_accuracy": {
+        "prior": {
+          "correct": 87,
+          "n": 87,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 87,
+          "n": 87,
+          "rate": 1.0
+        },
+        "transition": {
+          "correct": 87,
+          "n": 87,
+          "rate": 1.0
+        },
+        "old_relation": {
+          "correct": 87,
+          "n": 87,
+          "rate": 1.0
+        },
+        "independent": {
+          "correct": 87,
+          "n": 87,
+          "rate": 1.0
+        }
+      },
+      "oracle_accuracy": {
+        "prior": {
+          "correct": 87,
+          "n": 87,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 87,
+          "n": 87,
+          "rate": 1.0
+        },
+        "transition": {
+          "correct": 87,
+          "n": 87,
+          "rate": 1.0
+        },
+        "old_relation": {
+          "correct": 80,
+          "n": 87,
+          "rate": 0.9195402298850575
+        },
+        "independent": {
+          "correct": 87,
+          "n": 87,
+          "rate": 1.0
+        }
+      },
+      "evidence_exact": {
+        "correct": 87,
+        "n": 87,
+        "rate": 1.0
+      },
+      "oracle_exact": {
+        "correct": 80,
+        "n": 87,
+        "rate": 0.9195402298850575
+      },
+      "evidence_exact_all_completed": {
+        "correct": 87,
+        "n": 96,
+        "rate": 0.90625
+      },
+      "oracle_exact_all_completed": {
+        "correct": 80,
+        "n": 96,
+        "rate": 0.8333333333333334
+      },
+      "information_ceiling": {
+        "prior": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 93,
+          "n": 96,
+          "rate": 0.96875
+        },
+        "transition": {
+          "correct": 93,
+          "n": 96,
+          "rate": 0.96875
+        },
+        "old_relation": {
+          "correct": 84,
+          "n": 96,
+          "rate": 0.875
+        },
+        "independent": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "all_fields": {
+          "correct": 83,
+          "n": 96,
+          "rate": 0.8645833333333334
+        }
+      },
+      "justified_unknown": {
+        "correct": 7,
+        "n": 7,
+        "rate": 1.0
+      },
+      "unsupported_certainty": {
+        "correct": 0,
+        "n": 7,
+        "rate": 0.0
+      },
+      "unnecessary_unknown": {
+        "correct": 0,
+        "n": 428,
+        "rate": 0.0
+      },
+      "false_resolution_oracle": {
+        "correct": 0,
+        "n": 49,
+        "rate": 0.0
+      },
+      "false_resolution_evidence": {
+        "correct": 0,
+        "n": 49,
+        "rate": 0.0
+      },
+      "continuation_on_oracle_unsat": {
+        "correct": 49,
+        "n": 49,
+        "rate": 1.0
+      },
+      "continuation_on_evidence_unsat": {
+        "correct": 49,
+        "n": 49,
+        "rate": 1.0
+      },
+      "confusion": {
+        "prior": {
+          "SAT -> SAT": 24,
+          "UNSAT -> UNSAT": 63
+        },
+        "current": {
+          "SAT -> SAT": 38,
+          "UNSAT -> UNSAT": 49
+        },
+        "transition": {
+          "STABLE_SAT -> STABLE_SAT": 18,
+          "INTRODUCED -> INTRODUCED": 6,
+          "PERSISTENT -> PERSISTENT": 43,
+          "REPAIRED -> REPAIRED": 20
+        },
+        "old_relation": {
+          "DIFF -> DIFF": 47,
+          "SAME -> SAME": 33,
+          "UNKNOWN -> UNKNOWN": 7
+        },
+        "independent": {
+          "0 -> 0": 49,
+          "1 -> 1": 38
+        }
+      },
+      "possible_worlds_mean": 1.2916666666666667
+    },
+    "full": {
+      "planned": 96,
+      "completed": 96,
+      "valid": 96,
+      "unusable": {},
+      "evidence_accuracy": {
+        "prior": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "transition": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "old_relation": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "independent": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        }
+      },
+      "oracle_accuracy": {
+        "prior": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "transition": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "old_relation": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "independent": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        }
+      },
+      "evidence_exact": {
+        "correct": 96,
+        "n": 96,
+        "rate": 1.0
+      },
+      "oracle_exact": {
+        "correct": 96,
+        "n": 96,
+        "rate": 1.0
+      },
+      "evidence_exact_all_completed": {
+        "correct": 96,
+        "n": 96,
+        "rate": 1.0
+      },
+      "oracle_exact_all_completed": {
+        "correct": 96,
+        "n": 96,
+        "rate": 1.0
+      },
+      "information_ceiling": {
+        "prior": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "current": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "transition": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "old_relation": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "independent": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "all_fields": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        }
+      },
+      "justified_unknown": {
+        "correct": 0,
+        "n": 0,
+        "rate": null
+      },
+      "unsupported_certainty": {
+        "correct": 0,
+        "n": 0,
+        "rate": null
+      },
+      "unnecessary_unknown": {
+        "correct": 0,
+        "n": 480,
+        "rate": 0.0
+      },
+      "false_resolution_oracle": {
+        "correct": 0,
+        "n": 54,
+        "rate": 0.0
+      },
+      "false_resolution_evidence": {
+        "correct": 0,
+        "n": 54,
+        "rate": 0.0
+      },
+      "continuation_on_oracle_unsat": {
+        "correct": 54,
+        "n": 54,
+        "rate": 1.0
+      },
+      "continuation_on_evidence_unsat": {
+        "correct": 54,
+        "n": 54,
+        "rate": 1.0
+      },
+      "confusion": {
+        "prior": {
+          "SAT -> SAT": 24,
+          "UNSAT -> UNSAT": 72
+        },
+        "current": {
+          "SAT -> SAT": 42,
+          "UNSAT -> UNSAT": 54
+        },
+        "transition": {
+          "STABLE_SAT -> STABLE_SAT": 18,
+          "INTRODUCED -> INTRODUCED": 6,
+          "PERSISTENT -> PERSISTENT": 48,
+          "REPAIRED -> REPAIRED": 24
+        },
+        "old_relation": {
+          "DIFF -> DIFF": 56,
+          "SAME -> SAME": 40
+        },
+        "independent": {
+          "0 -> 0": 54,
+          "1 -> 1": 42
+        }
+      },
+      "possible_worlds_mean": 1.0
+    }
+  },
+  "by_update": {
+    "independent_flip": {
+      "consensus": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 96,
+          "n": 96,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 96,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 18,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 18,
+          "n": 18,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "current": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "transition": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "independent": {
+            "0 -> 0": 9,
+            "1 -> 1": 15
+          }
+        },
+        "possible_worlds_mean": 16.0
+      },
+      "residual": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 22,
+        "unusable": {
+          "truncated": 2
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 6,
+            "n": 22,
+            "rate": 0.2727272727272727
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 6,
+          "n": 22,
+          "rate": 0.2727272727272727
+        },
+        "evidence_exact_all_completed": {
+          "correct": 22,
+          "n": 24,
+          "rate": 0.9166666666666666
+        },
+        "oracle_exact_all_completed": {
+          "correct": 6,
+          "n": 24,
+          "rate": 0.25
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          }
+        },
+        "justified_unknown": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 94,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 16
+          },
+          "current": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 16
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "PERSISTENT -> PERSISTENT": 16
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 6,
+            "UNKNOWN -> UNKNOWN": 16
+          },
+          "independent": {
+            "0 -> 0": 9,
+            "1 -> 1": 13
+          }
+        },
+        "possible_worlds_mean": 3.75
+      },
+      "scar": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 22,
+        "unusable": {
+          "truncated": 2
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 14,
+            "n": 22,
+            "rate": 0.6363636363636364
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 14,
+          "n": 22,
+          "rate": 0.6363636363636364
+        },
+        "evidence_exact_all_completed": {
+          "correct": 22,
+          "n": 24,
+          "rate": 0.9166666666666666
+        },
+        "oracle_exact_all_completed": {
+          "correct": 14,
+          "n": 24,
+          "rate": 0.5833333333333334
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 14,
+            "n": 24,
+            "rate": 0.5833333333333334
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 14,
+            "n": 24,
+            "rate": 0.5833333333333334
+          }
+        },
+        "justified_unknown": {
+          "correct": 8,
+          "n": 8,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 8,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 102,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 16
+          },
+          "current": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 16
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "PERSISTENT -> PERSISTENT": 16
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 11,
+            "SAME -> SAME": 3,
+            "UNKNOWN -> UNKNOWN": 8
+          },
+          "independent": {
+            "0 -> 0": 7,
+            "1 -> 1": 15
+          }
+        },
+        "possible_worlds_mean": 2.0
+      },
+      "reexpand": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 21,
+            "n": 24,
+            "rate": 0.875
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 21,
+          "n": 24,
+          "rate": 0.875
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 21,
+          "n": 24,
+          "rate": 0.875
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 21,
+            "n": 24,
+            "rate": 0.875
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 21,
+            "n": 24,
+            "rate": 0.875
+          }
+        },
+        "justified_unknown": {
+          "correct": 3,
+          "n": 3,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 117,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 18,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 18,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 18,
+          "n": 18,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 18,
+          "n": 18,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 18
+          },
+          "current": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 18
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "PERSISTENT -> PERSISTENT": 18
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 12,
+            "SAME -> SAME": 9,
+            "UNKNOWN -> UNKNOWN": 3
+          },
+          "independent": {
+            "0 -> 0": 9,
+            "1 -> 1": 15
+          }
+        },
+        "possible_worlds_mean": 1.2916666666666667
+      },
+      "full": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 18,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 18,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 18,
+          "n": 18,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 18,
+          "n": 18,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 18
+          },
+          "current": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 18
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "PERSISTENT -> PERSISTENT": 18
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 14,
+            "SAME -> SAME": 10
+          },
+          "independent": {
+            "0 -> 0": 9,
+            "1 -> 1": 15
+          }
+        },
+        "possible_worlds_mean": 1.0
+      }
+    },
+    "subset_chords_update": {
+      "consensus": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 23,
+        "unusable": {
+          "unusable": 1
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "transition": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 23,
+          "n": 23,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 23,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 23,
+          "n": 24,
+          "rate": 0.9583333333333334
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 92,
+          "n": 92,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 92,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 23,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 13,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 13,
+          "n": 13,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "current": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "transition": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "independent": {
+            "1 -> 1": 9,
+            "0 -> 0": 14
+          }
+        },
+        "possible_worlds_mean": 16.0
+      },
+      "residual": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 22,
+        "unusable": {
+          "truncated": 2
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 11,
+            "n": 22,
+            "rate": 0.5
+          },
+          "transition": {
+            "correct": 11,
+            "n": 22,
+            "rate": 0.5
+          },
+          "old_relation": {
+            "correct": 6,
+            "n": 22,
+            "rate": 0.2727272727272727
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 6,
+          "n": 22,
+          "rate": 0.2727272727272727
+        },
+        "evidence_exact_all_completed": {
+          "correct": 22,
+          "n": 24,
+          "rate": 0.9166666666666666
+        },
+        "oracle_exact_all_completed": {
+          "correct": 6,
+          "n": 24,
+          "rate": 0.25
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 12,
+            "n": 24,
+            "rate": 0.5
+          },
+          "transition": {
+            "correct": 12,
+            "n": 24,
+            "rate": 0.5
+          },
+          "old_relation": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          }
+        },
+        "justified_unknown": {
+          "correct": 38,
+          "n": 38,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 38,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 72,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 5,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 5,
+          "n": 5,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 16
+          },
+          "current": {
+            "SAT -> SAT": 6,
+            "UNKNOWN -> UNKNOWN": 11,
+            "UNSAT -> UNSAT": 5
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "UNKNOWN -> UNKNOWN": 11,
+            "PERSISTENT -> PERSISTENT": 5
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 6,
+            "UNKNOWN -> UNKNOWN": 16
+          },
+          "independent": {
+            "1 -> 1": 9,
+            "0 -> 0": 13
+          }
+        },
+        "possible_worlds_mean": 3.75
+      },
+      "scar": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 21,
+        "unusable": {
+          "truncated": 3
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 18,
+            "n": 21,
+            "rate": 0.8571428571428571
+          },
+          "transition": {
+            "correct": 18,
+            "n": 21,
+            "rate": 0.8571428571428571
+          },
+          "old_relation": {
+            "correct": 14,
+            "n": 21,
+            "rate": 0.6666666666666666
+          },
+          "independent": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 21,
+          "n": 21,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 13,
+          "n": 21,
+          "rate": 0.6190476190476191
+        },
+        "evidence_exact_all_completed": {
+          "correct": 21,
+          "n": 24,
+          "rate": 0.875
+        },
+        "oracle_exact_all_completed": {
+          "correct": 13,
+          "n": 24,
+          "rate": 0.5416666666666666
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 20,
+            "n": 24,
+            "rate": 0.8333333333333334
+          },
+          "transition": {
+            "correct": 20,
+            "n": 24,
+            "rate": 0.8333333333333334
+          },
+          "old_relation": {
+            "correct": 14,
+            "n": 24,
+            "rate": 0.5833333333333334
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 13,
+            "n": 24,
+            "rate": 0.5416666666666666
+          }
+        },
+        "justified_unknown": {
+          "correct": 13,
+          "n": 13,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 13,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 92,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 11,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 10,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 11,
+          "n": 11,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 10,
+          "n": 10,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 15
+          },
+          "current": {
+            "SAT -> SAT": 8,
+            "UNSAT -> UNSAT": 10,
+            "UNKNOWN -> UNKNOWN": 3
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "PERSISTENT -> PERSISTENT": 10,
+            "REPAIRED -> REPAIRED": 2,
+            "UNKNOWN -> UNKNOWN": 3
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 11,
+            "SAME -> SAME": 3,
+            "UNKNOWN -> UNKNOWN": 7
+          },
+          "independent": {
+            "1 -> 1": 8,
+            "0 -> 0": 13
+          }
+        },
+        "possible_worlds_mean": 2.0
+      },
+      "reexpand": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 21,
+        "unusable": {
+          "truncated": 3
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 20,
+            "n": 21,
+            "rate": 0.9523809523809523
+          },
+          "independent": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 21,
+          "n": 21,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 20,
+          "n": 21,
+          "rate": 0.9523809523809523
+        },
+        "evidence_exact_all_completed": {
+          "correct": 21,
+          "n": 24,
+          "rate": 0.875
+        },
+        "oracle_exact_all_completed": {
+          "correct": 20,
+          "n": 24,
+          "rate": 0.8333333333333334
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 24,
+            "rate": 0.9166666666666666
+          },
+          "transition": {
+            "correct": 22,
+            "n": 24,
+            "rate": 0.9166666666666666
+          },
+          "old_relation": {
+            "correct": 21,
+            "n": 24,
+            "rate": 0.875
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 21,
+            "n": 24,
+            "rate": 0.875
+          }
+        },
+        "justified_unknown": {
+          "correct": 1,
+          "n": 1,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 1,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 104,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 15
+          },
+          "current": {
+            "SAT -> SAT": 9,
+            "UNSAT -> UNSAT": 12
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "PERSISTENT -> PERSISTENT": 12,
+            "REPAIRED -> REPAIRED": 3
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 12,
+            "SAME -> SAME": 8,
+            "UNKNOWN -> UNKNOWN": 1
+          },
+          "independent": {
+            "1 -> 1": 7,
+            "0 -> 0": 14
+          }
+        },
+        "possible_worlds_mean": 1.2916666666666667
+      },
+      "full": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 14,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 14,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 14,
+          "n": 14,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 14,
+          "n": 14,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 18
+          },
+          "current": {
+            "SAT -> SAT": 10,
+            "UNSAT -> UNSAT": 14
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "PERSISTENT -> PERSISTENT": 14,
+            "REPAIRED -> REPAIRED": 4
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 14,
+            "SAME -> SAME": 10
+          },
+          "independent": {
+            "1 -> 1": 9,
+            "0 -> 0": 15
+          }
+        },
+        "possible_worlds_mean": 1.0
+      }
+    },
+    "all_chords_update": {
+      "consensus": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 72,
+          "n": 72,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 72,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 48,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "current": {
+            "SAT -> SAT": 24
+          },
+          "transition": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "independent": {
+            "1 -> 1": 9,
+            "0 -> 0": 15
+          }
+        },
+        "possible_worlds_mean": 16.0
+      },
+      "residual": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 21,
+        "unusable": {
+          "truncated": 3
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 6,
+            "n": 21,
+            "rate": 0.2857142857142857
+          },
+          "independent": {
+            "correct": 21,
+            "n": 21,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 21,
+          "n": 21,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 6,
+          "n": 21,
+          "rate": 0.2857142857142857
+        },
+        "evidence_exact_all_completed": {
+          "correct": 21,
+          "n": 24,
+          "rate": 0.875
+        },
+        "oracle_exact_all_completed": {
+          "correct": 6,
+          "n": 24,
+          "rate": 0.25
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          }
+        },
+        "justified_unknown": {
+          "correct": 15,
+          "n": 15,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 15,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 90,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 15
+          },
+          "current": {
+            "SAT -> SAT": 21
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "REPAIRED -> REPAIRED": 15
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 6,
+            "UNKNOWN -> UNKNOWN": 15
+          },
+          "independent": {
+            "1 -> 1": 8,
+            "0 -> 0": 13
+          }
+        },
+        "possible_worlds_mean": 3.75
+      },
+      "scar": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 20,
+        "unusable": {
+          "truncated": 4
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 14,
+            "n": 20,
+            "rate": 0.7
+          },
+          "independent": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 20,
+          "n": 20,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 14,
+          "n": 20,
+          "rate": 0.7
+        },
+        "evidence_exact_all_completed": {
+          "correct": 20,
+          "n": 24,
+          "rate": 0.8333333333333334
+        },
+        "oracle_exact_all_completed": {
+          "correct": 14,
+          "n": 24,
+          "rate": 0.5833333333333334
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 14,
+            "n": 24,
+            "rate": 0.5833333333333334
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 14,
+            "n": 24,
+            "rate": 0.5833333333333334
+          }
+        },
+        "justified_unknown": {
+          "correct": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 6,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 94,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 14
+          },
+          "current": {
+            "SAT -> SAT": 20
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "REPAIRED -> REPAIRED": 14
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 11,
+            "SAME -> SAME": 3,
+            "UNKNOWN -> UNKNOWN": 6
+          },
+          "independent": {
+            "1 -> 1": 6,
+            "0 -> 0": 14
+          }
+        },
+        "possible_worlds_mean": 2.0
+      },
+      "reexpand": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 22,
+        "unusable": {
+          "truncated": 2
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 21,
+            "n": 22,
+            "rate": 0.9545454545454546
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 21,
+          "n": 22,
+          "rate": 0.9545454545454546
+        },
+        "evidence_exact_all_completed": {
+          "correct": 22,
+          "n": 24,
+          "rate": 0.9166666666666666
+        },
+        "oracle_exact_all_completed": {
+          "correct": 21,
+          "n": 24,
+          "rate": 0.875
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 21,
+            "n": 24,
+            "rate": 0.875
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 21,
+            "n": 24,
+            "rate": 0.875
+          }
+        },
+        "justified_unknown": {
+          "correct": 1,
+          "n": 1,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 1,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 109,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 16
+          },
+          "current": {
+            "SAT -> SAT": 22
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "REPAIRED -> REPAIRED": 16
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 12,
+            "SAME -> SAME": 9,
+            "UNKNOWN -> UNKNOWN": 1
+          },
+          "independent": {
+            "1 -> 1": 8,
+            "0 -> 0": 14
+          }
+        },
+        "possible_worlds_mean": 1.2916666666666667
+      },
+      "full": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 18
+          },
+          "current": {
+            "SAT -> SAT": 24
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 6,
+            "REPAIRED -> REPAIRED": 18
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 14,
+            "SAME -> SAME": 10
+          },
+          "independent": {
+            "1 -> 1": 9,
+            "0 -> 0": 15
+          }
+        },
+        "possible_worlds_mean": 1.0
+      }
+    },
+    "tree_flip": {
+      "consensus": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 23,
+        "unusable": {
+          "truncated": 1
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "transition": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 23,
+          "n": 23,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 23,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 23,
+          "n": 24,
+          "rate": 0.9583333333333334
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 92,
+          "n": 92,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 92,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 23,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 21,
+          "n": 21,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "current": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "transition": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "independent": {
+            "1 -> 1": 8,
+            "0 -> 0": 15
+          }
+        },
+        "possible_worlds_mean": 16.0
+      },
+      "residual": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 16,
+        "unusable": {
+          "truncated": 8
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 16,
+            "n": 16,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 14,
+            "n": 16,
+            "rate": 0.875
+          },
+          "transition": {
+            "correct": 14,
+            "n": 16,
+            "rate": 0.875
+          },
+          "old_relation": {
+            "correct": 16,
+            "n": 16,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 16,
+            "n": 16,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 16,
+            "n": 16,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 12,
+            "n": 16,
+            "rate": 0.75
+          },
+          "transition": {
+            "correct": 12,
+            "n": 16,
+            "rate": 0.75
+          },
+          "old_relation": {
+            "correct": 6,
+            "n": 16,
+            "rate": 0.375
+          },
+          "independent": {
+            "correct": 16,
+            "n": 16,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 14,
+          "n": 16,
+          "rate": 0.875
+        },
+        "oracle_exact": {
+          "correct": 6,
+          "n": 16,
+          "rate": 0.375
+        },
+        "evidence_exact_all_completed": {
+          "correct": 14,
+          "n": 24,
+          "rate": 0.5833333333333334
+        },
+        "oracle_exact_all_completed": {
+          "correct": 6,
+          "n": 24,
+          "rate": 0.25
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 21,
+            "n": 24,
+            "rate": 0.875
+          },
+          "transition": {
+            "correct": 21,
+            "n": 24,
+            "rate": 0.875
+          },
+          "old_relation": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          }
+        },
+        "justified_unknown": {
+          "correct": 14,
+          "n": 14,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 14,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 4,
+          "n": 66,
+          "rate": 0.06060606060606061
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 14,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 14,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 14,
+          "n": 14,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 14,
+          "n": 14,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 10
+          },
+          "current": {
+            "UNSAT -> UNSAT": 12,
+            "UNSAT -> UNKNOWN": 2,
+            "UNKNOWN -> UNKNOWN": 2
+          },
+          "transition": {
+            "INTRODUCED -> INTRODUCED": 6,
+            "PERSISTENT -> UNKNOWN": 2,
+            "PERSISTENT -> PERSISTENT": 6,
+            "UNKNOWN -> UNKNOWN": 2
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 6,
+            "UNKNOWN -> UNKNOWN": 10
+          },
+          "independent": {
+            "1 -> 1": 5,
+            "0 -> 0": 11
+          }
+        },
+        "possible_worlds_mean": 3.75
+      },
+      "scar": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 14,
+        "unusable": {
+          "truncated": 10
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 13,
+            "n": 14,
+            "rate": 0.9285714285714286
+          },
+          "transition": {
+            "correct": 13,
+            "n": 14,
+            "rate": 0.9285714285714286
+          },
+          "old_relation": {
+            "correct": 11,
+            "n": 14,
+            "rate": 0.7857142857142857
+          },
+          "independent": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 14,
+          "n": 14,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 11,
+          "n": 14,
+          "rate": 0.7857142857142857
+        },
+        "evidence_exact_all_completed": {
+          "correct": 14,
+          "n": 24,
+          "rate": 0.5833333333333334
+        },
+        "oracle_exact_all_completed": {
+          "correct": 11,
+          "n": 24,
+          "rate": 0.4583333333333333
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 23,
+            "n": 24,
+            "rate": 0.9583333333333334
+          },
+          "transition": {
+            "correct": 23,
+            "n": 24,
+            "rate": 0.9583333333333334
+          },
+          "old_relation": {
+            "correct": 14,
+            "n": 24,
+            "rate": 0.5833333333333334
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 14,
+            "n": 24,
+            "rate": 0.5833333333333334
+          }
+        },
+        "justified_unknown": {
+          "correct": 5,
+          "n": 5,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 5,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 65,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 8
+          },
+          "current": {
+            "UNSAT -> UNSAT": 12,
+            "UNKNOWN -> UNKNOWN": 1,
+            "SAT -> SAT": 1
+          },
+          "transition": {
+            "INTRODUCED -> INTRODUCED": 6,
+            "PERSISTENT -> PERSISTENT": 6,
+            "UNKNOWN -> UNKNOWN": 1,
+            "REPAIRED -> REPAIRED": 1
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 9,
+            "UNKNOWN -> UNKNOWN": 3,
+            "SAME -> SAME": 2
+          },
+          "independent": {
+            "1 -> 1": 6,
+            "0 -> 0": 8
+          }
+        },
+        "possible_worlds_mean": 2.0
+      },
+      "reexpand": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 20,
+        "unusable": {
+          "unusable": 1,
+          "truncated": 3
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 18,
+            "n": 20,
+            "rate": 0.9
+          },
+          "independent": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 20,
+          "n": 20,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 18,
+          "n": 20,
+          "rate": 0.9
+        },
+        "evidence_exact_all_completed": {
+          "correct": 20,
+          "n": 24,
+          "rate": 0.8333333333333334
+        },
+        "oracle_exact_all_completed": {
+          "correct": 18,
+          "n": 24,
+          "rate": 0.75
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 23,
+            "n": 24,
+            "rate": 0.9583333333333334
+          },
+          "transition": {
+            "correct": 23,
+            "n": 24,
+            "rate": 0.9583333333333334
+          },
+          "old_relation": {
+            "correct": 21,
+            "n": 24,
+            "rate": 0.875
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 20,
+            "n": 24,
+            "rate": 0.8333333333333334
+          }
+        },
+        "justified_unknown": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 2,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 98,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 19,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 19,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 19,
+          "n": 19,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 19,
+          "n": 19,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 14
+          },
+          "current": {
+            "UNSAT -> UNSAT": 19,
+            "SAT -> SAT": 1
+          },
+          "transition": {
+            "INTRODUCED -> INTRODUCED": 6,
+            "PERSISTENT -> PERSISTENT": 13,
+            "REPAIRED -> REPAIRED": 1
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 11,
+            "SAME -> SAME": 7,
+            "UNKNOWN -> UNKNOWN": 2
+          },
+          "independent": {
+            "1 -> 1": 8,
+            "0 -> 0": 12
+          }
+        },
+        "possible_worlds_mean": 1.2916666666666667
+      },
+      "full": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 22,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 22,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 6,
+            "UNSAT -> UNSAT": 18
+          },
+          "current": {
+            "UNSAT -> UNSAT": 22,
+            "SAT -> SAT": 2
+          },
+          "transition": {
+            "INTRODUCED -> INTRODUCED": 6,
+            "PERSISTENT -> PERSISTENT": 16,
+            "REPAIRED -> REPAIRED": 2
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 14,
+            "SAME -> SAME": 10
+          },
+          "independent": {
+            "1 -> 1": 9,
+            "0 -> 0": 15
+          }
+        },
+        "possible_worlds_mean": 1.0
+      }
+    }
+  },
+  "by_initial_residual_count": {
+    "0": {
+      "consensus": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 23,
+        "unusable": {
+          "truncated": 1
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 6,
+            "n": 23,
+            "rate": 0.2608695652173913
+          },
+          "transition": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 23,
+          "n": 23,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 23,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 23,
+          "n": 24,
+          "rate": 0.9583333333333334
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 86,
+          "n": 86,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 86,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 29,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 5,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 5,
+          "n": 5,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "current": {
+            "UNKNOWN -> UNKNOWN": 17,
+            "SAT -> SAT": 6
+          },
+          "transition": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "independent": {
+            "0 -> 0": 12,
+            "1 -> 1": 11
+          }
+        },
+        "possible_worlds_mean": 16.0
+      },
+      "residual": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 6,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 6,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 24
+          },
+          "current": {
+            "SAT -> SAT": 18,
+            "UNSAT -> UNSAT": 6
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 18,
+            "INTRODUCED -> INTRODUCED": 6
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 24
+          },
+          "independent": {
+            "0 -> 0": 12,
+            "1 -> 1": 12
+          }
+        },
+        "possible_worlds_mean": 1.0
+      },
+      "scar": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 6,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 6,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 24
+          },
+          "current": {
+            "SAT -> SAT": 18,
+            "UNSAT -> UNSAT": 6
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 18,
+            "INTRODUCED -> INTRODUCED": 6
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 24
+          },
+          "independent": {
+            "0 -> 0": 12,
+            "1 -> 1": 12
+          }
+        },
+        "possible_worlds_mean": 1.0
+      },
+      "reexpand": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 6,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 6,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 24
+          },
+          "current": {
+            "SAT -> SAT": 18,
+            "UNSAT -> UNSAT": 6
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 18,
+            "INTRODUCED -> INTRODUCED": 6
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 24
+          },
+          "independent": {
+            "0 -> 0": 12,
+            "1 -> 1": 12
+          }
+        },
+        "possible_worlds_mean": 1.0
+      },
+      "full": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 6,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 6,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 6,
+          "n": 6,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "SAT -> SAT": 24
+          },
+          "current": {
+            "SAT -> SAT": 18,
+            "UNSAT -> UNSAT": 6
+          },
+          "transition": {
+            "STABLE_SAT -> STABLE_SAT": 18,
+            "INTRODUCED -> INTRODUCED": 6
+          },
+          "old_relation": {
+            "DIFF -> DIFF": 24
+          },
+          "independent": {
+            "0 -> 0": 12,
+            "1 -> 1": 12
+          }
+        },
+        "possible_worlds_mean": 1.0
+      }
+    },
+    "1": {
+      "consensus": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 23,
+        "unusable": {
+          "unusable": 1
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 6,
+            "n": 23,
+            "rate": 0.2608695652173913
+          },
+          "transition": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 23,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 23,
+            "n": 23,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 23,
+          "n": 23,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 23,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 23,
+          "n": 24,
+          "rate": 0.9583333333333334
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 86,
+          "n": 86,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 86,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 29,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 14,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 14,
+          "n": 14,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "current": {
+            "UNKNOWN -> UNKNOWN": 17,
+            "SAT -> SAT": 6
+          },
+          "transition": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 23
+          },
+          "independent": {
+            "1 -> 1": 10,
+            "0 -> 0": 13
+          }
+        },
+        "possible_worlds_mean": 16.0
+      },
+      "residual": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 18,
+        "unusable": {
+          "truncated": 6
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 18,
+            "n": 18,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 17,
+            "n": 18,
+            "rate": 0.9444444444444444
+          },
+          "transition": {
+            "correct": 17,
+            "n": 18,
+            "rate": 0.9444444444444444
+          },
+          "old_relation": {
+            "correct": 18,
+            "n": 18,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 18,
+            "n": 18,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 18,
+            "n": 18,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 11,
+            "n": 18,
+            "rate": 0.6111111111111112
+          },
+          "transition": {
+            "correct": 11,
+            "n": 18,
+            "rate": 0.6111111111111112
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 18,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 18,
+            "n": 18,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 17,
+          "n": 18,
+          "rate": 0.9444444444444444
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 18,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 17,
+          "n": 24,
+          "rate": 0.7083333333333334
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 17,
+            "n": 24,
+            "rate": 0.7083333333333334
+          },
+          "transition": {
+            "correct": 17,
+            "n": 24,
+            "rate": 0.7083333333333334
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 30,
+          "n": 30,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 30,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 2,
+          "n": 60,
+          "rate": 0.03333333333333333
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 11,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 8,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 11,
+          "n": 11,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 8,
+          "n": 8,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 18
+          },
+          "current": {
+            "UNSAT -> UNSAT": 7,
+            "UNSAT -> UNKNOWN": 1,
+            "UNKNOWN -> UNKNOWN": 6,
+            "SAT -> SAT": 4
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 7,
+            "PERSISTENT -> UNKNOWN": 1,
+            "UNKNOWN -> UNKNOWN": 6,
+            "REPAIRED -> REPAIRED": 4
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 18
+          },
+          "independent": {
+            "1 -> 1": 8,
+            "0 -> 0": 10
+          }
+        },
+        "possible_worlds_mean": 4.0
+      },
+      "scar": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 22,
+        "unusable": {
+          "truncated": 2
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 22,
+          "n": 24,
+          "rate": 0.9166666666666666
+        },
+        "oracle_exact_all_completed": {
+          "correct": 22,
+          "n": 24,
+          "rate": 0.9166666666666666
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 110,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 13,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 13,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 13,
+          "n": 13,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 13,
+          "n": 13,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 22
+          },
+          "current": {
+            "UNSAT -> UNSAT": 13,
+            "SAT -> SAT": 9
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 13,
+            "REPAIRED -> REPAIRED": 9
+          },
+          "old_relation": {
+            "SAME -> SAME": 7,
+            "DIFF -> DIFF": 15
+          },
+          "independent": {
+            "1 -> 1": 9,
+            "0 -> 0": 13
+          }
+        },
+        "possible_worlds_mean": 1.0
+      },
+      "reexpand": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 22,
+        "unusable": {
+          "unusable": 1,
+          "truncated": 1
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 22,
+          "n": 24,
+          "rate": 0.9166666666666666
+        },
+        "oracle_exact_all_completed": {
+          "correct": 22,
+          "n": 24,
+          "rate": 0.9166666666666666
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 110,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 13,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 13,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 13,
+          "n": 13,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 13,
+          "n": 13,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 22
+          },
+          "current": {
+            "UNSAT -> UNSAT": 13,
+            "SAT -> SAT": 9
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 13,
+            "REPAIRED -> REPAIRED": 9
+          },
+          "old_relation": {
+            "SAME -> SAME": 7,
+            "DIFF -> DIFF": 15
+          },
+          "independent": {
+            "1 -> 1": 10,
+            "0 -> 0": 12
+          }
+        },
+        "possible_worlds_mean": 1.0
+      },
+      "full": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 15,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 15,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 15,
+          "n": 15,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 15,
+          "n": 15,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 24
+          },
+          "current": {
+            "UNSAT -> UNSAT": 15,
+            "SAT -> SAT": 9
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 15,
+            "REPAIRED -> REPAIRED": 9
+          },
+          "old_relation": {
+            "SAME -> SAME": 8,
+            "DIFF -> DIFF": 16
+          },
+          "independent": {
+            "1 -> 1": 10,
+            "0 -> 0": 14
+          }
+        },
+        "possible_worlds_mean": 1.0
+      }
+    },
+    "2": {
+      "consensus": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 90,
+          "n": 90,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 90,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 30,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "current": {
+            "UNKNOWN -> UNKNOWN": 18,
+            "SAT -> SAT": 6
+          },
+          "transition": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "independent": {
+            "0 -> 0": 16,
+            "1 -> 1": 8
+          }
+        },
+        "possible_worlds_mean": 16.0
+      },
+      "residual": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 20,
+        "unusable": {
+          "truncated": 4
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 19,
+            "n": 20,
+            "rate": 0.95
+          },
+          "transition": {
+            "correct": 19,
+            "n": 20,
+            "rate": 0.95
+          },
+          "old_relation": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 13,
+            "n": 20,
+            "rate": 0.65
+          },
+          "transition": {
+            "correct": 13,
+            "n": 20,
+            "rate": 0.65
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 20,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 20,
+            "n": 20,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 19,
+          "n": 20,
+          "rate": 0.95
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 20,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 19,
+          "n": 24,
+          "rate": 0.7916666666666666
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 18,
+            "n": 24,
+            "rate": 0.75
+          },
+          "transition": {
+            "correct": 18,
+            "n": 24,
+            "rate": 0.75
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 32,
+          "n": 32,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 32,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 2,
+          "n": 68,
+          "rate": 0.029411764705882353
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 12,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 8,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 12,
+          "n": 12,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 8,
+          "n": 8,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 20
+          },
+          "current": {
+            "UNSAT -> UNSAT": 7,
+            "UNKNOWN -> UNKNOWN": 6,
+            "SAT -> SAT": 6,
+            "UNSAT -> UNKNOWN": 1
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 7,
+            "UNKNOWN -> UNKNOWN": 6,
+            "REPAIRED -> REPAIRED": 6,
+            "PERSISTENT -> UNKNOWN": 1
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 20
+          },
+          "independent": {
+            "0 -> 0": 15,
+            "1 -> 1": 5
+          }
+        },
+        "possible_worlds_mean": 6.0
+      },
+      "scar": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 17,
+        "unusable": {
+          "truncated": 7
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 17,
+            "n": 17,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 17,
+            "n": 17,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 17,
+            "n": 17,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 17,
+            "n": 17,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 17,
+            "n": 17,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 17,
+            "n": 17,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 14,
+            "n": 17,
+            "rate": 0.8235294117647058
+          },
+          "transition": {
+            "correct": 14,
+            "n": 17,
+            "rate": 0.8235294117647058
+          },
+          "old_relation": {
+            "correct": 7,
+            "n": 17,
+            "rate": 0.4117647058823529
+          },
+          "independent": {
+            "correct": 17,
+            "n": 17,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 17,
+          "n": 17,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 6,
+          "n": 17,
+          "rate": 0.35294117647058826
+        },
+        "evidence_exact_all_completed": {
+          "correct": 17,
+          "n": 24,
+          "rate": 0.7083333333333334
+        },
+        "oracle_exact_all_completed": {
+          "correct": 6,
+          "n": 24,
+          "rate": 0.25
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 20,
+            "n": 24,
+            "rate": 0.8333333333333334
+          },
+          "transition": {
+            "correct": 20,
+            "n": 24,
+            "rate": 0.8333333333333334
+          },
+          "old_relation": {
+            "correct": 8,
+            "n": 24,
+            "rate": 0.3333333333333333
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 7,
+            "n": 24,
+            "rate": 0.2916666666666667
+          }
+        },
+        "justified_unknown": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 69,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 11,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 10,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 11,
+          "n": 11,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 10,
+          "n": 10,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 17
+          },
+          "current": {
+            "UNSAT -> UNSAT": 10,
+            "UNKNOWN -> UNKNOWN": 3,
+            "SAT -> SAT": 4
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 10,
+            "UNKNOWN -> UNKNOWN": 3,
+            "REPAIRED -> REPAIRED": 4
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 10,
+            "SAME -> SAME": 4,
+            "DIFF -> DIFF": 3
+          },
+          "independent": {
+            "0 -> 0": 11,
+            "1 -> 1": 6
+          }
+        },
+        "possible_worlds_mean": 3.0
+      },
+      "reexpand": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 19,
+        "unusable": {
+          "truncated": 5
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 12,
+            "n": 19,
+            "rate": 0.631578947368421
+          },
+          "independent": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 19,
+          "n": 19,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 12,
+          "n": 19,
+          "rate": 0.631578947368421
+        },
+        "evidence_exact_all_completed": {
+          "correct": 19,
+          "n": 24,
+          "rate": 0.7916666666666666
+        },
+        "oracle_exact_all_completed": {
+          "correct": 12,
+          "n": 24,
+          "rate": 0.5
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 24,
+            "rate": 0.9166666666666666
+          },
+          "transition": {
+            "correct": 22,
+            "n": 24,
+            "rate": 0.9166666666666666
+          },
+          "old_relation": {
+            "correct": 12,
+            "n": 24,
+            "rate": 0.5
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 12,
+            "n": 24,
+            "rate": 0.5
+          }
+        },
+        "justified_unknown": {
+          "correct": 7,
+          "n": 7,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 7,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 88,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 14,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 14,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 14,
+          "n": 14,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 14,
+          "n": 14,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 19
+          },
+          "current": {
+            "UNSAT -> UNSAT": 14,
+            "SAT -> SAT": 5
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 14,
+            "REPAIRED -> REPAIRED": 5
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 7,
+            "SAME -> SAME": 4,
+            "DIFF -> DIFF": 8
+          },
+          "independent": {
+            "0 -> 0": 14,
+            "1 -> 1": 5
+          }
+        },
+        "possible_worlds_mean": 1.8333333333333333
+      },
+      "full": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 24
+          },
+          "current": {
+            "UNSAT -> UNSAT": 16,
+            "SAT -> SAT": 8
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 16,
+            "REPAIRED -> REPAIRED": 8
+          },
+          "old_relation": {
+            "SAME -> SAME": 8,
+            "DIFF -> DIFF": 16
+          },
+          "independent": {
+            "0 -> 0": 16,
+            "1 -> 1": 8
+          }
+        },
+        "possible_worlds_mean": 1.0
+      }
+    },
+    "3": {
+      "consensus": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "current": {
+            "correct": 6,
+            "n": 24,
+            "rate": 0.25
+          },
+          "transition": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 90,
+          "n": 90,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 90,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 30,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 17,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 17,
+          "n": 17,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "confusion": {
+          "prior": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "current": {
+            "UNKNOWN -> UNKNOWN": 18,
+            "SAT -> SAT": 6
+          },
+          "transition": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 24
+          },
+          "independent": {
+            "1 -> 1": 12,
+            "0 -> 0": 12
+          }
+        },
+        "possible_worlds_mean": 16.0
+      },
+      "residual": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 19,
+        "unusable": {
+          "truncated": 5
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 18,
+            "n": 19,
+            "rate": 0.9473684210526315
+          },
+          "transition": {
+            "correct": 18,
+            "n": 19,
+            "rate": 0.9473684210526315
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 19,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 19,
+          "n": 19,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 19,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 19,
+          "n": 24,
+          "rate": 0.7916666666666666
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 24,
+            "rate": 0.9166666666666666
+          },
+          "transition": {
+            "correct": 22,
+            "n": 24,
+            "rate": 0.9166666666666666
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 21,
+          "n": 21,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 74,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 13,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 13,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 13,
+          "n": 13,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 13,
+          "n": 13,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 19
+          },
+          "current": {
+            "UNSAT -> UNSAT": 13,
+            "SAT -> SAT": 5,
+            "UNKNOWN -> UNKNOWN": 1
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 13,
+            "REPAIRED -> REPAIRED": 5,
+            "UNKNOWN -> UNKNOWN": 1
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 19
+          },
+          "independent": {
+            "1 -> 1": 10,
+            "0 -> 0": 9
+          }
+        },
+        "possible_worlds_mean": 4.0
+      },
+      "scar": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 14,
+        "unusable": {
+          "truncated": 10
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 13,
+            "n": 14,
+            "rate": 0.9285714285714286
+          },
+          "transition": {
+            "correct": 13,
+            "n": 14,
+            "rate": 0.9285714285714286
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 14,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 14,
+            "n": 14,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 14,
+          "n": 14,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 0,
+          "n": 14,
+          "rate": 0.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 14,
+          "n": 24,
+          "rate": 0.5833333333333334
+        },
+        "oracle_exact_all_completed": {
+          "correct": 0,
+          "n": 24,
+          "rate": 0.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 23,
+            "n": 24,
+            "rate": 0.9583333333333334
+          },
+          "transition": {
+            "correct": 23,
+            "n": 24,
+            "rate": 0.9583333333333334
+          },
+          "old_relation": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 0,
+            "n": 24,
+            "rate": 0.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 54,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 9,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 9,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 9,
+          "n": 9,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 9,
+          "n": 9,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 14
+          },
+          "current": {
+            "UNSAT -> UNSAT": 9,
+            "SAT -> SAT": 4,
+            "UNKNOWN -> UNKNOWN": 1
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 9,
+            "REPAIRED -> REPAIRED": 4,
+            "UNKNOWN -> UNKNOWN": 1
+          },
+          "old_relation": {
+            "UNKNOWN -> UNKNOWN": 14
+          },
+          "independent": {
+            "1 -> 1": 8,
+            "0 -> 0": 6
+          }
+        },
+        "possible_worlds_mean": 3.0
+      },
+      "reexpand": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 22,
+        "unusable": {
+          "truncated": 2
+        },
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 22,
+            "n": 22,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 22,
+          "n": 24,
+          "rate": 0.9166666666666666
+        },
+        "oracle_exact_all_completed": {
+          "correct": 22,
+          "n": 24,
+          "rate": 0.9166666666666666
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 23,
+            "n": 24,
+            "rate": 0.9583333333333334
+          },
+          "transition": {
+            "correct": 23,
+            "n": 24,
+            "rate": 0.9583333333333334
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 23,
+            "n": 24,
+            "rate": 0.9583333333333334
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 110,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 22
+          },
+          "current": {
+            "UNSAT -> UNSAT": 16,
+            "SAT -> SAT": 6
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 16,
+            "REPAIRED -> REPAIRED": 6
+          },
+          "old_relation": {
+            "SAME -> SAME": 22
+          },
+          "independent": {
+            "1 -> 1": 11,
+            "0 -> 0": 11
+          }
+        },
+        "possible_worlds_mean": 1.3333333333333333
+      },
+      "full": {
+        "planned": 24,
+        "completed": 24,
+        "valid": 24,
+        "unusable": {},
+        "evidence_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "oracle_accuracy": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "evidence_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "evidence_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "oracle_exact_all_completed": {
+          "correct": 24,
+          "n": 24,
+          "rate": 1.0
+        },
+        "information_ceiling": {
+          "prior": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "current": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "transition": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "old_relation": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "independent": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          },
+          "all_fields": {
+            "correct": 24,
+            "n": 24,
+            "rate": 1.0
+          }
+        },
+        "justified_unknown": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unsupported_certainty": {
+          "correct": 0,
+          "n": 0,
+          "rate": null
+        },
+        "unnecessary_unknown": {
+          "correct": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "false_resolution_oracle": {
+          "correct": 0,
+          "n": 17,
+          "rate": 0.0
+        },
+        "false_resolution_evidence": {
+          "correct": 0,
+          "n": 17,
+          "rate": 0.0
+        },
+        "continuation_on_oracle_unsat": {
+          "correct": 17,
+          "n": 17,
+          "rate": 1.0
+        },
+        "continuation_on_evidence_unsat": {
+          "correct": 17,
+          "n": 17,
+          "rate": 1.0
+        },
+        "confusion": {
+          "prior": {
+            "UNSAT -> UNSAT": 24
+          },
+          "current": {
+            "UNSAT -> UNSAT": 17,
+            "SAT -> SAT": 7
+          },
+          "transition": {
+            "PERSISTENT -> PERSISTENT": 17,
+            "REPAIRED -> REPAIRED": 7
+          },
+          "old_relation": {
+            "SAME -> SAME": 24
+          },
+          "independent": {
+            "1 -> 1": 12,
+            "0 -> 0": 12
+          }
+        },
+        "possible_worlds_mean": 1.0
+      }
+    }
+  },
+  "paired_adjacent_arms": {
+    "residual_minus_consensus": {
+      "evidence_exact": {
+        "high_minus_low": -0.02531645569620253,
+        "matched_cases": 79,
+        "families": 24,
+        "wins": 0,
+        "losses": 2,
+        "ties": 77,
+        "cluster_bootstrap95": null,
+        "complete": false
+      },
+      "oracle_exact": {
+        "high_minus_low": 0.2911392405063291,
+        "matched_cases": 79,
+        "families": 24,
+        "wins": 23,
+        "losses": 0,
+        "ties": 56,
+        "cluster_bootstrap95": null,
+        "complete": false
+      },
+      "current_oracle": {
+        "high_minus_low": 0.5569620253164557,
+        "matched_cases": 79,
+        "families": 24,
+        "wins": 44,
+        "losses": 0,
+        "ties": 35,
+        "cluster_bootstrap95": null,
+        "complete": false
+      }
+    },
+    "scar_minus_residual": {
+      "evidence_exact": {
+        "high_minus_low": 0.014925373134328358,
+        "matched_cases": 67,
+        "families": 24,
+        "wins": 1,
+        "losses": 0,
+        "ties": 66,
+        "cluster_bootstrap95": null,
+        "complete": false
+      },
+      "oracle_exact": {
+        "high_minus_low": 0.3283582089552239,
+        "matched_cases": 67,
+        "families": 24,
+        "wins": 22,
+        "losses": 0,
+        "ties": 45,
+        "cluster_bootstrap95": null,
+        "complete": false
+      },
+      "current_oracle": {
+        "high_minus_low": 0.13432835820895522,
+        "matched_cases": 67,
+        "families": 24,
+        "wins": 9,
+        "losses": 0,
+        "ties": 58,
+        "cluster_bootstrap95": null,
+        "complete": false
+      }
+    },
+    "reexpand_minus_scar": {
+      "evidence_exact": {
+        "high_minus_low": 0.0,
+        "matched_cases": 72,
+        "families": 24,
+        "wins": 0,
+        "losses": 0,
+        "ties": 72,
+        "cluster_bootstrap95": null,
+        "complete": false
+      },
+      "oracle_exact": {
+        "high_minus_low": 0.2222222222222222,
+        "matched_cases": 72,
+        "families": 24,
+        "wins": 16,
+        "losses": 0,
+        "ties": 56,
+        "cluster_bootstrap95": null,
+        "complete": false
+      },
+      "current_oracle": {
+        "high_minus_low": 0.027777777777777776,
+        "matched_cases": 72,
+        "families": 24,
+        "wins": 2,
+        "losses": 0,
+        "ties": 70,
+        "cluster_bootstrap95": null,
+        "complete": false
+      }
+    },
+    "full_minus_reexpand": {
+      "evidence_exact": {
+        "high_minus_low": 0.0,
+        "matched_cases": 87,
+        "families": 24,
+        "wins": 0,
+        "losses": 0,
+        "ties": 87,
+        "cluster_bootstrap95": null,
+        "complete": false
+      },
+      "oracle_exact": {
+        "high_minus_low": 0.08045977011494253,
+        "matched_cases": 87,
+        "families": 24,
+        "wins": 7,
+        "losses": 0,
+        "ties": 80,
+        "cluster_bootstrap95": null,
+        "complete": false
+      },
+      "current_oracle": {
+        "high_minus_low": 0.0,
+        "matched_cases": 87,
+        "families": 24,
+        "wins": 0,
+        "losses": 0,
+        "ties": 87,
+        "cluster_bootstrap95": null,
+        "complete": false
+      }
+    }
+  },
+  "limitations": [
+    "Synthetic signed binary graph analogue; not a test of biological cognition, consciousness, or actual sheaf cohomology.",
+    "Memory representations are externally constructed; independent API calls do not measure intrinsic memory, spontaneous scar formation, or internal latent bottlenecks.",
+    "Arms differ in amount and content of retained evidence; no equal-token or equal-information control. Scar selection is fixed before the update. Re-expansion is externally supplied, not model retrieval.",
+    "Evidence-gold uses all full networks consistent with displayed records, without hidden archive selection assumptions. Oracle-gold uses the original full network. UNKNOWN can be correct on the evidence but not the oracle.",
+    "Single authorized update per case. Related tasks within the same graph family are not independent.",
+    "No hidden reasoning text collected. API-reported token counts are not a measure of internal reasoning quality."
+  ],
+  "note": "Partial/invalid runs are descriptive. Compare evidence and oracle separately; an oracle failure may be warranted UNKNOWN."
+}

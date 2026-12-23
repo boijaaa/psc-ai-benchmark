@@ -1,0 +1,27 @@
+{
+  "protocol": "psc-ai-api-salience-v0.5",
+  "sha256": "d86a24b7aedb90dae0a4db7fe951d92acdb315e825a2ab708026304712042848",
+  "questions": 288,
+  "families": 12,
+  "densities": [
+    1,
+    2,
+    3
+  ],
+  "roles": [
+    "scar_retained",
+    "scar_retrieved"
+  ],
+  "presentation_orders": [
+    "scar_first",
+    "scar_second"
+  ],
+  "variants": [
+    "neutral",
+    "count_audit"
+  ],
+  "seed": 26122305,
+  "candidate_records": 2,
+  "archive_budget": 1,
+  "updates_per_case": 2
+}

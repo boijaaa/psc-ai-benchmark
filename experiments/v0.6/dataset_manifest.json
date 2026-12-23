@@ -1,0 +1,47 @@
+{
+  "protocol": "psc-ai-api-objective-v0.6",
+  "sha256": "880a8b174c63f396b37517e3fc6348dd51164f43171fce7a134fdf651a2f8ac9",
+  "questions": 576,
+  "families": 12,
+  "densities": [
+    1,
+    2,
+    3
+  ],
+  "roles": [
+    "scar_retained",
+    "scar_retrieved"
+  ],
+  "presentation_orders": [
+    "scar_first",
+    "scar_second"
+  ],
+  "variants": [
+    "neutral",
+    "explicit_objective",
+    "count_audit",
+    "provided_counts"
+  ],
+  "seed": 26122305,
+  "candidate_records": 2,
+  "archive_budget": 1,
+  "updates_per_case": 2,
+  "matched_to": "psc-ai-api-salience-v0.5",
+  "count_source": "exhaustive_enumeration",
+  "output_keys": {
+    "neutral": [
+      "retain"
+    ],
+    "explicit_objective": [
+      "retain"
+    ],
+    "count_audit": [
+      "retain",
+      "worlds_previous",
+      "worlds_retrieved"
+    ],
+    "provided_counts": [
+      "retain"
+    ]
+  }
+}

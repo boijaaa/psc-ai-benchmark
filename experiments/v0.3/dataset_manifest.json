@@ -1,0 +1,24 @@
+{
+  "protocol": "psc-ai-api-adaptive-v0.3",
+  "sha256": "79a3c6b9c527faa11fed3ae36ad690690aafd1221cb3ff3306511e5de5605e81",
+  "questions": 252,
+  "families": 18,
+  "stages": 3,
+  "record_choices_per_stage": 4,
+  "initial_residual_counts": [
+    1,
+    2,
+    3
+  ],
+  "policies": [
+    "model_adaptive",
+    "model_frozen",
+    "random_adaptive",
+    "rarity_adaptive",
+    "scar_adaptive",
+    "consistent_adaptive"
+  ],
+  "seed": 26122303,
+  "selection_calls_per_family": 2,
+  "evaluation_calls_per_family": 12
+}

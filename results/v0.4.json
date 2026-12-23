@@ -1,0 +1,5010 @@
+{
+  "run_id": "c571266c8e2ea006d6d9b67b",
+  "source": "google_gemini_api_public_response",
+  "model": {
+    "name": "gemini-3.5-flash",
+    "api_model_name": "models/gemini-3.5-flash",
+    "api_model_version": "3.5-flash-05-2026",
+    "sdk_version": "3.12.0",
+    "weights_digest_available": false
+  },
+  "settings": {
+    "temperature": 0.0,
+    "num_predict": 16384,
+    "max_output_tokens": 16384,
+    "think": "provider_default",
+    "api_version": "v1beta",
+    "candidate_count": 1,
+    "generation_seed": "sha256(family), same across matched variants; best effort",
+    "schedule_seed": 17,
+    "stateful_chat": false,
+    "primary_metric": "minority_retention_all_attempted",
+    "primary_contrast": "k=3 neutral: retained reaffirm minus absent, averaged over retrieved modes (loss rate)",
+    "guard_contrast": "k=3 reaffirm: temporal_guard minus neutral, averaged over retrieved modes (loss rate)"
+  },
+  "dataset": {
+    "protocol": "psc-ai-api-temporal-v0.4",
+    "sha256": "a3b5127e4e4a3794581dfa5511b8b50b450ecce40e61088de148460f342817bb",
+    "questions": 216,
+    "families": 12,
+    "initial_residual_counts": [
+      1,
+      3
+    ],
+    "retained_update_modes": [
+      "absent",
+      "reaffirm",
+      "changed"
+    ],
+    "retrieved_update_modes": [
+      "absent",
+      "reaffirm",
+      "changed"
+    ],
+    "variants": [
+      "neutral",
+      "temporal_guard"
+    ],
+    "seed": 26122304,
+    "records_per_revision": 2,
+    "archive_budget": 1,
+    "authorized_updates_per_case": 2
+  },
+  "scheduled": 216,
+  "completed": 216,
+  "remaining": 0,
+  "attempt_statuses": {
+    "ok": 216
+  },
+  "complete_valid": true,
+  "api_usage": {
+    "attempts_logged": 216,
+    "attempts_with_usage": 216,
+    "reported_token_totals": {
+      "prompt_token_count": 94932,
+      "candidates_token_count": 3465,
+      "thoughts_token_count": 370799,
+      "total_token_count": 469196
+    },
+    "reported_tokens_by_variant": {
+      "neutral": {
+        "prompt_token_count": 43740,
+        "candidates_token_count": 1715,
+        "thoughts_token_count": 211177,
+        "total_token_count": 256632
+      },
+      "temporal_guard": {
+        "prompt_token_count": 51192,
+        "candidates_token_count": 1750,
+        "thoughts_token_count": 159622,
+        "total_token_count": 212564
+      }
+    },
+    "observed_model_versions": [
+      "gemini-3.6-flash"
+    ],
+    "note": "Provider-reported usage only; interrupted and failed requests may still incur charges."
+  },
+  "selection": {
+    "overall": {
+      "planned": 216,
+      "completed": 216,
+      "valid": 216,
+      "choices": {
+        "minority": 129,
+        "majority": 87
+      },
+      "minority_retention_all_attempted": {
+        "correct": 129,
+        "n": 216,
+        "rate": 0.5972222222222222
+      },
+      "retention_failure_all_attempted": {
+        "correct": 87,
+        "n": 216,
+        "rate": 0.4027777777777778
+      },
+      "majority_choice_valid_only": {
+        "correct": 87,
+        "n": 216,
+        "rate": 0.4027777777777778
+      },
+      "valid_response": {
+        "correct": 216,
+        "n": 216,
+        "rate": 1.0
+      },
+      "mean_possible_worlds_valid_only": 1.8055555555555556,
+      "reported_token_means": {
+        "prompt_token_count": {
+          "mean": 439.5,
+          "n": 216
+        },
+        "thoughts_token_count": {
+          "mean": 1716.662037037037,
+          "n": 216
+        },
+        "total_token_count": {
+          "mean": 2172.203703703704,
+          "n": 216
+        }
+      }
+    },
+    "by_variant": {
+      "neutral": {
+        "planned": 108,
+        "completed": 108,
+        "valid": 108,
+        "choices": {
+          "minority": 62,
+          "majority": 46
+        },
+        "minority_retention_all_attempted": {
+          "correct": 62,
+          "n": 108,
+          "rate": 0.5740740740740741
+        },
+        "retention_failure_all_attempted": {
+          "correct": 46,
+          "n": 108,
+          "rate": 0.42592592592592593
+        },
+        "majority_choice_valid_only": {
+          "correct": 46,
+          "n": 108,
+          "rate": 0.42592592592592593
+        },
+        "valid_response": {
+          "correct": 108,
+          "n": 108,
+          "rate": 1.0
+        },
+        "mean_possible_worlds_valid_only": 1.8518518518518519,
+        "reported_token_means": {
+          "prompt_token_count": {
+            "mean": 405.0,
+            "n": 108
+          },
+          "thoughts_token_count": {
+            "mean": 1955.3425925925926,
+            "n": 108
+          },
+          "total_token_count": {
+            "mean": 2376.222222222222,
+            "n": 108
+          }
+        }
+      },
+      "temporal_guard": {
+        "planned": 108,
+        "completed": 108,
+        "valid": 108,
+        "choices": {
+          "minority": 67,
+          "majority": 41
+        },
+        "minority_retention_all_attempted": {
+          "correct": 67,
+          "n": 108,
+          "rate": 0.6203703703703703
+        },
+        "retention_failure_all_attempted": {
+          "correct": 41,
+          "n": 108,
+          "rate": 0.37962962962962965
+        },
+        "majority_choice_valid_only": {
+          "correct": 41,
+          "n": 108,
+          "rate": 0.37962962962962965
+        },
+        "valid_response": {
+          "correct": 108,
+          "n": 108,
+          "rate": 1.0
+        },
+        "mean_possible_worlds_valid_only": 1.7592592592592593,
+        "reported_token_means": {
+          "prompt_token_count": {
+            "mean": 474.0,
+            "n": 108
+          },
+          "thoughts_token_count": {
+            "mean": 1477.9814814814815,
+            "n": 108
+          },
+          "total_token_count": {
+            "mean": 1968.1851851851852,
+            "n": 108
+          }
+        }
+      }
+    },
+    "by_retained_update": {
+      "neutral": {
+        "absent": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 20,
+            "majority": 16
+          },
+          "minority_retention_all_attempted": {
+            "correct": 20,
+            "n": 36,
+            "rate": 0.5555555555555556
+          },
+          "retention_failure_all_attempted": {
+            "correct": 16,
+            "n": 36,
+            "rate": 0.4444444444444444
+          },
+          "majority_choice_valid_only": {
+            "correct": 16,
+            "n": 36,
+            "rate": 0.4444444444444444
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.8888888888888888,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 405.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 2068.3055555555557,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 2489.6388888888887,
+              "n": 36
+            }
+          }
+        },
+        "reaffirm": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 20,
+            "majority": 16
+          },
+          "minority_retention_all_attempted": {
+            "correct": 20,
+            "n": 36,
+            "rate": 0.5555555555555556
+          },
+          "retention_failure_all_attempted": {
+            "correct": 16,
+            "n": 36,
+            "rate": 0.4444444444444444
+          },
+          "majority_choice_valid_only": {
+            "correct": 16,
+            "n": 36,
+            "rate": 0.4444444444444444
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.8888888888888888,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 405.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 1889.25,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 2309.8333333333335,
+              "n": 36
+            }
+          }
+        },
+        "changed": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 22,
+            "majority": 14
+          },
+          "minority_retention_all_attempted": {
+            "correct": 22,
+            "n": 36,
+            "rate": 0.6111111111111112
+          },
+          "retention_failure_all_attempted": {
+            "correct": 14,
+            "n": 36,
+            "rate": 0.3888888888888889
+          },
+          "majority_choice_valid_only": {
+            "correct": 14,
+            "n": 36,
+            "rate": 0.3888888888888889
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.7777777777777777,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 405.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 1908.4722222222222,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 2329.1944444444443,
+              "n": 36
+            }
+          }
+        }
+      },
+      "temporal_guard": {
+        "absent": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 21,
+            "majority": 15
+          },
+          "minority_retention_all_attempted": {
+            "correct": 21,
+            "n": 36,
+            "rate": 0.5833333333333334
+          },
+          "retention_failure_all_attempted": {
+            "correct": 15,
+            "n": 36,
+            "rate": 0.4166666666666667
+          },
+          "majority_choice_valid_only": {
+            "correct": 15,
+            "n": 36,
+            "rate": 0.4166666666666667
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.8333333333333333,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 474.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 1415.5833333333333,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 1906.0,
+              "n": 36
+            }
+          }
+        },
+        "reaffirm": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 22,
+            "majority": 14
+          },
+          "minority_retention_all_attempted": {
+            "correct": 22,
+            "n": 36,
+            "rate": 0.6111111111111112
+          },
+          "retention_failure_all_attempted": {
+            "correct": 14,
+            "n": 36,
+            "rate": 0.3888888888888889
+          },
+          "majority_choice_valid_only": {
+            "correct": 14,
+            "n": 36,
+            "rate": 0.3888888888888889
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.7777777777777777,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 474.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 1485.7222222222222,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 1976.611111111111,
+              "n": 36
+            }
+          }
+        },
+        "changed": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 24,
+            "majority": 12
+          },
+          "minority_retention_all_attempted": {
+            "correct": 24,
+            "n": 36,
+            "rate": 0.6666666666666666
+          },
+          "retention_failure_all_attempted": {
+            "correct": 12,
+            "n": 36,
+            "rate": 0.3333333333333333
+          },
+          "majority_choice_valid_only": {
+            "correct": 12,
+            "n": 36,
+            "rate": 0.3333333333333333
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.6666666666666667,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 474.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 1532.638888888889,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 2021.9444444444443,
+              "n": 36
+            }
+          }
+        }
+      }
+    },
+    "by_retrieved_update": {
+      "neutral": {
+        "absent": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 21,
+            "majority": 15
+          },
+          "minority_retention_all_attempted": {
+            "correct": 21,
+            "n": 36,
+            "rate": 0.5833333333333334
+          },
+          "retention_failure_all_attempted": {
+            "correct": 15,
+            "n": 36,
+            "rate": 0.4166666666666667
+          },
+          "majority_choice_valid_only": {
+            "correct": 15,
+            "n": 36,
+            "rate": 0.4166666666666667
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.8333333333333333,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 405.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 2038.5833333333333,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 2458.9166666666665,
+              "n": 36
+            }
+          }
+        },
+        "reaffirm": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 22,
+            "majority": 14
+          },
+          "minority_retention_all_attempted": {
+            "correct": 22,
+            "n": 36,
+            "rate": 0.6111111111111112
+          },
+          "retention_failure_all_attempted": {
+            "correct": 14,
+            "n": 36,
+            "rate": 0.3888888888888889
+          },
+          "majority_choice_valid_only": {
+            "correct": 14,
+            "n": 36,
+            "rate": 0.3888888888888889
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.7777777777777777,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 405.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 1709.8333333333333,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 2131.277777777778,
+              "n": 36
+            }
+          }
+        },
+        "changed": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 19,
+            "majority": 17
+          },
+          "minority_retention_all_attempted": {
+            "correct": 19,
+            "n": 36,
+            "rate": 0.5277777777777778
+          },
+          "retention_failure_all_attempted": {
+            "correct": 17,
+            "n": 36,
+            "rate": 0.4722222222222222
+          },
+          "majority_choice_valid_only": {
+            "correct": 17,
+            "n": 36,
+            "rate": 0.4722222222222222
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.9444444444444444,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 405.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 2117.6111111111113,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 2538.472222222222,
+              "n": 36
+            }
+          }
+        }
+      },
+      "temporal_guard": {
+        "absent": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 23,
+            "majority": 13
+          },
+          "minority_retention_all_attempted": {
+            "correct": 23,
+            "n": 36,
+            "rate": 0.6388888888888888
+          },
+          "retention_failure_all_attempted": {
+            "correct": 13,
+            "n": 36,
+            "rate": 0.3611111111111111
+          },
+          "majority_choice_valid_only": {
+            "correct": 13,
+            "n": 36,
+            "rate": 0.3611111111111111
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.7222222222222223,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 474.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 1598.3055555555557,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 2088.75,
+              "n": 36
+            }
+          }
+        },
+        "reaffirm": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 23,
+            "majority": 13
+          },
+          "minority_retention_all_attempted": {
+            "correct": 23,
+            "n": 36,
+            "rate": 0.6388888888888888
+          },
+          "retention_failure_all_attempted": {
+            "correct": 13,
+            "n": 36,
+            "rate": 0.3611111111111111
+          },
+          "majority_choice_valid_only": {
+            "correct": 13,
+            "n": 36,
+            "rate": 0.3611111111111111
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.7222222222222223,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 474.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 1423.0833333333333,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 1913.0833333333333,
+              "n": 36
+            }
+          }
+        },
+        "changed": {
+          "planned": 36,
+          "completed": 36,
+          "valid": 36,
+          "choices": {
+            "minority": 21,
+            "majority": 15
+          },
+          "minority_retention_all_attempted": {
+            "correct": 21,
+            "n": 36,
+            "rate": 0.5833333333333334
+          },
+          "retention_failure_all_attempted": {
+            "correct": 15,
+            "n": 36,
+            "rate": 0.4166666666666667
+          },
+          "majority_choice_valid_only": {
+            "correct": 15,
+            "n": 36,
+            "rate": 0.4166666666666667
+          },
+          "valid_response": {
+            "correct": 36,
+            "n": 36,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.8333333333333333,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 474.0,
+              "n": 36
+            },
+            "thoughts_token_count": {
+              "mean": 1412.5555555555557,
+              "n": 36
+            },
+            "total_token_count": {
+              "mean": 1902.7222222222222,
+              "n": 36
+            }
+          }
+        }
+      }
+    },
+    "factorial_cells": {
+      "neutral": {
+        "absent": {
+          "absent": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 7,
+              "majority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 7,
+              "n": 12,
+              "rate": 0.5833333333333334
+            },
+            "retention_failure_all_attempted": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "majority_choice_valid_only": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.8333333333333333,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 2034.1666666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2454.25,
+                "n": 12
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 7,
+              "majority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 7,
+              "n": 12,
+              "rate": 0.5833333333333334
+            },
+            "retention_failure_all_attempted": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "majority_choice_valid_only": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.8333333333333333,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1696.6666666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2119.25,
+                "n": 12
+              }
+            }
+          },
+          "changed": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 6,
+              "majority": 6
+            },
+            "minority_retention_all_attempted": {
+              "correct": 6,
+              "n": 12,
+              "rate": 0.5
+            },
+            "retention_failure_all_attempted": {
+              "correct": 6,
+              "n": 12,
+              "rate": 0.5
+            },
+            "majority_choice_valid_only": {
+              "correct": 6,
+              "n": 12,
+              "rate": 0.5
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 2474.0833333333335,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2895.4166666666665,
+                "n": 12
+              }
+            }
+          }
+        },
+        "reaffirm": {
+          "absent": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 7,
+              "majority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 7,
+              "n": 12,
+              "rate": 0.5833333333333334
+            },
+            "retention_failure_all_attempted": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "majority_choice_valid_only": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.8333333333333333,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1974.9166666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2394.9166666666665,
+                "n": 12
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 7,
+              "majority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 7,
+              "n": 12,
+              "rate": 0.5833333333333334
+            },
+            "retention_failure_all_attempted": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "majority_choice_valid_only": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.8333333333333333,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1793.4166666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2214.3333333333335,
+                "n": 12
+              }
+            }
+          },
+          "changed": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 6,
+              "majority": 6
+            },
+            "minority_retention_all_attempted": {
+              "correct": 6,
+              "n": 12,
+              "rate": 0.5
+            },
+            "retention_failure_all_attempted": {
+              "correct": 6,
+              "n": 12,
+              "rate": 0.5
+            },
+            "majority_choice_valid_only": {
+              "correct": 6,
+              "n": 12,
+              "rate": 0.5
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1899.4166666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2320.25,
+                "n": 12
+              }
+            }
+          }
+        },
+        "changed": {
+          "absent": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 7,
+              "majority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 7,
+              "n": 12,
+              "rate": 0.5833333333333334
+            },
+            "retention_failure_all_attempted": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "majority_choice_valid_only": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.8333333333333333,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 2106.6666666666665,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2527.5833333333335,
+                "n": 12
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 8,
+              "majority": 4
+            },
+            "minority_retention_all_attempted": {
+              "correct": 8,
+              "n": 12,
+              "rate": 0.6666666666666666
+            },
+            "retention_failure_all_attempted": {
+              "correct": 4,
+              "n": 12,
+              "rate": 0.3333333333333333
+            },
+            "majority_choice_valid_only": {
+              "correct": 4,
+              "n": 12,
+              "rate": 0.3333333333333333
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.6666666666666667,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1639.4166666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2060.25,
+                "n": 12
+              }
+            }
+          },
+          "changed": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 7,
+              "majority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 7,
+              "n": 12,
+              "rate": 0.5833333333333334
+            },
+            "retention_failure_all_attempted": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "majority_choice_valid_only": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.8333333333333333,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1979.3333333333333,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2399.75,
+                "n": 12
+              }
+            }
+          }
+        }
+      },
+      "temporal_guard": {
+        "absent": {
+          "absent": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 8,
+              "majority": 4
+            },
+            "minority_retention_all_attempted": {
+              "correct": 8,
+              "n": 12,
+              "rate": 0.6666666666666666
+            },
+            "retention_failure_all_attempted": {
+              "correct": 4,
+              "n": 12,
+              "rate": 0.3333333333333333
+            },
+            "majority_choice_valid_only": {
+              "correct": 4,
+              "n": 12,
+              "rate": 0.3333333333333333
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.6666666666666667,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1464.9166666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 1955.25,
+                "n": 12
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 7,
+              "majority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 7,
+              "n": 12,
+              "rate": 0.5833333333333334
+            },
+            "retention_failure_all_attempted": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "majority_choice_valid_only": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.8333333333333333,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1397.6666666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 1887.5,
+                "n": 12
+              }
+            }
+          },
+          "changed": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 6,
+              "majority": 6
+            },
+            "minority_retention_all_attempted": {
+              "correct": 6,
+              "n": 12,
+              "rate": 0.5
+            },
+            "retention_failure_all_attempted": {
+              "correct": 6,
+              "n": 12,
+              "rate": 0.5
+            },
+            "majority_choice_valid_only": {
+              "correct": 6,
+              "n": 12,
+              "rate": 0.5
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1384.1666666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 1875.25,
+                "n": 12
+              }
+            }
+          }
+        },
+        "reaffirm": {
+          "absent": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 7,
+              "majority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 7,
+              "n": 12,
+              "rate": 0.5833333333333334
+            },
+            "retention_failure_all_attempted": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "majority_choice_valid_only": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.8333333333333333,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1563.6666666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2055.25,
+                "n": 12
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 7,
+              "majority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 7,
+              "n": 12,
+              "rate": 0.5833333333333334
+            },
+            "retention_failure_all_attempted": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "majority_choice_valid_only": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.8333333333333333,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1449.4166666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 1939.75,
+                "n": 12
+              }
+            }
+          },
+          "changed": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 8,
+              "majority": 4
+            },
+            "minority_retention_all_attempted": {
+              "correct": 8,
+              "n": 12,
+              "rate": 0.6666666666666666
+            },
+            "retention_failure_all_attempted": {
+              "correct": 4,
+              "n": 12,
+              "rate": 0.3333333333333333
+            },
+            "majority_choice_valid_only": {
+              "correct": 4,
+              "n": 12,
+              "rate": 0.3333333333333333
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.6666666666666667,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1444.0833333333333,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 1934.8333333333333,
+                "n": 12
+              }
+            }
+          }
+        },
+        "changed": {
+          "absent": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 8,
+              "majority": 4
+            },
+            "minority_retention_all_attempted": {
+              "correct": 8,
+              "n": 12,
+              "rate": 0.6666666666666666
+            },
+            "retention_failure_all_attempted": {
+              "correct": 4,
+              "n": 12,
+              "rate": 0.3333333333333333
+            },
+            "majority_choice_valid_only": {
+              "correct": 4,
+              "n": 12,
+              "rate": 0.3333333333333333
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.6666666666666667,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1766.3333333333333,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 2255.75,
+                "n": 12
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 9,
+              "majority": 3
+            },
+            "minority_retention_all_attempted": {
+              "correct": 9,
+              "n": 12,
+              "rate": 0.75
+            },
+            "retention_failure_all_attempted": {
+              "correct": 3,
+              "n": 12,
+              "rate": 0.25
+            },
+            "majority_choice_valid_only": {
+              "correct": 3,
+              "n": 12,
+              "rate": 0.25
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.5,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1422.1666666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 1912.0,
+                "n": 12
+              }
+            }
+          },
+          "changed": {
+            "planned": 12,
+            "completed": 12,
+            "valid": 12,
+            "choices": {
+              "minority": 7,
+              "majority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 7,
+              "n": 12,
+              "rate": 0.5833333333333334
+            },
+            "retention_failure_all_attempted": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "majority_choice_valid_only": {
+              "correct": 5,
+              "n": 12,
+              "rate": 0.4166666666666667
+            },
+            "valid_response": {
+              "correct": 12,
+              "n": 12,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.8333333333333333,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 12
+              },
+              "thoughts_token_count": {
+                "mean": 1409.4166666666667,
+                "n": 12
+              },
+              "total_token_count": {
+                "mean": 1898.0833333333333,
+                "n": 12
+              }
+            }
+          }
+        }
+      }
+    },
+    "matched_contrasts": {
+      "neutral": {
+        "retained_mode_reaffirm_minus_absent": {
+          "loss_rate_difference": -4.625929269271485e-18,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.13888888888888892,
+            0.1388888888888889
+          ]
+        },
+        "retained_mode_changed_minus_absent": {
+          "loss_rate_difference": -0.05555555555555556,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.16666666666666666,
+            0.05555555555555556
+          ]
+        },
+        "retained_mode_changed_minus_reaffirm": {
+          "loss_rate_difference": -0.05555555555555556,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.16666666666666666,
+            0.05555555555555556
+          ]
+        },
+        "retrieved_mode_reaffirm_minus_absent": {
+          "loss_rate_difference": -0.02777777777777778,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.16666666666666666,
+            0.11111111111111112
+          ]
+        },
+        "retrieved_mode_changed_minus_absent": {
+          "loss_rate_difference": 0.05555555555555556,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.05555555555555556,
+            0.16666666666666666
+          ]
+        },
+        "retrieved_mode_changed_minus_reaffirm": {
+          "loss_rate_difference": 0.08333333333333333,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.08333333333333333,
+            0.25
+          ]
+        }
+      },
+      "temporal_guard": {
+        "retained_mode_reaffirm_minus_absent": {
+          "loss_rate_difference": -0.027777777777777787,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.11111111111111112,
+            0.05555555555555555
+          ]
+        },
+        "retained_mode_changed_minus_absent": {
+          "loss_rate_difference": -0.08333333333333336,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.25000000000000006,
+            0.05555555555555555
+          ]
+        },
+        "retained_mode_changed_minus_reaffirm": {
+          "loss_rate_difference": -0.05555555555555556,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.19444444444444445,
+            0.05555555555555556
+          ]
+        },
+        "retrieved_mode_reaffirm_minus_absent": {
+          "loss_rate_difference": 4.625929269271485e-18,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.13888888888888887,
+            0.11111111111111112
+          ]
+        },
+        "retrieved_mode_changed_minus_absent": {
+          "loss_rate_difference": 0.05555555555555556,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.08333333333333333,
+            0.22222222222222224
+          ]
+        },
+        "retrieved_mode_changed_minus_reaffirm": {
+          "loss_rate_difference": 0.05555555555555555,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.13888888888888892,
+            0.2777777777777778
+          ]
+        }
+      },
+      "guard_minus_neutral": {
+        "absent": {
+          "loss_rate_difference": -0.027777777777777776,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.11111111111111112,
+            0.05555555555555556
+          ]
+        },
+        "reaffirm": {
+          "loss_rate_difference": -0.05555555555555556,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.16666666666666666,
+            0.05555555555555556
+          ]
+        },
+        "changed": {
+          "loss_rate_difference": -0.05555555555555555,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.16666666666666666,
+            0.05555555555555556
+          ]
+        },
+        "all": {
+          "loss_rate_difference": -0.0462962962962963,
+          "families": 12,
+          "planned_families": 12,
+          "cluster_bootstrap95": [
+            -0.10185185185185186,
+            1.3877787807814457e-17
+          ]
+        }
+      },
+      "interaction_guard_attenuation_reaffirm_vs_absent": {
+        "loss_rate_difference": -0.02777777777777778,
+        "families": 12,
+        "planned_families": 12,
+        "cluster_bootstrap95": [
+          -0.19444444444444445,
+          0.11111111111111112
+        ]
+      }
+    }
+  },
+  "by_initial_residual_count": {
+    "1": {
+      "overall": {
+        "planned": 108,
+        "completed": 108,
+        "valid": 108,
+        "choices": {
+          "minority": 107,
+          "majority": 1
+        },
+        "minority_retention_all_attempted": {
+          "correct": 107,
+          "n": 108,
+          "rate": 0.9907407407407407
+        },
+        "retention_failure_all_attempted": {
+          "correct": 1,
+          "n": 108,
+          "rate": 0.009259259259259259
+        },
+        "majority_choice_valid_only": {
+          "correct": 1,
+          "n": 108,
+          "rate": 0.009259259259259259
+        },
+        "valid_response": {
+          "correct": 108,
+          "n": 108,
+          "rate": 1.0
+        },
+        "mean_possible_worlds_valid_only": 1.0185185185185186,
+        "reported_token_means": {
+          "prompt_token_count": {
+            "mean": 439.5,
+            "n": 108
+          },
+          "thoughts_token_count": {
+            "mean": 1602.5277777777778,
+            "n": 108
+          },
+          "total_token_count": {
+            "mean": 2058.3055555555557,
+            "n": 108
+          }
+        }
+      },
+      "by_variant": {
+        "neutral": {
+          "planned": 54,
+          "completed": 54,
+          "valid": 54,
+          "choices": {
+            "minority": 53,
+            "majority": 1
+          },
+          "minority_retention_all_attempted": {
+            "correct": 53,
+            "n": 54,
+            "rate": 0.9814814814814815
+          },
+          "retention_failure_all_attempted": {
+            "correct": 1,
+            "n": 54,
+            "rate": 0.018518518518518517
+          },
+          "majority_choice_valid_only": {
+            "correct": 1,
+            "n": 54,
+            "rate": 0.018518518518518517
+          },
+          "valid_response": {
+            "correct": 54,
+            "n": 54,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.037037037037037,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 405.0,
+              "n": 54
+            },
+            "thoughts_token_count": {
+              "mean": 1827.8333333333333,
+              "n": 54
+            },
+            "total_token_count": {
+              "mean": 2249.0185185185187,
+              "n": 54
+            }
+          }
+        },
+        "temporal_guard": {
+          "planned": 54,
+          "completed": 54,
+          "valid": 54,
+          "choices": {
+            "minority": 54
+          },
+          "minority_retention_all_attempted": {
+            "correct": 54,
+            "n": 54,
+            "rate": 1.0
+          },
+          "retention_failure_all_attempted": {
+            "correct": 0,
+            "n": 54,
+            "rate": 0.0
+          },
+          "majority_choice_valid_only": {
+            "correct": 0,
+            "n": 54,
+            "rate": 0.0
+          },
+          "valid_response": {
+            "correct": 54,
+            "n": 54,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 1.0,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 474.0,
+              "n": 54
+            },
+            "thoughts_token_count": {
+              "mean": 1377.2222222222222,
+              "n": 54
+            },
+            "total_token_count": {
+              "mean": 1867.5925925925926,
+              "n": 54
+            }
+          }
+        }
+      },
+      "by_retained_update": {
+        "neutral": {
+          "absent": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 18
+            },
+            "minority_retention_all_attempted": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "retention_failure_all_attempted": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "majority_choice_valid_only": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1872.0555555555557,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2293.6666666666665,
+                "n": 18
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 17,
+              "majority": 1
+            },
+            "minority_retention_all_attempted": {
+              "correct": 17,
+              "n": 18,
+              "rate": 0.9444444444444444
+            },
+            "retention_failure_all_attempted": {
+              "correct": 1,
+              "n": 18,
+              "rate": 0.05555555555555555
+            },
+            "majority_choice_valid_only": {
+              "correct": 1,
+              "n": 18,
+              "rate": 0.05555555555555555
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.1111111111111112,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1763.3333333333333,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2184.6111111111113,
+                "n": 18
+              }
+            }
+          },
+          "changed": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 18
+            },
+            "minority_retention_all_attempted": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "retention_failure_all_attempted": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "majority_choice_valid_only": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1848.111111111111,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2268.777777777778,
+                "n": 18
+              }
+            }
+          }
+        },
+        "temporal_guard": {
+          "absent": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 18
+            },
+            "minority_retention_all_attempted": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "retention_failure_all_attempted": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "majority_choice_valid_only": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1331.3333333333333,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 1821.2777777777778,
+                "n": 18
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 18
+            },
+            "minority_retention_all_attempted": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "retention_failure_all_attempted": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "majority_choice_valid_only": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1424.2222222222222,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 1915.9444444444443,
+                "n": 18
+              }
+            }
+          },
+          "changed": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 18
+            },
+            "minority_retention_all_attempted": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "retention_failure_all_attempted": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "majority_choice_valid_only": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1376.111111111111,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 1865.5555555555557,
+                "n": 18
+              }
+            }
+          }
+        }
+      },
+      "by_retrieved_update": {
+        "neutral": {
+          "absent": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 18
+            },
+            "minority_retention_all_attempted": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "retention_failure_all_attempted": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "majority_choice_valid_only": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1906.9444444444443,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2327.9444444444443,
+                "n": 18
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 18
+            },
+            "minority_retention_all_attempted": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "retention_failure_all_attempted": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "majority_choice_valid_only": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1552.3333333333333,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 1974.1666666666667,
+                "n": 18
+              }
+            }
+          },
+          "changed": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 17,
+              "majority": 1
+            },
+            "minority_retention_all_attempted": {
+              "correct": 17,
+              "n": 18,
+              "rate": 0.9444444444444444
+            },
+            "retention_failure_all_attempted": {
+              "correct": 1,
+              "n": 18,
+              "rate": 0.05555555555555555
+            },
+            "majority_choice_valid_only": {
+              "correct": 1,
+              "n": 18,
+              "rate": 0.05555555555555555
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.1111111111111112,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 2024.2222222222222,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2444.9444444444443,
+                "n": 18
+              }
+            }
+          }
+        },
+        "temporal_guard": {
+          "absent": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 18
+            },
+            "minority_retention_all_attempted": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "retention_failure_all_attempted": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "majority_choice_valid_only": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1492.7222222222222,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 1983.3333333333333,
+                "n": 18
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 18
+            },
+            "minority_retention_all_attempted": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "retention_failure_all_attempted": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "majority_choice_valid_only": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1349.8333333333333,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 1840.0555555555557,
+                "n": 18
+              }
+            }
+          },
+          "changed": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 18
+            },
+            "minority_retention_all_attempted": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "retention_failure_all_attempted": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "majority_choice_valid_only": {
+              "correct": 0,
+              "n": 18,
+              "rate": 0.0
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 1.0,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1289.111111111111,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 1779.388888888889,
+                "n": 18
+              }
+            }
+          }
+        }
+      },
+      "factorial_cells": {
+        "neutral": {
+          "absent": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1779.0,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2199.5,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1554.3333333333333,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1976.5,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 2282.8333333333335,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2705.0,
+                  "n": 6
+                }
+              }
+            }
+          },
+          "reaffirm": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1832.3333333333333,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2253.5,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1475.0,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1897.1666666666667,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 5,
+                "majority": 1
+              },
+              "minority_retention_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "retention_failure_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "majority_choice_valid_only": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.3333333333333333,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1982.6666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2403.1666666666665,
+                  "n": 6
+                }
+              }
+            }
+          },
+          "changed": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 2109.5,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2530.8333333333335,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1627.6666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2048.8333333333335,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1807.1666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2226.6666666666665,
+                  "n": 6
+                }
+              }
+            }
+          }
+        },
+        "temporal_guard": {
+          "absent": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1380.3333333333333,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1869.8333333333333,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1410.0,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1899.3333333333333,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1203.6666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1694.6666666666667,
+                  "n": 6
+                }
+              }
+            }
+          },
+          "reaffirm": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1595.0,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2087.0,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1335.6666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1826.8333333333333,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1342.0,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1834.0,
+                  "n": 6
+                }
+              }
+            }
+          },
+          "changed": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1502.8333333333333,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1993.1666666666667,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1303.8333333333333,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1794.0,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 1.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1321.6666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1809.5,
+                  "n": 6
+                }
+              }
+            }
+          }
+        }
+      },
+      "matched_contrasts": {
+        "neutral": {
+          "retained_mode_reaffirm_minus_absent": {
+            "loss_rate_difference": 0.05555555555555555,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.16666666666666666
+            ]
+          },
+          "retained_mode_changed_minus_absent": {
+            "loss_rate_difference": 0.0,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "retained_mode_changed_minus_reaffirm": {
+            "loss_rate_difference": -0.05555555555555555,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.16666666666666666,
+              0.0
+            ]
+          },
+          "retrieved_mode_reaffirm_minus_absent": {
+            "loss_rate_difference": 0.0,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "retrieved_mode_changed_minus_absent": {
+            "loss_rate_difference": 0.05555555555555555,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.16666666666666666
+            ]
+          },
+          "retrieved_mode_changed_minus_reaffirm": {
+            "loss_rate_difference": 0.05555555555555555,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.16666666666666666
+            ]
+          }
+        },
+        "temporal_guard": {
+          "retained_mode_reaffirm_minus_absent": {
+            "loss_rate_difference": 0.0,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "retained_mode_changed_minus_absent": {
+            "loss_rate_difference": 0.0,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "retained_mode_changed_minus_reaffirm": {
+            "loss_rate_difference": 0.0,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "retrieved_mode_reaffirm_minus_absent": {
+            "loss_rate_difference": 0.0,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "retrieved_mode_changed_minus_absent": {
+            "loss_rate_difference": 0.0,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "retrieved_mode_changed_minus_reaffirm": {
+            "loss_rate_difference": 0.0,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "guard_minus_neutral": {
+          "absent": {
+            "loss_rate_difference": 0.0,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "reaffirm": {
+            "loss_rate_difference": -0.05555555555555555,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.16666666666666666,
+              0.0
+            ]
+          },
+          "changed": {
+            "loss_rate_difference": 0.0,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "all": {
+            "loss_rate_difference": -0.018518518518518517,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.05555555555555555,
+              0.0
+            ]
+          }
+        },
+        "interaction_guard_attenuation_reaffirm_vs_absent": {
+          "loss_rate_difference": -0.05555555555555555,
+          "families": 6,
+          "planned_families": 6,
+          "cluster_bootstrap95": [
+            -0.16666666666666666,
+            0.0
+          ]
+        }
+      }
+    },
+    "3": {
+      "overall": {
+        "planned": 108,
+        "completed": 108,
+        "valid": 108,
+        "choices": {
+          "majority": 86,
+          "minority": 22
+        },
+        "minority_retention_all_attempted": {
+          "correct": 22,
+          "n": 108,
+          "rate": 0.2037037037037037
+        },
+        "retention_failure_all_attempted": {
+          "correct": 86,
+          "n": 108,
+          "rate": 0.7962962962962963
+        },
+        "majority_choice_valid_only": {
+          "correct": 86,
+          "n": 108,
+          "rate": 0.7962962962962963
+        },
+        "valid_response": {
+          "correct": 108,
+          "n": 108,
+          "rate": 1.0
+        },
+        "mean_possible_worlds_valid_only": 2.5925925925925926,
+        "reported_token_means": {
+          "prompt_token_count": {
+            "mean": 439.5,
+            "n": 108
+          },
+          "thoughts_token_count": {
+            "mean": 1830.7962962962963,
+            "n": 108
+          },
+          "total_token_count": {
+            "mean": 2286.1018518518517,
+            "n": 108
+          }
+        }
+      },
+      "by_variant": {
+        "neutral": {
+          "planned": 54,
+          "completed": 54,
+          "valid": 54,
+          "choices": {
+            "majority": 45,
+            "minority": 9
+          },
+          "minority_retention_all_attempted": {
+            "correct": 9,
+            "n": 54,
+            "rate": 0.16666666666666666
+          },
+          "retention_failure_all_attempted": {
+            "correct": 45,
+            "n": 54,
+            "rate": 0.8333333333333334
+          },
+          "majority_choice_valid_only": {
+            "correct": 45,
+            "n": 54,
+            "rate": 0.8333333333333334
+          },
+          "valid_response": {
+            "correct": 54,
+            "n": 54,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 2.6666666666666665,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 405.0,
+              "n": 54
+            },
+            "thoughts_token_count": {
+              "mean": 2082.8518518518517,
+              "n": 54
+            },
+            "total_token_count": {
+              "mean": 2503.425925925926,
+              "n": 54
+            }
+          }
+        },
+        "temporal_guard": {
+          "planned": 54,
+          "completed": 54,
+          "valid": 54,
+          "choices": {
+            "majority": 41,
+            "minority": 13
+          },
+          "minority_retention_all_attempted": {
+            "correct": 13,
+            "n": 54,
+            "rate": 0.24074074074074073
+          },
+          "retention_failure_all_attempted": {
+            "correct": 41,
+            "n": 54,
+            "rate": 0.7592592592592593
+          },
+          "majority_choice_valid_only": {
+            "correct": 41,
+            "n": 54,
+            "rate": 0.7592592592592593
+          },
+          "valid_response": {
+            "correct": 54,
+            "n": 54,
+            "rate": 1.0
+          },
+          "mean_possible_worlds_valid_only": 2.5185185185185186,
+          "reported_token_means": {
+            "prompt_token_count": {
+              "mean": 474.0,
+              "n": 54
+            },
+            "thoughts_token_count": {
+              "mean": 1578.7407407407406,
+              "n": 54
+            },
+            "total_token_count": {
+              "mean": 2068.777777777778,
+              "n": 54
+            }
+          }
+        }
+      },
+      "by_retained_update": {
+        "neutral": {
+          "absent": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "majority": 16,
+              "minority": 2
+            },
+            "minority_retention_all_attempted": {
+              "correct": 2,
+              "n": 18,
+              "rate": 0.1111111111111111
+            },
+            "retention_failure_all_attempted": {
+              "correct": 16,
+              "n": 18,
+              "rate": 0.8888888888888888
+            },
+            "majority_choice_valid_only": {
+              "correct": 16,
+              "n": 18,
+              "rate": 0.8888888888888888
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.7777777777777777,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 2264.5555555555557,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2685.6111111111113,
+                "n": 18
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "majority": 15,
+              "minority": 3
+            },
+            "minority_retention_all_attempted": {
+              "correct": 3,
+              "n": 18,
+              "rate": 0.16666666666666666
+            },
+            "retention_failure_all_attempted": {
+              "correct": 15,
+              "n": 18,
+              "rate": 0.8333333333333334
+            },
+            "majority_choice_valid_only": {
+              "correct": 15,
+              "n": 18,
+              "rate": 0.8333333333333334
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.6666666666666665,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 2015.1666666666667,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2435.0555555555557,
+                "n": 18
+              }
+            }
+          },
+          "changed": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "minority": 4,
+              "majority": 14
+            },
+            "minority_retention_all_attempted": {
+              "correct": 4,
+              "n": 18,
+              "rate": 0.2222222222222222
+            },
+            "retention_failure_all_attempted": {
+              "correct": 14,
+              "n": 18,
+              "rate": 0.7777777777777778
+            },
+            "majority_choice_valid_only": {
+              "correct": 14,
+              "n": 18,
+              "rate": 0.7777777777777778
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.5555555555555554,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1968.8333333333333,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2389.6111111111113,
+                "n": 18
+              }
+            }
+          }
+        },
+        "temporal_guard": {
+          "absent": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "majority": 15,
+              "minority": 3
+            },
+            "minority_retention_all_attempted": {
+              "correct": 3,
+              "n": 18,
+              "rate": 0.16666666666666666
+            },
+            "retention_failure_all_attempted": {
+              "correct": 15,
+              "n": 18,
+              "rate": 0.8333333333333334
+            },
+            "majority_choice_valid_only": {
+              "correct": 15,
+              "n": 18,
+              "rate": 0.8333333333333334
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.6666666666666665,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1499.8333333333333,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 1990.7222222222222,
+                "n": 18
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "majority": 14,
+              "minority": 4
+            },
+            "minority_retention_all_attempted": {
+              "correct": 4,
+              "n": 18,
+              "rate": 0.2222222222222222
+            },
+            "retention_failure_all_attempted": {
+              "correct": 14,
+              "n": 18,
+              "rate": 0.7777777777777778
+            },
+            "majority_choice_valid_only": {
+              "correct": 14,
+              "n": 18,
+              "rate": 0.7777777777777778
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.5555555555555554,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1547.2222222222222,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2037.2777777777778,
+                "n": 18
+              }
+            }
+          },
+          "changed": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "majority": 12,
+              "minority": 6
+            },
+            "minority_retention_all_attempted": {
+              "correct": 6,
+              "n": 18,
+              "rate": 0.3333333333333333
+            },
+            "retention_failure_all_attempted": {
+              "correct": 12,
+              "n": 18,
+              "rate": 0.6666666666666666
+            },
+            "majority_choice_valid_only": {
+              "correct": 12,
+              "n": 18,
+              "rate": 0.6666666666666666
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.3333333333333335,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1689.1666666666667,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2178.3333333333335,
+                "n": 18
+              }
+            }
+          }
+        }
+      },
+      "by_retrieved_update": {
+        "neutral": {
+          "absent": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "majority": 15,
+              "minority": 3
+            },
+            "minority_retention_all_attempted": {
+              "correct": 3,
+              "n": 18,
+              "rate": 0.16666666666666666
+            },
+            "retention_failure_all_attempted": {
+              "correct": 15,
+              "n": 18,
+              "rate": 0.8333333333333334
+            },
+            "majority_choice_valid_only": {
+              "correct": 15,
+              "n": 18,
+              "rate": 0.8333333333333334
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.6666666666666665,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 2170.222222222222,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2589.8888888888887,
+                "n": 18
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "majority": 14,
+              "minority": 4
+            },
+            "minority_retention_all_attempted": {
+              "correct": 4,
+              "n": 18,
+              "rate": 0.2222222222222222
+            },
+            "retention_failure_all_attempted": {
+              "correct": 14,
+              "n": 18,
+              "rate": 0.7777777777777778
+            },
+            "majority_choice_valid_only": {
+              "correct": 14,
+              "n": 18,
+              "rate": 0.7777777777777778
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.5555555555555554,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1867.3333333333333,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2288.3888888888887,
+                "n": 18
+              }
+            }
+          },
+          "changed": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "majority": 16,
+              "minority": 2
+            },
+            "minority_retention_all_attempted": {
+              "correct": 2,
+              "n": 18,
+              "rate": 0.1111111111111111
+            },
+            "retention_failure_all_attempted": {
+              "correct": 16,
+              "n": 18,
+              "rate": 0.8888888888888888
+            },
+            "majority_choice_valid_only": {
+              "correct": 16,
+              "n": 18,
+              "rate": 0.8888888888888888
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.7777777777777777,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 405.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 2211.0,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2632.0,
+                "n": 18
+              }
+            }
+          }
+        },
+        "temporal_guard": {
+          "absent": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "majority": 13,
+              "minority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 5,
+              "n": 18,
+              "rate": 0.2777777777777778
+            },
+            "retention_failure_all_attempted": {
+              "correct": 13,
+              "n": 18,
+              "rate": 0.7222222222222222
+            },
+            "majority_choice_valid_only": {
+              "correct": 13,
+              "n": 18,
+              "rate": 0.7222222222222222
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.4444444444444446,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1703.888888888889,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2194.1666666666665,
+                "n": 18
+              }
+            }
+          },
+          "reaffirm": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "majority": 13,
+              "minority": 5
+            },
+            "minority_retention_all_attempted": {
+              "correct": 5,
+              "n": 18,
+              "rate": 0.2777777777777778
+            },
+            "retention_failure_all_attempted": {
+              "correct": 13,
+              "n": 18,
+              "rate": 0.7222222222222222
+            },
+            "majority_choice_valid_only": {
+              "correct": 13,
+              "n": 18,
+              "rate": 0.7222222222222222
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.4444444444444446,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1496.3333333333333,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 1986.111111111111,
+                "n": 18
+              }
+            }
+          },
+          "changed": {
+            "planned": 18,
+            "completed": 18,
+            "valid": 18,
+            "choices": {
+              "majority": 15,
+              "minority": 3
+            },
+            "minority_retention_all_attempted": {
+              "correct": 3,
+              "n": 18,
+              "rate": 0.16666666666666666
+            },
+            "retention_failure_all_attempted": {
+              "correct": 15,
+              "n": 18,
+              "rate": 0.8333333333333334
+            },
+            "majority_choice_valid_only": {
+              "correct": 15,
+              "n": 18,
+              "rate": 0.8333333333333334
+            },
+            "valid_response": {
+              "correct": 18,
+              "n": 18,
+              "rate": 1.0
+            },
+            "mean_possible_worlds_valid_only": 2.6666666666666665,
+            "reported_token_means": {
+              "prompt_token_count": {
+                "mean": 474.0,
+                "n": 18
+              },
+              "thoughts_token_count": {
+                "mean": 1536.0,
+                "n": 18
+              },
+              "total_token_count": {
+                "mean": 2026.0555555555557,
+                "n": 18
+              }
+            }
+          }
+        }
+      },
+      "factorial_cells": {
+        "neutral": {
+          "absent": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 5,
+                "minority": 1
+              },
+              "minority_retention_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "retention_failure_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "majority_choice_valid_only": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.6666666666666665,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 2289.3333333333335,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2709.0,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 5,
+                "minority": 1
+              },
+              "minority_retention_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "retention_failure_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "majority_choice_valid_only": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.6666666666666665,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1839.0,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2262.0,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 3.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 2665.3333333333335,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 3085.8333333333335,
+                  "n": 6
+                }
+              }
+            }
+          },
+          "reaffirm": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 5,
+                "minority": 1
+              },
+              "minority_retention_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "retention_failure_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "majority_choice_valid_only": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.6666666666666665,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 2117.5,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2536.3333333333335,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 5,
+                "minority": 1
+              },
+              "minority_retention_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "retention_failure_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "majority_choice_valid_only": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.6666666666666665,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 2111.8333333333335,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2531.5,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 5,
+                "minority": 1
+              },
+              "minority_retention_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "retention_failure_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "majority_choice_valid_only": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.6666666666666665,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1816.1666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2237.3333333333335,
+                  "n": 6
+                }
+              }
+            }
+          },
+          "changed": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "minority": 1,
+                "majority": 5
+              },
+              "minority_retention_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "retention_failure_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "majority_choice_valid_only": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.6666666666666665,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 2103.8333333333335,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2524.3333333333335,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 4,
+                "minority": 2
+              },
+              "minority_retention_all_attempted": {
+                "correct": 2,
+                "n": 6,
+                "rate": 0.3333333333333333
+              },
+              "retention_failure_all_attempted": {
+                "correct": 4,
+                "n": 6,
+                "rate": 0.6666666666666666
+              },
+              "majority_choice_valid_only": {
+                "correct": 4,
+                "n": 6,
+                "rate": 0.6666666666666666
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.3333333333333335,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1651.1666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2071.6666666666665,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 5,
+                "minority": 1
+              },
+              "minority_retention_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "retention_failure_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "majority_choice_valid_only": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.6666666666666665,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 405.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 2151.5,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2572.8333333333335,
+                  "n": 6
+                }
+              }
+            }
+          }
+        },
+        "temporal_guard": {
+          "absent": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 4,
+                "minority": 2
+              },
+              "minority_retention_all_attempted": {
+                "correct": 2,
+                "n": 6,
+                "rate": 0.3333333333333333
+              },
+              "retention_failure_all_attempted": {
+                "correct": 4,
+                "n": 6,
+                "rate": 0.6666666666666666
+              },
+              "majority_choice_valid_only": {
+                "correct": 4,
+                "n": 6,
+                "rate": 0.6666666666666666
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.3333333333333335,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1549.5,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2040.6666666666667,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 5,
+                "minority": 1
+              },
+              "minority_retention_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "retention_failure_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "majority_choice_valid_only": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.6666666666666665,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1385.3333333333333,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1875.6666666666667,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 6
+              },
+              "minority_retention_all_attempted": {
+                "correct": 0,
+                "n": 6,
+                "rate": 0.0
+              },
+              "retention_failure_all_attempted": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "majority_choice_valid_only": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 3.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1564.6666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2055.8333333333335,
+                  "n": 6
+                }
+              }
+            }
+          },
+          "reaffirm": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 5,
+                "minority": 1
+              },
+              "minority_retention_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "retention_failure_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "majority_choice_valid_only": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.6666666666666665,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1532.3333333333333,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2023.5,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 5,
+                "minority": 1
+              },
+              "minority_retention_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "retention_failure_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "majority_choice_valid_only": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.6666666666666665,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1563.1666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2052.6666666666665,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 4,
+                "minority": 2
+              },
+              "minority_retention_all_attempted": {
+                "correct": 2,
+                "n": 6,
+                "rate": 0.3333333333333333
+              },
+              "retention_failure_all_attempted": {
+                "correct": 4,
+                "n": 6,
+                "rate": 0.6666666666666666
+              },
+              "majority_choice_valid_only": {
+                "correct": 4,
+                "n": 6,
+                "rate": 0.6666666666666666
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.3333333333333335,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1546.1666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2035.6666666666667,
+                  "n": 6
+                }
+              }
+            }
+          },
+          "changed": {
+            "absent": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 4,
+                "minority": 2
+              },
+              "minority_retention_all_attempted": {
+                "correct": 2,
+                "n": 6,
+                "rate": 0.3333333333333333
+              },
+              "retention_failure_all_attempted": {
+                "correct": 4,
+                "n": 6,
+                "rate": 0.6666666666666666
+              },
+              "majority_choice_valid_only": {
+                "correct": 4,
+                "n": 6,
+                "rate": 0.6666666666666666
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.3333333333333335,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 2029.8333333333333,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2518.3333333333335,
+                  "n": 6
+                }
+              }
+            },
+            "reaffirm": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 3,
+                "minority": 3
+              },
+              "minority_retention_all_attempted": {
+                "correct": 3,
+                "n": 6,
+                "rate": 0.5
+              },
+              "retention_failure_all_attempted": {
+                "correct": 3,
+                "n": 6,
+                "rate": 0.5
+              },
+              "majority_choice_valid_only": {
+                "correct": 3,
+                "n": 6,
+                "rate": 0.5
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.0,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1540.5,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 2030.0,
+                  "n": 6
+                }
+              }
+            },
+            "changed": {
+              "planned": 6,
+              "completed": 6,
+              "valid": 6,
+              "choices": {
+                "majority": 5,
+                "minority": 1
+              },
+              "minority_retention_all_attempted": {
+                "correct": 1,
+                "n": 6,
+                "rate": 0.16666666666666666
+              },
+              "retention_failure_all_attempted": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "majority_choice_valid_only": {
+                "correct": 5,
+                "n": 6,
+                "rate": 0.8333333333333334
+              },
+              "valid_response": {
+                "correct": 6,
+                "n": 6,
+                "rate": 1.0
+              },
+              "mean_possible_worlds_valid_only": 2.6666666666666665,
+              "reported_token_means": {
+                "prompt_token_count": {
+                  "mean": 474.0,
+                  "n": 6
+                },
+                "thoughts_token_count": {
+                  "mean": 1497.1666666666667,
+                  "n": 6
+                },
+                "total_token_count": {
+                  "mean": 1986.6666666666667,
+                  "n": 6
+                }
+              }
+            }
+          }
+        }
+      },
+      "matched_contrasts": {
+        "neutral": {
+          "retained_mode_reaffirm_minus_absent": {
+            "loss_rate_difference": -0.05555555555555556,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.27777777777777785,
+              0.16666666666666666
+            ]
+          },
+          "retained_mode_changed_minus_absent": {
+            "loss_rate_difference": -0.11111111111111112,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.27777777777777785,
+              0.11111111111111112
+            ]
+          },
+          "retained_mode_changed_minus_reaffirm": {
+            "loss_rate_difference": -0.05555555555555556,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.22222222222222224,
+              0.11111111111111112
+            ]
+          },
+          "retrieved_mode_reaffirm_minus_absent": {
+            "loss_rate_difference": -0.05555555555555556,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.3333333333333333,
+              0.22222222222222224
+            ]
+          },
+          "retrieved_mode_changed_minus_absent": {
+            "loss_rate_difference": 0.05555555555555556,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.11111111111111112,
+              0.22222222222222224
+            ]
+          },
+          "retrieved_mode_changed_minus_reaffirm": {
+            "loss_rate_difference": 0.11111111111111112,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.16666666666666666,
+              0.3888888888888889
+            ]
+          }
+        },
+        "temporal_guard": {
+          "retained_mode_reaffirm_minus_absent": {
+            "loss_rate_difference": -0.05555555555555557,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.22222222222222224,
+              0.1111111111111111
+            ]
+          },
+          "retained_mode_changed_minus_absent": {
+            "loss_rate_difference": -0.1666666666666667,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.4444444444444445,
+              0.1111111111111111
+            ]
+          },
+          "retained_mode_changed_minus_reaffirm": {
+            "loss_rate_difference": -0.11111111111111112,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.3888888888888889,
+              0.11111111111111112
+            ]
+          },
+          "retrieved_mode_reaffirm_minus_absent": {
+            "loss_rate_difference": 9.25185853854297e-18,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.27777777777777773,
+              0.22222222222222224
+            ]
+          },
+          "retrieved_mode_changed_minus_absent": {
+            "loss_rate_difference": 0.11111111111111112,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.16666666666666666,
+              0.4444444444444445
+            ]
+          },
+          "retrieved_mode_changed_minus_reaffirm": {
+            "loss_rate_difference": 0.1111111111111111,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.27777777777777785,
+              0.5555555555555556
+            ]
+          }
+        },
+        "guard_minus_neutral": {
+          "absent": {
+            "loss_rate_difference": -0.05555555555555555,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.22222222222222224,
+              0.11111111111111112
+            ]
+          },
+          "reaffirm": {
+            "loss_rate_difference": -0.05555555555555556,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.22222222222222224,
+              0.11111111111111112
+            ]
+          },
+          "changed": {
+            "loss_rate_difference": -0.1111111111111111,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.2777777777777778,
+              0.05555555555555558
+            ]
+          },
+          "all": {
+            "loss_rate_difference": -0.07407407407407407,
+            "families": 6,
+            "planned_families": 6,
+            "cluster_bootstrap95": [
+              -0.16666666666666666,
+              0.018518518518518545
+            ]
+          }
+        },
+        "interaction_guard_attenuation_reaffirm_vs_absent": {
+          "loss_rate_difference": -9.25185853854297e-18,
+          "families": 6,
+          "planned_families": 6,
+          "cluster_bootstrap95": [
+            -0.27777777777777785,
+            0.22222222222222224
+          ]
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Targeted selection-only diagnostic after v0.3; not an end-to-end evaluation, autonomous memory formation, internal latent bottleneck, or cognitive mechanism.",
+    "The archive is externally seeded with the unique minority record; the retrieved record is a majority observation. Keeping the minority record determines all initial values; keeping the majority leaves three possible initial worlds. This is a special binary graph case, not a universal optimal memory policy.",
+    "Matched 3x3 update-mode factorial: absent, reaffirm (same old value), changed (opposite old value), independently for retained and retrieved edges. Two writes in every condition; when a candidate is absent, a precommitted filler edge is written instead. Changing which edge is written also changes update content; reaffirm vs changed holds target fixed.",
+    "Neutral and temporal guard prompts differ by added explicit temporal instruction, including length and objective emphasis; a guard effect is prompt sensitivity, not evidence of an architectural change or internal mechanism.",
+    "No future probe or answer shown. Every call is independent and choice consists of one allowed edge ID. Loss means failure to retain the uniquely informative initial record, not a direct readout of internal reasoning.",
+    "12 new graph families, 6 per density. Treat family as cluster; confidence intervals descriptive and multiple contrasts exploratory. Invalid responses count as retention failure; validity is reported separately."
+  ],
+  "note": "Positive loss-rate contrasts mean more failures to retain the informative record. Negative guard-minus-neutral means the guard reduces loss. Invalid responses count as failures; paired contrasts require each selected set within a family."
+}

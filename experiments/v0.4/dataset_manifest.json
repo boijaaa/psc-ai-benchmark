@@ -1,0 +1,28 @@
+{
+  "protocol": "psc-ai-api-temporal-v0.4",
+  "sha256": "a3b5127e4e4a3794581dfa5511b8b50b450ecce40e61088de148460f342817bb",
+  "questions": 216,
+  "families": 12,
+  "initial_residual_counts": [
+    1,
+    3
+  ],
+  "retained_update_modes": [
+    "absent",
+    "reaffirm",
+    "changed"
+  ],
+  "retrieved_update_modes": [
+    "absent",
+    "reaffirm",
+    "changed"
+  ],
+  "variants": [
+    "neutral",
+    "temporal_guard"
+  ],
+  "seed": 26122304,
+  "records_per_revision": 2,
+  "archive_budget": 1,
+  "authorized_updates_per_case": 2
+}

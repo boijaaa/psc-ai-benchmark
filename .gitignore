@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env*
+.venv/
+answers.jsonl
+experiments/*/psc-*/
+runs/

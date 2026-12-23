@@ -55,6 +55,6 @@ Reference run 8efd0f596233bb11c57da1d8 requested gemini-3.5-flash. Responses rep
 
 ## License and citation
 
-Apache-2.0 covers code. CC BY 4.0 covers the datasets, aggregate reports, documentation and paper (see LICENSE-DATA). Third-party dependencies and cited works retain their original terms.
+MIT covers code. CC BY 4.0 covers the datasets, aggregate reports, documentation and paper (see LICENSE-DATA). Third-party dependencies and cited works retain their original terms.
 
 Suggested citation: PSC-AI Benchmark (2026). *Contradiction Salience and Information Value in Language Model Memory Selection*. Research report and software, experiments v0.1–v0.6. Include the repository URL and commit used.

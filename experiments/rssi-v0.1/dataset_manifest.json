@@ -1,0 +1,33 @@
+{
+  "dataset": "rssi-sequence-v0.1",
+  "sha256": "f6ee9d350b52b3c672b45e8bfc32e45ecf4acaf85452f7afc050dd9cda40d9dc",
+  "tasks": 408,
+  "calls": 1992,
+  "families": 12,
+  "modes": [
+    "history",
+    "recursive",
+    "probe"
+  ],
+  "arms": [
+    "hold",
+    "repeat_old",
+    "descending",
+    "ascending",
+    "shuffled",
+    "reversed"
+  ],
+  "probe_gaps": [
+    1,
+    2,
+    3,
+    6,
+    12
+  ],
+  "variants": [
+    "neutral",
+    "reference_visible"
+  ],
+  "reports_per_sequence": 12,
+  "seed": 26122401
+}

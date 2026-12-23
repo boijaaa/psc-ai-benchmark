@@ -1,0 +1,2 @@
+# Dataset hashes are taken over exact bytes. Keep Git on Windows from rewriting line endings.
+*.jsonl -text

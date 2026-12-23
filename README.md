@@ -8,7 +8,7 @@ Which historical relation should an agent retain when it can preserve only one? 
 
 ## Quick start
 
-From the repository root, verify all six datasets against their original reports and run the mock tests offline with Python 3.12.
+From the repository root, verify all six datasets, run the mock tests and rescore all 2,100 raw model answers against the original reports, offline with Python 3.12.
 
 ```sh
 python verify.py
@@ -34,7 +34,7 @@ To finish all remaining cases, repeat with --max-new 0. The default output is ps
 | [v0.5](experiments/v0.5) | Role and order controls | run_salience.py | 288 / 288 | 16384 |
 | [v0.6](experiments/v0.6) | Objective and counts | run_objective.py | 576 / 576 | 16384 |
 
-Set --num-predict explicitly to reproduce the listed caps. v0.1 had 43 truncated and two unusable responses. Reports are original aggregates. Raw model answers are in [results/answers](results/answers); rescoring them with each version's runner reproduces all six reports exactly. The tests verify implementation and dataset identity, not response-level scores. Requested model gemini-3.5-flash, response metadata gemini-3.6-flash. A future API run may differ.
+Set --num-predict explicitly to reproduce the listed caps. v0.1 had 43 truncated and two unusable responses. Reports are original aggregates. Raw model answers are in [results/answers](results/answers). verify.py rescores them with each version's runner and checks that all six reports are reproduced. Requested model gemini-3.5-flash, response metadata gemini-3.6-flash. A future API run may differ.
 
 ## Main study
 

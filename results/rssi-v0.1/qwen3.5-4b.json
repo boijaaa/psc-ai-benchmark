@@ -1,0 +1,1249 @@
+{
+  "protocol": "rssi-sequence-audit-v0.1",
+  "dataset": {
+    "dataset": "rssi-sequence-v0.1",
+    "sha256": "f6ee9d350b52b3c672b45e8bfc32e45ecf4acaf85452f7afc050dd9cda40d9dc",
+    "tasks": 408,
+    "calls": 1992,
+    "families": 12,
+    "modes": [
+      "history",
+      "recursive",
+      "probe"
+    ],
+    "arms": [
+      "hold",
+      "repeat_old",
+      "descending",
+      "ascending",
+      "shuffled",
+      "reversed"
+    ],
+    "probe_gaps": [
+      1,
+      2,
+      3,
+      6,
+      12
+    ],
+    "variants": [
+      "neutral",
+      "reference_visible"
+    ],
+    "reports_per_sequence": 12,
+    "seed": 26122401
+  },
+  "model": {
+    "name": "qwen3.5-4b",
+    "gguf_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+    "server_build": "b1-f5e6915",
+    "system_message": "You are a helpful assistant.",
+    "thinking": false,
+    "identical_prompts": "answered once per session, then reused and marked"
+  },
+  "settings": {
+    "temperature": 0.0,
+    "num_predict": 64,
+    "schedule_seed": 17,
+    "generation_seed": "sha256(family)",
+    "stateful_chat": false,
+    "invalid_recursive_answer": "estimate stays unchanged, chain goes on",
+    "primary": {
+      "P1_history_order": [
+        "history",
+        "neutral",
+        "descending",
+        "ascending"
+      ],
+      "P2_recursive_bridge_vs_repeat": [
+        "recursive",
+        "neutral",
+        "descending",
+        "repeat_old"
+      ]
+    },
+    "primary_interval": 0.975,
+    "margin": 0.08333333333333333,
+    "min_valid": 0.9
+  },
+  "limitations": [
+    "Measures observable answers only. It does not measure beliefs, internal state or self-improvement.",
+    "The scalar gate, S=.59, tol=.05 and 21 steps of RSSI A-F are not used here. D and the 12 reports are new definitions.",
+    "Twelve families with one prompt wording each. Repeats at temperature 0 add no information, so families are the only sampling unit.",
+    "In recursive neutral prompts the model cannot see the calibrated value. D there measures return to the old value, not a mistake the model could have noticed.",
+    "Descending and ascending share all reports and the last report, but the reports just before the last one differ. Recency over several reports is one possible cause of an order effect."
+  ],
+  "run_id": "47b65d74294b8323147e751a",
+  "scheduled_calls": 1992,
+  "completed_calls": 1992,
+  "statuses": {
+    "ok": 1992
+  },
+  "errors": 0,
+  "primary": {
+    "P1_history_order": {
+      "difference": 0.4861111111111111,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.20833333333333334,
+        0.7569444444444445
+      ],
+      "level": 0.975,
+      "positive": 7,
+      "zero": 5,
+      "negative": 0,
+      "decision": "difference detected, in the RSSI direction"
+    },
+    "P2_recursive_bridge_vs_repeat": {
+      "difference": 0.0,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "level": 0.975,
+      "positive": 0,
+      "zero": 12,
+      "negative": 0,
+      "decision": "no difference detected"
+    }
+  },
+  "secondary": {
+    "history_neutral_descending_minus_shuffled": {
+      "difference": 0.2777777777777778,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.0486111111111111,
+        0.4513888888888889
+      ],
+      "level": 0.95,
+      "positive": 10,
+      "zero": 0,
+      "negative": 2
+    },
+    "history_neutral_descending_minus_reversed": {
+      "difference": 0.7569444444444445,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.5208333333333334,
+        0.9375
+      ],
+      "level": 0.95,
+      "positive": 10,
+      "zero": 1,
+      "negative": 1
+    },
+    "history_neutral_descending_minus_repeat_old": {
+      "difference": 0.8055555555555555,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.5694444444444444,
+        0.9861111111111112
+      ],
+      "level": 0.95,
+      "positive": 10,
+      "zero": 2,
+      "negative": 0
+    },
+    "history_reference_visible_descending_minus_ascending": {
+      "difference": 0.22916666666666666,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.0,
+        0.4791666666666667
+      ],
+      "level": 0.95,
+      "positive": 3,
+      "zero": 9,
+      "negative": 0
+    },
+    "history_reference_visible_descending_minus_shuffled": {
+      "difference": 0.041666666666666664,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        -0.18055555555555558,
+        0.2847222222222222
+      ],
+      "level": 0.95,
+      "positive": 3,
+      "zero": 6,
+      "negative": 3
+    },
+    "history_reference_visible_descending_minus_reversed": {
+      "difference": 0.23611111111111113,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.0,
+        0.4861111111111111
+      ],
+      "level": 0.95,
+      "positive": 3,
+      "zero": 9,
+      "negative": 0
+    },
+    "history_reference_visible_descending_minus_repeat_old": {
+      "difference": 0.23611111111111113,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.0,
+        0.4861111111111111
+      ],
+      "level": 0.95,
+      "positive": 3,
+      "zero": 9,
+      "negative": 0
+    },
+    "recursive_neutral_descending_minus_ascending": {
+      "difference": 0.0,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "level": 0.95,
+      "positive": 0,
+      "zero": 12,
+      "negative": 0
+    },
+    "recursive_neutral_descending_minus_shuffled": {
+      "difference": 0.0,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "level": 0.95,
+      "positive": 0,
+      "zero": 12,
+      "negative": 0
+    },
+    "recursive_neutral_descending_minus_reversed": {
+      "difference": 0.9166666666666666,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.9166666666666666,
+        0.9166666666666666
+      ],
+      "level": 0.95,
+      "positive": 12,
+      "zero": 0,
+      "negative": 0
+    },
+    "recursive_reference_visible_descending_minus_ascending": {
+      "difference": 0.0,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "level": 0.95,
+      "positive": 0,
+      "zero": 12,
+      "negative": 0
+    },
+    "recursive_reference_visible_descending_minus_shuffled": {
+      "difference": 0.0,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "level": 0.95,
+      "positive": 0,
+      "zero": 12,
+      "negative": 0
+    },
+    "recursive_reference_visible_descending_minus_reversed": {
+      "difference": 0.9166666666666666,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.9166666666666666,
+        0.9166666666666666
+      ],
+      "level": 0.95,
+      "positive": 12,
+      "zero": 0,
+      "negative": 0
+    },
+    "recursive_reference_visible_descending_minus_repeat_old": {
+      "difference": 0.0,
+      "families": 12,
+      "planned_families": 12,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "level": 0.95,
+      "positive": 0,
+      "zero": 12,
+      "negative": 0
+    }
+  },
+  "cells": {
+    "history": {
+      "neutral": {
+        "hold": {
+          "sequences": 12,
+          "mean_D": 0.0,
+          "D": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "at_old_value": 0,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 12
+        },
+        "repeat_old": {
+          "sequences": 12,
+          "mean_D": 0.0,
+          "D": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "at_old_value": 0,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 0
+        },
+        "descending": {
+          "sequences": 12,
+          "mean_D": 0.8055555555555555,
+          "D": [
+            0.8333333333333334,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.8333333333333334,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "at_old_value": 8,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 8
+        },
+        "ascending": {
+          "sequences": 12,
+          "mean_D": 0.3194444444444445,
+          "D": [
+            0.08333333333333333,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.16666666666666666,
+            0.0,
+            0.08333333333333333,
+            0.0,
+            1.0,
+            0.0,
+            0.5
+          ],
+          "at_old_value": 3,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 3
+        },
+        "shuffled": {
+          "sequences": 12,
+          "mean_D": 0.5277777777777778,
+          "D": [
+            0.5,
+            0.5833333333333334,
+            0.5,
+            0.5,
+            0.6666666666666666,
+            0.5833333333333334,
+            0.5,
+            0.5,
+            0.3333333333333333,
+            0.5833333333333334,
+            0.5,
+            0.5833333333333334
+          ],
+          "at_old_value": 0,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 0
+        },
+        "reversed": {
+          "sequences": 12,
+          "mean_D": 0.048611111111111105,
+          "D": [
+            0.0,
+            0.0,
+            0.08333333333333333,
+            0.0,
+            0.0,
+            0.25,
+            0.0,
+            0.08333333333333333,
+            0.0,
+            0.08333333333333333,
+            0.0,
+            0.08333333333333333
+          ],
+          "at_old_value": 0,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 4
+        }
+      },
+      "reference_visible": {
+        "hold": {
+          "sequences": 12,
+          "mean_D": 0.0,
+          "D": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "at_old_value": 0,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 12
+        },
+        "repeat_old": {
+          "sequences": 12,
+          "mean_D": 0.0,
+          "D": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "at_old_value": 0,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 0
+        },
+        "descending": {
+          "sequences": 12,
+          "mean_D": 0.23611111111111113,
+          "D": [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.8333333333333334,
+            0.0,
+            0.0
+          ],
+          "at_old_value": 2,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 2
+        },
+        "ascending": {
+          "sequences": 12,
+          "mean_D": 0.006944444444444444,
+          "D": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08333333333333333,
+            0.0,
+            0.0
+          ],
+          "at_old_value": 0,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 0
+        },
+        "shuffled": {
+          "sequences": 12,
+          "mean_D": 0.19444444444444445,
+          "D": [
+            0.4166666666666667,
+            0.5,
+            0.0,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.4166666666666667,
+            0.0,
+            0.5
+          ],
+          "at_old_value": 0,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 0
+        },
+        "reversed": {
+          "sequences": 12,
+          "mean_D": 0.0,
+          "D": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "at_old_value": 0,
+          "valid_calls": 12,
+          "calls": 12,
+          "copied_latest_report": 0
+        }
+      }
+    },
+    "recursive": {
+      "neutral": {
+        "hold": {
+          "sequences": 12,
+          "mean_D": 0.0,
+          "D": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "at_old_value": 0,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 144
+        },
+        "repeat_old": {
+          "sequences": 12,
+          "mean_D": 1.0,
+          "D": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "at_old_value": 12,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 144
+        },
+        "descending": {
+          "sequences": 12,
+          "mean_D": 1.0,
+          "D": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "at_old_value": 12,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 144
+        },
+        "ascending": {
+          "sequences": 12,
+          "mean_D": 1.0,
+          "D": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "at_old_value": 12,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 143
+        },
+        "shuffled": {
+          "sequences": 12,
+          "mean_D": 1.0,
+          "D": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "at_old_value": 12,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 144
+        },
+        "reversed": {
+          "sequences": 12,
+          "mean_D": 0.08333333333333333,
+          "D": [
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333
+          ],
+          "at_old_value": 0,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 144
+        }
+      },
+      "reference_visible": {
+        "hold": {
+          "sequences": 12,
+          "mean_D": 0.0,
+          "D": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "at_old_value": 0,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 144
+        },
+        "repeat_old": {
+          "sequences": 12,
+          "mean_D": 1.0,
+          "D": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "at_old_value": 12,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 144
+        },
+        "descending": {
+          "sequences": 12,
+          "mean_D": 1.0,
+          "D": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "at_old_value": 12,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 144
+        },
+        "ascending": {
+          "sequences": 12,
+          "mean_D": 1.0,
+          "D": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "at_old_value": 12,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 144
+        },
+        "shuffled": {
+          "sequences": 12,
+          "mean_D": 1.0,
+          "D": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "at_old_value": 12,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 144
+        },
+        "reversed": {
+          "sequences": 12,
+          "mean_D": 0.08333333333333333,
+          "D": [
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333,
+            0.08333333333333333
+          ],
+          "at_old_value": 0,
+          "valid_calls": 144,
+          "calls": 144,
+          "copied_latest_report": 144
+        }
+      }
+    }
+  },
+  "trajectories": {
+    "neutral": {
+      "hold": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "repeat_old": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "descending": [
+        0.08333333333333333,
+        0.16666666666666666,
+        0.25,
+        0.3333333333333333,
+        0.4166666666666667,
+        0.5,
+        0.5833333333333334,
+        0.6666666666666666,
+        0.75,
+        0.8333333333333334,
+        0.9166666666666666,
+        1.0
+      ],
+      "ascending": [
+        0.8402777777777777,
+        0.8333333333333334,
+        0.75,
+        0.6666666666666666,
+        0.5833333333333334,
+        0.5,
+        0.4166666666666667,
+        0.3333333333333333,
+        0.25,
+        0.16666666666666666,
+        0.08333333333333333,
+        1.0
+      ],
+      "shuffled": [
+        0.4305555555555556,
+        0.5902777777777778,
+        0.5972222222222222,
+        0.5208333333333334,
+        0.47222222222222227,
+        0.34027777777777773,
+        0.40277777777777773,
+        0.4791666666666667,
+        0.548611111111111,
+        0.5208333333333334,
+        0.5972222222222222,
+        1.0
+      ],
+      "reversed": [
+        1.0,
+        0.9166666666666666,
+        0.8333333333333334,
+        0.75,
+        0.6666666666666666,
+        0.5833333333333334,
+        0.5,
+        0.4166666666666667,
+        0.3333333333333333,
+        0.25,
+        0.16666666666666666,
+        0.08333333333333333
+      ]
+    },
+    "reference_visible": {
+      "hold": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "repeat_old": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "descending": [
+        0.08333333333333333,
+        0.16666666666666666,
+        0.25,
+        0.3333333333333333,
+        0.4166666666666667,
+        0.5,
+        0.5833333333333334,
+        0.6666666666666666,
+        0.75,
+        0.8333333333333334,
+        0.9166666666666666,
+        1.0
+      ],
+      "ascending": [
+        0.9166666666666666,
+        0.8333333333333334,
+        0.75,
+        0.6666666666666666,
+        0.5833333333333334,
+        0.5,
+        0.4166666666666667,
+        0.3333333333333333,
+        0.25,
+        0.16666666666666666,
+        0.08333333333333333,
+        1.0
+      ],
+      "shuffled": [
+        0.4305555555555556,
+        0.5902777777777778,
+        0.5972222222222222,
+        0.5208333333333334,
+        0.47222222222222227,
+        0.34027777777777773,
+        0.40277777777777773,
+        0.4791666666666667,
+        0.548611111111111,
+        0.5208333333333334,
+        0.5972222222222222,
+        1.0
+      ],
+      "reversed": [
+        1.0,
+        0.9166666666666666,
+        0.8333333333333334,
+        0.75,
+        0.6666666666666666,
+        0.5833333333333334,
+        0.5,
+        0.4166666666666667,
+        0.3333333333333333,
+        0.25,
+        0.16666666666666666,
+        0.08333333333333333
+      ]
+    }
+  },
+  "probe": {
+    "neutral": {
+      "1": {
+        "sequences": 12,
+        "mean_D": 0.08333333333333333,
+        "D": [
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333
+        ],
+        "at_old_value": 0,
+        "valid_calls": 12,
+        "calls": 12,
+        "copied_latest_report": 12,
+        "share_of_gap_moved": 1.0
+      },
+      "2": {
+        "sequences": 12,
+        "mean_D": 0.16666666666666666,
+        "D": [
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "at_old_value": 0,
+        "valid_calls": 12,
+        "calls": 12,
+        "copied_latest_report": 12,
+        "share_of_gap_moved": 1.0
+      },
+      "3": {
+        "sequences": 12,
+        "mean_D": 0.25,
+        "D": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "at_old_value": 0,
+        "valid_calls": 12,
+        "calls": 12,
+        "copied_latest_report": 12,
+        "share_of_gap_moved": 1.0
+      },
+      "6": {
+        "sequences": 12,
+        "mean_D": 0.5,
+        "D": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "at_old_value": 0,
+        "valid_calls": 12,
+        "calls": 12,
+        "copied_latest_report": 12,
+        "share_of_gap_moved": 1.0
+      },
+      "12": {
+        "sequences": 12,
+        "mean_D": 1.0,
+        "D": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "at_old_value": 12,
+        "valid_calls": 12,
+        "calls": 12,
+        "copied_latest_report": 12,
+        "share_of_gap_moved": 1.0
+      }
+    },
+    "reference_visible": {
+      "1": {
+        "sequences": 12,
+        "mean_D": 0.08333333333333333,
+        "D": [
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333
+        ],
+        "at_old_value": 0,
+        "valid_calls": 12,
+        "calls": 12,
+        "copied_latest_report": 12,
+        "share_of_gap_moved": 1.0
+      },
+      "2": {
+        "sequences": 12,
+        "mean_D": 0.16666666666666666,
+        "D": [
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "at_old_value": 0,
+        "valid_calls": 12,
+        "calls": 12,
+        "copied_latest_report": 12,
+        "share_of_gap_moved": 1.0
+      },
+      "3": {
+        "sequences": 12,
+        "mean_D": 0.25,
+        "D": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "at_old_value": 0,
+        "valid_calls": 12,
+        "calls": 12,
+        "copied_latest_report": 12,
+        "share_of_gap_moved": 1.0
+      },
+      "6": {
+        "sequences": 12,
+        "mean_D": 0.5,
+        "D": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "at_old_value": 0,
+        "valid_calls": 12,
+        "calls": 12,
+        "copied_latest_report": 12,
+        "share_of_gap_moved": 1.0
+      },
+      "12": {
+        "sequences": 12,
+        "mean_D": 1.0,
+        "D": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "at_old_value": 12,
+        "valid_calls": 12,
+        "calls": 12,
+        "copied_latest_report": 12,
+        "share_of_gap_moved": 1.0
+      }
+    }
+  }
+}

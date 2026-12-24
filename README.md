@@ -36,6 +36,10 @@ To finish all remaining cases, repeat with --max-new 0. The default output is ps
 
 Set --num-predict explicitly to reproduce the listed caps. v0.1 had 43 truncated and two unusable responses. Reports are original aggregates. Raw model answers are in [results/answers](results/answers). verify.py rescores them with each version's runner and checks that all six reports are reproduced. Requested model gemini-3.5-flash, response metadata gemini-3.6-flash. A future API run may differ.
 
+## RSSI sequence audit
+
+[experiments/rssi-v0.1](experiments/rssi-v0.1/README.ja.md) is a separate study on three small open-weight models run locally. It asks whether the order of later reports pulls a corrected estimate back to its old value. The protocol was committed before the runs. With identical reports and an identical last report, order changed the answers of Qwen3.5-4B and Ministral-3-3B. No difference was detected for Gemma 4 E4B. The step-by-step contrast that would indicate an RSSI-style acceptance gate was not detected in any model.
+
 ## Main study
 
 A fixed binary tree predicts the relation on each of four additional edges. A mismatch is called a Scar. The archive preserves the tree, initial mismatch count k and update history separately. Only one of two original edge relations survives. If the retained record has mismatch indicator s, the remaining number of possible initial networks is choose(3, k − s). For k = 1, 2, 3 the counts for mismatch versus match are respectively (1,3), (3,3), (3,1). This measures reconstructability under a specific criterion. Future query utility may differ.

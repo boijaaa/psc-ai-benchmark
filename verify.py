@@ -39,4 +39,19 @@ for d in sorted((root/'experiments').glob('v0.*')):
  subprocess.run([sys.executable,'-m','unittest','discover'],cwd=d,check=True)
  if not same(rescore(d,r),r):raise ValueError(f'{d.name}: rescored answers do not match the report')
  print(d.name,'rescored',r['completed'],'raw answers: report reproduced',flush=True)
-print('All six suites, dataset hashes and rescored reports verified.')
+
+# The RSSI sequence audit has one report and one answer log per model.
+d=root/'experiments'/'rssi-v0.1'
+subprocess.run([sys.executable,'-m','unittest','discover'],cwd=d,check=True)
+for f in sorted((root/'results'/'rssi-v0.1').glob('*.json')):
+ r=json.loads(f.read_bytes())
+ if r['completed_calls']!=r['scheduled_calls']:raise ValueError(f)
+ run={k:r[k] for k in ('run_id','protocol','dataset','model','settings','limitations')}
+ with tempfile.TemporaryDirectory() as t:
+  t=Path(t)
+  (t/'run.json').write_text(json.dumps(run),'utf-8')
+  shutil.copy(root/'results'/'answers'/'rssi-v0.1'/(f.stem+'.jsonl'),t/'answers.jsonl')
+  subprocess.run([sys.executable,'run_rssi.py','--report-only','--out',str(t)],cwd=d,check=True,stdout=subprocess.DEVNULL)
+  if not same(json.loads((t/'report.json').read_bytes()),r):raise ValueError(f'{f.stem}: rescored answers do not match the report')
+ print('rssi-v0.1',f.stem,'rescored',r['completed_calls'],'raw answers: report reproduced',flush=True)
+print('All six suites, dataset hashes and rescored reports verified, and the RSSI sequence audit.')

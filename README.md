@@ -77,7 +77,7 @@ The same v0.6 questions were run on a laptop CPU with Ollama (qwen3.5:9b, Q4_K_M
 
 Stating the objective did not make Qwen's choices follow the mismatch density. Supplying the counts did (96/96 optimal excluding ties).
 
-The two runs differ in more than the model. Gemini reasoned before answering and had an output cap of 16384. Qwen answered without thinking under a cap of 512, so the difference cannot be assigned to the model alone. All 52 count_audit answers from Qwen were cut off at the cap, and the remaining 92 were then skipped, so that condition has no data. Raw answers for this run are not included yet, and verify.py does not rescore it. [Aggregate report](results/local/v0.6-qwen3.5-9b.json) · [Details in Japanese](experiments/v0.6/README.ja.md)
+The two runs differ in more than the model. Gemini reasoned before answering and had an output cap of 16384. Qwen answered without thinking under a cap of 512, so the difference cannot be assigned to the model alone. All 52 count_audit answers from Qwen were cut off at the cap, and the remaining 92 were then skipped, so that condition has no data. verify.py rescores the raw answers and reproduces the report. [Aggregate report](results/local/v0.6-qwen3.5-9b.json) · [Raw answers](results/answers/local/v0.6-qwen3.5-9b.jsonl) · [Details in Japanese](experiments/v0.6/README.ja.md)
 
 ## License and citation
 

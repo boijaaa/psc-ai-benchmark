@@ -17,7 +17,7 @@ def same(a,b):
  if isinstance(a,float):return math.isclose(a,b,rel_tol=1e-9,abs_tol=1e-12)
  return a==b
 
-def rescore(d,r):
+def rescore(d,r,answers):
  # run.json is rebuilt from the report. The runner refuses it unless it still
  # hashes to the original run ID.
  runner=next(d.glob('run_*.py'))
@@ -26,7 +26,7 @@ def rescore(d,r):
  with tempfile.TemporaryDirectory() as t:
   t=Path(t)
   (t/'run.json').write_text(json.dumps(run),'utf-8')
-  shutil.copy(root/'results'/'answers'/(d.name+'.jsonl'),t/'answers.jsonl')
+  shutil.copy(answers,t/'answers.jsonl')
   subprocess.run([sys.executable,runner.name,'--report-only','--out',str(t)],cwd=d,check=True,stdout=subprocess.DEVNULL)
   return json.loads((t/'report.json').read_bytes())
 
@@ -37,8 +37,16 @@ for d in sorted((root/'experiments').glob('v0.*')):
  if r['completed']!=r['scheduled']:raise ValueError(d)
  print(d.name,r['attempt_statuses'],flush=True)
  subprocess.run([sys.executable,'-m','unittest','discover'],cwd=d,check=True)
- if not same(rescore(d,r),r):raise ValueError(f'{d.name}: rescored answers do not match the report')
+ if not same(rescore(d,r,root/'results'/'answers'/(d.name+'.jsonl')),r):raise ValueError(f'{d.name}: rescored answers do not match the report')
  print(d.name,'rescored',r['completed'],'raw answers: report reproduced',flush=True)
+
+# Local Ollama runs of v0.6. A condition may have been skipped.
+d=root/'experiments'/'v0.6'
+for f in sorted((root/'results'/'local').glob('v0.6-*.json')):
+ r=json.loads(f.read_bytes())
+ if r['remaining']:raise ValueError(f)
+ if not same(rescore(d,r,root/'results'/'answers'/'local'/(f.stem+'.jsonl')),r):raise ValueError(f'{f.stem}: rescored answers do not match the report')
+ print('local',f.stem,'rescored',r['completed'],'raw answers: report reproduced',flush=True)
 
 # The RSSI sequence audit has one report and one answer log per model.
 d=root/'experiments'/'rssi-v0.1'
@@ -54,4 +62,4 @@ for f in sorted((root/'results'/'rssi-v0.1').glob('*.json')):
   subprocess.run([sys.executable,'run_rssi.py','--report-only','--out',str(t)],cwd=d,check=True,stdout=subprocess.DEVNULL)
   if not same(json.loads((t/'report.json').read_bytes()),r):raise ValueError(f'{f.stem}: rescored answers do not match the report')
  print('rssi-v0.1',f.stem,'rescored',r['completed_calls'],'raw answers: report reproduced',flush=True)
-print('All six suites, dataset hashes and rescored reports verified, and the RSSI sequence audit.')
+print('All six suites, dataset hashes and rescored reports verified, the local v0.6 runs, and the RSSI sequence audit.')

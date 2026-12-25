@@ -83,11 +83,12 @@ class Tests(unittest.TestCase):
         code, text = self.main("--max-new", "30")
         self.assertEqual(code, 0, text)
         self.assertEqual(len(self.server.requests), 24 + 30)
-        code, text = self.main("--max-new", "18")
+        self.assertIn("not asked", text)
+        code, text = self.main("--max-new", "6")
         self.assertEqual(code, 0, text)
-        self.assertEqual(len(self.server.requests), 24 + 48)
+        self.assertEqual(len(self.server.requests), 24 + 36)
         r = json.loads((self.out / "full" / "report.json").read_text("utf-8"))
-        self.assertEqual((r["completed"], r["source"]), (48, "local_ollama_public_response"))
+        self.assertEqual((r["completed"], r["source"]), (36, "local_ollama_public_response"))
         self.assertIs(r["settings"]["think"], False)
         body = self.server.requests[-1]
         self.assertIs(body["think"], False)
@@ -96,6 +97,23 @@ class Tests(unittest.TestCase):
         for f in self.out.rglob("*.json*"):
             self.assertNotIn("SECRET", f.read_text("utf-8"))
         self.assertEqual(self.main("--num-predict", "64")[0], 2)
+
+    def test_switch_to_skipping_keeps_old_answers(self):
+        self.assertEqual(self.main("--count-audit", "--max-new", "30")[0], 0)
+        log = self.out / "full" / "answers.jsonl"
+        before = log.read_bytes()
+        audits = before.count(b"/count_audit")
+        self.assertGreater(audits, 0)
+        code, text = self.main()
+        self.assertEqual(code, 0, text)
+        self.assertTrue(log.read_bytes().startswith(before))
+        r = json.loads((self.out / "full" / "report.json").read_text("utf-8"))
+        self.assertEqual((r["completed"], r["skipped"], r["remaining"]), (432 + audits, 144 - audits, 0))
+        self.assertEqual(r["by_variant"]["count_audit"]["completed"], audits)
+        self.assertEqual(r["by_variant"]["neutral"]["valid_response"]["n"], 144)
+        contrast = r["matched_contrasts"]["objective_contrasts"]["explicit_objective_minus_neutral"]["loss_density3"]
+        self.assertEqual((contrast["families"], contrast["difference"]), (12, 0))
+        self.assertEqual(len(self.server.requests), 24 + 432 + audits)
 
     def test_failed_check_stops(self):
         self.server.good = False

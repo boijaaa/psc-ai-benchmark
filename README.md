@@ -25,6 +25,13 @@ python run_objective.py --model gemini-3.5-flash --num-predict 16384 --max-new 4
 
 To finish all remaining cases, repeat with --max-new 0. The default output is psc-objective-16384/report.json. Keep the same settings and output directory when resuming. Never commit credentials or local run logs. The source kits include their original Japanese setup notes. Use the directories below in place of the historical Downloads paths.
 
+To run v0.6 for free on your own computer, start [Ollama](https://ollama.com) and use the command below. It downloads the model if needed, runs a 24-question check with the correct counts supplied, and starts the 576 questions only if the model passes. Thinking is off by default, unlike the Gemini runs.
+
+```sh
+cd experiments/v0.6
+python start_ollama.py --model qwen3.5:9b
+```
+
 | Version | Question | Runner | Completed / valid | Output cap |
 |---|---|---|---:|---:|
 | [v0.1](experiments/v0.1) | Archive representations | run_psc.py | 480 / 435 | 4096 |

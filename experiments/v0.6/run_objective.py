@@ -97,6 +97,8 @@ def manifest_for(dataset,model,budget,client,source):
                    "tie_contrast":"each explicit variant minus neutral: density 2 scar choice rate",
                    "repeated_v05_arms":["neutral","count_audit"]},
        "limitations":LIMITATIONS}
+    # A local client states its own settings here; the Gemini client has none.
+    m["settings"].update(getattr(client,"settings",{}))
     m["run_id"]=sha(m)[:24]
     return m
 
@@ -259,7 +261,7 @@ def run(out,model="gemini-3.5-flash",budget=16384,max_new=48,timeout=300,report_
             raise ValueError("Run manifest mismatch")
         attempts,terminal,_,_=load_ledger(out,m,tasks)
         return summarize(out,m,tasks,attempts,terminal)
-    source="injected_test_client" if client is not None else SOURCE
+    source=getattr(client,"source","injected_test_client") if client is not None else SOURCE
     client=client or Gemini(timeout)
     m=manifest_for(dataset,model,budget,client,source)
     out.mkdir(parents=True,exist_ok=True)

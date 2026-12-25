@@ -64,6 +64,21 @@ All conditions selected the mismatch in 48/48 cases at 25%. At 75%, the primary 
 
 Reference run 8efd0f596233bb11c57da1d8 requested gemini-3.5-flash. Responses reported gemini-3.6-flash. Temperature 0, output cap 16384. Results concern one service configuration and a small synthetic graph set.
 
+### Local run: Qwen3.5 9B
+
+The same v0.6 questions were run on a laptop CPU with Ollama (qwen3.5:9b, Q4_K_M, thinking off). The mismatch preference seen in Gemini did not appear. Qwen leaned toward the newly retrieved record instead.
+
+| Instruction | Mismatch chosen at 25% / 50% / 75%, Qwen | Same, Gemini | Retrieved record chosen, Qwen | Same, Gemini |
+|---|---:|---:|---:|---:|
+| neutral | 24 / 24 / 24 of 48 | 48 / 47 / 44 of 48 | 120/144 | 69/144 |
+| explicit_objective | 22 / 22 / 22 of 48 | 48 / 26 / 5 of 48 | 96/144 | 71/144 |
+| count_audit | no data | 48 / 26 / 0 of 48 | no data | 56/144 |
+| provided_counts | 48 / 22 / 0 of 48 | 48 / 25 / 0 of 48 | 80/144 | 71/144 |
+
+Stating the objective did not make Qwen's choices follow the mismatch density. Supplying the counts did (96/96 optimal excluding ties).
+
+The two runs differ in more than the model. Gemini reasoned before answering and had an output cap of 16384. Qwen answered without thinking under a cap of 512, so the difference cannot be assigned to the model alone. All 52 count_audit answers from Qwen were cut off at the cap, and the remaining 92 were then skipped, so that condition has no data. Raw answers for this run are not included yet, and verify.py does not rescore it. [Aggregate report](results/local/v0.6-qwen3.5-9b.json) · [Details in Japanese](experiments/v0.6/README.ja.md)
+
 ## License and citation
 
 MIT covers code. CC BY 4.0 covers the datasets, aggregate reports, documentation and paper (see LICENSE-DATA). Third-party dependencies and cited works retain their original terms.
